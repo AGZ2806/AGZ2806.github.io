@@ -177,7 +177,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "ArrowUp" && rows.length) { e.preventDefault(); rows[Math.max(idx - 1, 0)].focus(); }
 });
 
-fetch("./data/catalog.json").then(r => r.json()).then(data => {
+fetch("./data/catalog.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(data => {
   catalog = data;
   document.getElementById("updated").textContent = `Updated ${data.updated || ""}`;
   Object.keys(data.countries || {}).forEach(c => {
