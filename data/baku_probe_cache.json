@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 18:51 UTC",
+  "updated": "2026-12-09 19:10 UTC",
   "verified": {
     "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8": {
       "height": 720,
@@ -2492,6 +2492,10 @@
     "https://59d39900ebfb8.streamlock.net/SuperJtv/SuperJtv/playlist.m3u8": {
       "height": 1080,
       "res": "1080p Full HD"
+    },
+    "https://live.itv.az/itv.m3u8": {
+      "height": 1080,
+      "res": "1080p Full HD"
     }
   },
   "blocked": [
@@ -2827,7 +2831,6 @@
     "https://live.ipstream.it/etv/etv.stream/playlist.m3u8",
     "https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8",
     "https://live.ipstream.it/etvumbria/etvumbria.stream/playlist.m3u8",
-    "https://live.itv.az/itv.m3u8",
     "https://live.kanalri-transfer.org/kanalri/main_stream.m3u8",
     "https://live.lancelot.tv/directo/fuerteventura.television/index.m3u8",
     "https://live.mediacdn.ru/sr1/sever/playlist.m3u8",

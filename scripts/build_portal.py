@@ -48,6 +48,17 @@ PRIORITY_CHANNELS = [
         "url": "https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8",
     },
     {
+        "title": "İctimai TV HD",
+        "country": "Azerbaijan",
+        "lang": "AZ",
+        "badge": "UEFA & National • 1080p",
+        "category": "Sports",
+        "sports": True,
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/%C4%B0ctimai_TV_%282021%29.png/120px-%C4%B0ctimai_TV_%282021%29.png",
+        "url": "https://live.itv.az/itv.m3u8",
+        "allow_expired_ssl": True,
+    },
+    {
         "title": "beIN SPORTS XTRA HD",
         "country": "United States",
         "lang": "EN",
@@ -627,8 +638,8 @@ def parse_m3u(text: str, default_group: str | None, source_tag: str) -> list[dic
     return channels
 
 
-def probe_real_stream(url: str, title: str = "", timeout: float = 4.5) -> tuple[bool, int, str]:
-    ctx = ssl.create_default_context()
+def probe_real_stream(url: str, title: str = "", timeout: float = 4.5, allow_expired_ssl: bool = False) -> tuple[bool, int, str]:
+    ctx = ssl._create_unverified_context() if allow_expired_ssl else ssl.create_default_context()
     headers = {"User-Agent": USER_AGENT}
     try:
         req = urllib.request.Request(url, headers=headers)
@@ -722,7 +733,7 @@ def slugify(name: str) -> str:
     return slug or "international"
 
 
-def build_channel_catalog(probe_local: bool) -> dict:
+def build_channel_catalog(probe_local: bool, probe_new: bool = False) -> dict:
     all_channels: list[dict] = []
     seen_urls: set[str] = set()
     name_counts: dict[tuple[str, str], int] = {}
@@ -739,7 +750,7 @@ def build_channel_catalog(probe_local: bool) -> dict:
             "geo": False,
             "not_247": False,
             "has_ua": False,
-            "verified": not probe_local,
+            "verified": not (probe_local or probe_new),
             "height": 1080 if "1080" in p.get("badge", "") else 720,
             "res_label": "1080p Full HD" if "1080" in p.get("badge", "") else "720p HD",
             "source": "priority",
@@ -769,9 +780,26 @@ def build_channel_catalog(probe_local: bool) -> dict:
             name_counts[key] = name_counts.get(key, 0) + 1
             all_channels.append(ch)
 
-    hard_failed: set[str] = set()
-    if probe_local:
-        # Prioritize ALL priority items + AZ/TR/RU/EN/ES sports & mainstream channels first.
+    cache = {}
+    if not probe_local and PROBE_CACHE_PATH.exists():
+        try:
+            cache = json.loads(PROBE_CACHE_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            cache = {}
+
+    verified_map: dict[str, dict] = {} if probe_local else dict(cache.get("verified", {}))
+    hard_failed: set[str] = set() if probe_local else set(cache.get("blocked", []))
+
+    if not probe_local:
+        for ch in all_channels:
+            if ch["url"] in verified_map:
+                ch["verified"] = True
+                ch["height"] = verified_map[ch["url"]].get("height", 720)
+                ch["res_label"] = verified_map[ch["url"]].get("res", "720p HD")
+            elif ch["url"] in hard_failed:
+                ch["verified"] = False
+
+    if probe_local or probe_new:
         def probe_order(c: dict) -> tuple:
             in_pref = c["lang"] in PREFERRED_LANGS
             return (
@@ -783,17 +811,28 @@ def build_channel_catalog(probe_local: bool) -> dict:
                 c.get("priority_order", 999),
             )
 
-        candidates = [
-            ch for ch in all_channels
-            if ch["priority"] or ch["lang"] in PREFERRED_LANGS or is_real_country(ch["country"])
-        ]
+        if probe_new:
+            candidates = [
+                ch for ch in all_channels
+                if (
+                    ch.get("allow_expired_ssl")
+                    or ((ch["priority"] or ch["lang"] in PREFERRED_LANGS) and ch["url"] not in verified_map and ch["url"] not in hard_failed)
+                )
+            ]
+        else:
+            candidates = [
+                ch for ch in all_channels
+                if ch["priority"] or ch["lang"] in PREFERRED_LANGS or is_real_country(ch["country"])
+            ]
         candidates.sort(key=probe_order)
         probe_pool = candidates[:1400]
         print(f"[probe] running 3-stage HD segment check on {len(probe_pool)} Baku streams...")
         t0 = time.time()
-        verified_map: dict[str, dict] = {}
         with ThreadPoolExecutor(max_workers=48) as pool:
-            futs = {pool.submit(probe_real_stream, ch["url"], ch["title"], 4.5): ch for ch in probe_pool}
+            futs = {
+                pool.submit(probe_real_stream, ch["url"], ch["title"], 4.5, bool(ch.get("allow_expired_ssl"))): ch
+                for ch in probe_pool
+            }
             for fut in as_completed(futs):
                 ch = futs[fut]
                 ok, height, res_label = fut.result()
@@ -802,6 +841,7 @@ def build_channel_catalog(probe_local: bool) -> dict:
                 ch["res_label"] = res_label
                 if ok:
                     verified_map[ch["url"]] = {"height": height, "res": res_label}
+                    hard_failed.discard(ch["url"])
                 else:
                     hard_failed.add(ch["url"])
         live_count = sum(1 for ch in probe_pool if ch["verified"])
@@ -814,22 +854,6 @@ def build_channel_catalog(probe_local: bool) -> dict:
                 "blocked": sorted(hard_failed),
             },
         )
-    else:
-        cache = {}
-        if PROBE_CACHE_PATH.exists():
-            try:
-                cache = json.loads(PROBE_CACHE_PATH.read_text(encoding="utf-8"))
-            except Exception:
-                cache = {}
-        verified_map = cache.get("verified", {})
-        hard_failed = set(cache.get("blocked", []))
-        for ch in all_channels:
-            if ch["url"] in verified_map:
-                ch["verified"] = True
-                ch["height"] = verified_map[ch["url"]].get("height", 720)
-                ch["res_label"] = verified_map[ch["url"]].get("res", "720p HD")
-            elif ch["url"] in hard_failed:
-                ch["verified"] = False
 
     def rank_key(ch: dict) -> tuple:
         lang_pref = {"AZ": 0, "TR": 1, "EN": 2, "ES": 3, "RU": 4}.get(ch["lang"], 5)
@@ -963,10 +987,11 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Build MSX & Web IPTV portal files.")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--probe-local", action="store_true", help="Probe streams locally from Baku")
+    group.add_argument("--probe-new", action="store_true", help="Probe only uncached streams locally using Baku cache")
     group.add_argument("--ci", action="store_true", help="Build without geo-sensitive HTTP probing")
     args = parser.parse_args()
 
-    catalog = build_channel_catalog(probe_local=args.probe_local)
+    catalog = build_channel_catalog(probe_local=args.probe_local, probe_new=args.probe_new)
 
     # .nojekyll so GitHub Pages serves everything cleanly
     (ROOT_DIR / ".nojekyll").write_text("", encoding="utf-8")
