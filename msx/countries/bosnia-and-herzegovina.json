@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Bosnia and Herzegovina (10)",
+  "headline": "Bosnia and Herzegovina (4)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,84 +18,36 @@
   },
   "items": [
     {
-      "title": "N1 Bosna i Hercegovina",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
-      "playerLabel": "N1 Bosna i Hercegovina (Bosnia and Herzegovina)",
-      "action": "video:https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1bos&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8",
-      "image": "https://i.imgur.com/72oMSWz.png"
-    },
-    {
       "title": "Newsmax Balkans",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Bosnia and Herzegovina",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Newsmax Balkans (Bosnia and Herzegovina)",
       "action": "video:https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8",
       "image": "https://i.imgur.com/BXFPz8c.png"
     },
     {
       "title": "RTRS PLUS",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Bosnia and Herzegovina",
+      "titleFooter": "720p HD",
       "playerLabel": "RTRS PLUS (Bosnia and Herzegovina)",
       "action": "video:https://pluslive.rtrs.tv/plus/plus/playlist.m3u8",
       "image": "https://i.imgur.com/k06WvYl.png"
     },
     {
-      "title": "RTV BN",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTV BN (Bosnia and Herzegovina)",
-      "action": "video:https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8",
-      "image": "https://i.imgur.com/DUBvfWb.png"
-    },
-    {
       "title": "RTV HB",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Bosnia and Herzegovina",
+      "titleFooter": "720p HD",
       "playerLabel": "RTV HB (Bosnia and Herzegovina)",
       "action": "video:https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/en/6/60/Logo_of_TV_Herceg-Bosne.png"
     },
     {
-      "title": "RTV ZE",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTV ZE (Bosnia and Herzegovina)",
-      "action": "video:https://stream.rtvze.ba/live/123/123.m3u8",
-      "image": "https://i.imgur.com/TKUaflB.png"
-    },
-    {
-      "title": "SuperTV",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
-      "playerLabel": "SuperTV (Bosnia and Herzegovina)",
-      "action": "video:https://live.probaj.net/live/mirtv/index.m3u8",
-      "image": "https://i.imgur.com/XYWgd3E.png"
-    },
-    {
-      "title": "Televizija 5",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
-      "playerLabel": "Televizija 5 (Bosnia and Herzegovina)",
-      "action": "video:https://balkanmedia.dynu.net/hls/tv5web.m3u8",
-      "image": "https://i.imgur.com/znpvJys.png"
-    },
-    {
       "title": "Televizija Republike Srpske (RTRS)",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Bosnia and Herzegovina",
+      "titleFooter": "720p HD",
       "playerLabel": "Televizija Republike Srpske (RTRS) (Bosnia and Herzegovina)",
       "action": "video:https://parh.rtrs.tv/tv/live/playlist.m3u8",
       "image": "https://i.imgur.com/2Sgs5gM.png"
-    },
-    {
-      "title": "BHT 1",
-      "titleHeader": "Bosnia and Herzegovina",
-      "titleFooter": "Live TV",
-      "playerLabel": "BHT 1 (Bosnia and Herzegovina)",
-      "action": "video:https://bhrtstream.bhtelecom.ba/bhrtportal_hd.m3u8",
-      "image": "https://i.imgur.com/LEwlEEE.png"
     }
   ]
 }

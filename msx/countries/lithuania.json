@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Lithuania (10)",
+  "headline": "Lithuania (3)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -20,7 +20,7 @@
     {
       "title": "Delfi TV",
       "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Delfi TV (Lithuania)",
       "action": "video:https://s1.dcdn.lt/live/televizija/playlist.m3u8",
       "image": "https://i.imgur.com/IFoHP5M.png"
@@ -28,7 +28,7 @@
     {
       "title": "Lietuvos Rytas TV",
       "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Lietuvos Rytas TV (Lithuania)",
       "action": "video:https://live.lietuvosryto.tv/live/hls/eteris.m3u8",
       "image": "https://i.imgur.com/5wpxVI0.png"
@@ -36,66 +36,10 @@
     {
       "title": "LRT Lituanica",
       "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "LRT Lituanica (Lithuania)",
       "action": "video:https://stream-live.lrt.lt/lituanica/master.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/LRT_Lituanica_Logo_2022.svg/500px-LRT_Lituanica_Logo_2022.svg.png"
-    },
-    {
-      "title": "BTV",
-      "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
-      "playerLabel": "BTV (Lithuania)",
-      "action": "video:http://stream.mcquack.net/35/index.m3u8",
-      "image": "https://i.imgur.com/AeplGsP.png"
-    },
-    {
-      "title": "LNK",
-      "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
-      "playerLabel": "LNK (Lithuania)",
-      "action": "video:http://stream.mcquack.net/30/index.m3u8",
-      "image": "https://i.imgur.com/arCZ56g.png"
-    },
-    {
-      "title": "LRT Plius",
-      "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
-      "playerLabel": "LRT Plius (Lithuania)",
-      "action": "video:http://stream.mcquack.net/353/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/500px-LRT_Plius_Logo_2022.svg.png"
-    },
-    {
-      "title": "LRT TV",
-      "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
-      "playerLabel": "LRT TV (Lithuania)",
-      "action": "video:http://stream.mcquack.net/31/index.m3u8",
-      "image": "https://i.imgur.com/FL2ZuGC.png"
-    },
-    {
-      "title": "TV3",
-      "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV3 (Lithuania)",
-      "action": "video:http://stream.mcquack.net/29/index.m3u8",
-      "image": "https://i.imgur.com/7nipq0y.png"
-    },
-    {
-      "title": "TV6",
-      "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV6 (Lithuania)",
-      "action": "video:http://stream.mcquack.net/375/index.m3u8",
-      "image": "https://i.imgur.com/oC0jiFW.png"
-    },
-    {
-      "title": "TV8",
-      "titleHeader": "Lithuania",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV8 (Lithuania)",
-      "action": "video:http://stream.mcquack.net/374/index.m3u8",
-      "image": "https://i.imgur.com/9g3wknl.png"
     }
   ]
 }

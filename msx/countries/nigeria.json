@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Nigeria (9)",
+  "headline": "Nigeria (5)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -20,7 +20,7 @@
     {
       "title": "Advocate Broadcasting Network",
       "titleHeader": "Nigeria",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Advocate Broadcasting Network (Nigeria)",
       "action": "video:https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_045/Stream/playlist.m3u8",
       "image": "https://i.imgur.com/eZrhTam.png"
@@ -28,23 +28,15 @@
     {
       "title": "Itage TV",
       "titleHeader": "Nigeria",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Itage TV (Nigeria)",
       "action": "video:https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8",
       "image": "https://i.imgur.com/ojLIfkt.jpeg"
     },
     {
-      "title": "News Central",
-      "titleHeader": "Nigeria",
-      "titleFooter": "Live TV",
-      "playerLabel": "News Central (Nigeria)",
-      "action": "video:https://wf.newscentral.ng:8443/hls/stream.m3u8",
-      "image": "https://i.imgur.com/1oSxhmp.png"
-    },
-    {
       "title": "Rave TV",
       "titleHeader": "Nigeria",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Rave TV (Nigeria)",
       "action": "video:https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8",
       "image": "https://i.imgur.com/fDSyf6u.png"
@@ -52,42 +44,18 @@
     {
       "title": "Silverbird News 24",
       "titleHeader": "Nigeria",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Silverbird News 24 (Nigeria)",
       "action": "video:https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8",
       "image": "https://i.imgur.com/ssEAjq5.jpeg"
     },
     {
-      "title": "Superscreen TV",
-      "titleHeader": "Nigeria",
-      "titleFooter": "Live TV",
-      "playerLabel": "Superscreen TV (Nigeria)",
-      "action": "video:https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8",
-      "image": "https://i.imgur.com/DuhRy48.png"
-    },
-    {
       "title": "Waffi TV",
       "titleHeader": "Nigeria",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Waffi TV (Nigeria)",
       "action": "video:https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8",
       "image": "https://i.imgur.com/ejlCb5g.png"
-    },
-    {
-      "title": "Wazobia Max TV Nigeria",
-      "titleHeader": "Nigeria",
-      "titleFooter": "Live TV",
-      "playerLabel": "Wazobia Max TV Nigeria (Nigeria)",
-      "action": "video:https://wazobia.live:8333/channel/wmax.m3u8",
-      "image": "https://i.imgur.com/sEnLR0B.jpeg"
-    },
-    {
-      "title": "Wazobia Max TV Port Harcourt",
-      "titleHeader": "Nigeria",
-      "titleFooter": "Live TV",
-      "playerLabel": "Wazobia Max TV Port Harcourt (Nigeria)",
-      "action": "video:https://wazobia.live:8333/channel/wmaxph.m3u8",
-      "image": "https://i.imgur.com/sEnLR0B.jpeg"
     }
   ]
 }

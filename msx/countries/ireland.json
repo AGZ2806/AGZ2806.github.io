@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Ireland (18)",
+  "headline": "Ireland (1)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,147 +18,12 @@
   },
   "items": [
     {
-      "title": "98FM",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "98FM (Ireland)",
-      "action": "video:https://live-bauerie.sharp-stream.com/98",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/98FM_2022.svg/1920px-98FM_2022.svg.png"
-    },
-    {
-      "title": "Classic Hits",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Classic Hits (Ireland)",
-      "action": "video:https://live-bauerie.sharp-stream.com/CLASSIC",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Classichits2023.jpg"
-    },
-    {
-      "title": "Dublin's Q102",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Dublin's Q102 (Ireland)",
-      "action": "video:https://onic.dublin.live.stream.broadcasting.news/stream-q102",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Dublins_Q102_Logo.png"
-    },
-    {
-      "title": "FM104",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "FM104 (Ireland)",
-      "action": "video:https://onic.dublin.live.stream.broadcasting.news/stream-fm104",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/FM104_logo_tile.png"
-    },
-    {
-      "title": "Houses of the Oireachtas Channel",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Houses of the Oireachtas Channel (Ireland)",
-      "action": "video:https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8",
-      "image": "https://i.imgur.com/aC4fsCI.png"
-    },
-    {
-      "title": "Newstalk",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Newstalk (Ireland)",
-      "action": "video:https://live-bauerie.sharp-stream.com/NT"
-    },
-    {
-      "title": "Radio Nova",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Nova (Ireland)",
-      "action": "video:https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3",
-      "image": "https://upload.wikimedia.org/wikipedia/en/a/a1/Nova-web1-228x150.jpg"
-    },
-    {
-      "title": "RTE News",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTE News (Ireland)",
-      "action": "video:https://live.rte.ie/live/a/channel3/channel3.isml/channel3.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/78/Updated_RT%C3%89_News_and_Current_Affairs_Logo.png"
-    },
-    {
-      "title": "RTÉ One",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTÉ One (Ireland)",
-      "action": "video:https://live.rte.ie/live/a/channel1/channel1.isml/channel1.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/RT%C3%89_One_2014.svg/500px-RT%C3%89_One_2014.svg.png"
-    },
-    {
-      "title": "RTÉ2",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTÉ2 (Ireland)",
-      "action": "video:https://live.rte.ie/live/a/channel2/channel2.isml/channel2.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/en/thumb/1/11/RT%C3%892_logo.svg/500px-RT%C3%892_logo.svg.png"
-    },
-    {
-      "title": "Spin 103.8",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Spin 103.8 (Ireland)",
-      "action": "video:https://live-bauerie.sharp-stream.com/SP",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Spin_400x400.png"
-    },
-    {
-      "title": "Sunshine 106.8",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Sunshine 106.8 (Ireland)",
-      "action": "video:https://playerservices.streamtheworld.com/api/livestream-redirect/SUNSHINE_106_8.mp3",
-      "image": "https://upload.wikimedia.org/wikipedia/en/9/97/Sunshine_106.8_logo.png"
-    },
-    {
       "title": "TG4",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Ireland",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "TG4 (Ireland)",
       "action": "video:https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/TG4_logo.svg/960px-TG4_logo.svg.png"
-    },
-    {
-      "title": "Today FM",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Today FM (Ireland)",
-      "action": "video:https://live-bauerie.sharp-stream.com/TDAAC",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Today_FM_Logo_2017.jpg"
-    },
-    {
-      "title": "Virgin Media 1",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Virgin Media 1 (Ireland)",
-      "action": "video:https://live-virginmedia.simplestreamcdn.com/s3/rewrite/virgin_one/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/Virgin_Media_One_logo_2018.svg/960px-Virgin_Media_One_logo_2018.svg.png"
-    },
-    {
-      "title": "Virgin Media 2",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Virgin Media 2 (Ireland)",
-      "action": "video:https://live-virginmedia.simplestreamcdn.com/s3/rewrite/virgin_two/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c5/Virgin_Media_Two_logo_2018.svg/960px-Virgin_Media_Two_logo_2018.svg.png"
-    },
-    {
-      "title": "Virgin Media 3",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Virgin Media 3 (Ireland)",
-      "action": "video:https://live-virginmedia.simplestreamcdn.com/s3/rewrite/virgin_three/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/Virgin_Media_Three_logo_2018.svg/960px-Virgin_Media_Three_logo_2018.svg.png"
-    },
-    {
-      "title": "Virgin Media 4",
-      "titleHeader": "Ireland",
-      "titleFooter": "Live TV",
-      "playerLabel": "Virgin Media 4 (Ireland)",
-      "action": "video:https://live-virginmedia.simplestreamcdn.com/s3/rewrite/virgin_four/index.m3u8",
-      "image": "https://i.imgur.com/x4VsyIm.png"
     }
   ]
 }

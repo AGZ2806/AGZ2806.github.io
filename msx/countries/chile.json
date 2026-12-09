@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Chile (26)",
+  "headline": "Chile (11)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -19,211 +19,91 @@
   "items": [
     {
       "title": "13 Cultura",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "13 Cultura (Chile)",
       "action": "video:https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8",
       "image": "https://i.imgur.com/49QkKWv.png"
     },
     {
-      "title": "13 Entretención",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "13 Entretención (Chile)",
-      "action": "video:https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
-      "image": "https://i.imgur.com/1vTno0m.png"
-    },
-    {
       "title": "13 Kids",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "13 Kids (Chile)",
       "action": "video:https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
       "image": "https://i.imgur.com/m6y9AMe.png"
     },
     {
-      "title": "13 Prime",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "13 Prime (Chile)",
-      "action": "video:https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8",
-      "image": "https://i.imgur.com/YwDFNxs.png"
-    },
-    {
       "title": "13 Realities",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "13 Realities (Chile)",
       "action": "video:https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
       "image": "https://i.imgur.com/p1Qpljw.png"
     },
     {
       "title": "13 Teleseries",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "13 Teleseries (Chile)",
       "action": "video:https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8",
       "image": "https://i.imgur.com/aJMBnse.png"
     },
     {
-      "title": "24 horas",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "24 horas (Chile)",
-      "action": "video:https://mdstrm.com/live-stream-playlist/689ba606ecfe7915e1f8f741.m3u8",
-      "image": "https://i.imgur.com/0rF6Kub.png"
-    },
-    {
       "title": "Bio Bio TV",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Bio Bio TV (Chile)",
       "action": "video:https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
       "image": "https://i.imgur.com/wrRufts.png"
     },
     {
-      "title": "Canal 13",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "Canal 13 (Chile)",
-      "action": "video:https://redirector.dps.live/hls/13cl/playlist.m3u8",
-      "image": "https://i.imgur.com/JIo1HBs.png"
-    },
-    {
-      "title": "Chilevisión Noticias",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "Chilevisión Noticias (Chile)",
-      "action": "video:https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chvn/chvn.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/Qh6d0A9.png"
-    },
-    {
       "title": "El Pingüino TV",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "El Pingüino TV (Chile)",
       "action": "video:https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8",
       "image": "https://i.imgur.com/ohXs2NV.png"
     },
     {
       "title": "Mega",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Mega (Chile)",
       "action": "video:https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8",
       "image": "https://i.imgur.com/CYdWSDb.png"
     },
     {
-      "title": "SoloTV",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "SoloTV (Chile)",
-      "action": "video:https://stream.making.cl/memfs/ee909361-73e9-4e74-8391-5f1b0b8006c2.m3u8",
-      "image": "https://i.imgur.com/Ad2ueID.png"
-    },
-    {
-      "title": "T13 en vivo",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "T13 en vivo (Chile)",
-      "action": "video:https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/3CEijac.png"
-    },
-    {
       "title": "TV+",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "TV+ (Chile)",
       "action": "video:https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8",
       "image": "https://i.imgur.com/NtuZIEJ.png"
     },
     {
       "title": "TVN 3",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "TVN 3 (Chile)",
       "action": "video:https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8",
       "image": "https://i.imgur.com/84lWqRi.png"
     },
     {
-      "title": "UChile TV",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "UChile TV (Chile)",
-      "action": "video:https://unlimited1-us.dps.live/uchiletv/uchiletv.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/mF2W8Uh.png"
+      "title": "T13 en vivo",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "720p HD",
+      "playerLabel": "T13 en vivo (Chile)",
+      "action": "video:https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/3CEijac.png"
     },
     {
       "title": "UCV Televisión",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chile",
+      "titleFooter": "720p HD",
       "playerLabel": "UCV Televisión (Chile)",
       "action": "video:https://unlimited1-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8",
       "image": "https://i.imgur.com/2VL4Pts.png"
-    },
-    {
-      "title": "Chilevisión",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "Chilevisión (Chile)",
-      "action": "video:https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/2Pu8yXf.png"
-    },
-    {
-      "title": "Chilevisión Deportes",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "Chilevisión Deportes (Chile)",
-      "action": "video:https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chvdeportes/chvdeportes.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/eWCXl6a.jpeg"
-    },
-    {
-      "title": "Deportes13",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "Deportes13 (Chile)",
-      "action": "video:https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/13d/13d.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/GRpxoPf.png"
-    },
-    {
-      "title": "NTV",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "NTV (Chile)",
-      "action": "video:https://cdn1tlinkgo.tlink.cl/ntvhd/mono.m3u8",
-      "image": "https://i.imgur.com/pt2Kj1A.png"
-    },
-    {
-      "title": "TV Chile",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV Chile (Chile)",
-      "action": "video:https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8",
-      "image": "https://i.imgur.com/yCL888l.png"
-    },
-    {
-      "title": "TVN",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "TVN (Chile)",
-      "action": "video:https://iptv2.intersurtv.cl/TVN/index.m3u8",
-      "image": "https://i.imgur.com/WoN1dai.png"
-    },
-    {
-      "title": "Mega 2",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "Mega 2 (Chile)",
-      "action": "video:http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
-      "image": "https://i.imgur.com/c1ME00r.png"
-    },
-    {
-      "title": "Meganoticias",
-      "titleHeader": "Chile",
-      "titleFooter": "Live TV",
-      "playerLabel": "Meganoticias (Chile)",
-      "action": "video:http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8",
-      "image": "https://i.imgur.com/JCVEqTc.png"
     }
   ]
 }

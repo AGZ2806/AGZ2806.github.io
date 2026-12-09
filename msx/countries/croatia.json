@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Croatia (18)",
+  "headline": "Croatia (1)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,148 +18,12 @@
   },
   "items": [
     {
-      "title": "CMC TV",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "CMC TV (Croatia)",
-      "action": "video:https://stream.cmctv.hr:49998/cmc/live.m3u8",
-      "image": "https://i.imgur.com/Fh2vawT.png"
-    },
-    {
-      "title": "HRT 3",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "HRT 3 (Croatia)",
-      "action": "video:https://webtvstream.bhtelecom.ba/hls9/hrt3_1200.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/HRT3_Logo_aktuell.png"
-    },
-    {
-      "title": "Kanal Ri",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Kanal Ri (Croatia)",
-      "action": "video:https://live.kanalri-transfer.org/kanalri/main_stream.m3u8",
-      "image": "https://i.imgur.com/aSPMh0o.png"
-    },
-    {
-      "title": "Libertas TV",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Libertas TV (Croatia)",
-      "action": "video:https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0722b0475870.m3u8",
-      "image": "https://i.imgur.com/4R4fhbd.png"
-    },
-    {
-      "title": "N1 Hrvatska",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "N1 Hrvatska (Croatia)",
-      "action": "video:https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8",
-      "image": "https://i.imgur.com/qcD1OOZ.png"
-    },
-    {
-      "title": "Osječka televizija (OSTV)",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Osječka televizija (OSTV) (Croatia)",
-      "action": "video:https://live.osjecka.com/live/index.m3u8",
-      "image": "https://i.imgur.com/o9JgEyG.png"
-    },
-    {
-      "title": "Plava Vinkovačka",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Plava Vinkovačka (Croatia)",
-      "action": "video:https://edge2.livebroadcastsolutions.com/hls/stream.m3u8",
-      "image": "https://i.imgur.com/WJJNtQ3.jpg"
-    },
-    {
-      "title": "RTL",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTL (Croatia)",
-      "action": "video:https://d1cs5tlhj75jxe.cloudfront.net/rtl/playlist.m3u8",
-      "image": "https://i.imgur.com/zAjr6pO.png"
-    },
-    {
-      "title": "RTL 2",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTL 2 (Croatia)",
-      "action": "video:https://d1um9c09e0t5ag.cloudfront.net/rtl2/playlist.m3u8",
-      "image": "https://i.imgur.com/dQLaylJ.png"
-    },
-    {
-      "title": "RTL Kockica",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTL Kockica (Croatia)",
-      "action": "video:https://d1rzyyum8t0q1e.cloudfront.net/rtl-kockica/playlist.m3u8",
-      "image": "https://i.imgur.com/BiSVmRa.png"
-    },
-    {
       "title": "SBTV",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Croatia",
+      "titleFooter": "720p HD",
       "playerLabel": "SBTV (Croatia)",
       "action": "video:https://live.leveex.hr/hls/live.m3u8",
       "image": "https://i.imgur.com/MIampxZ.png"
-    },
-    {
-      "title": "TV Jadran",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV Jadran (Croatia)",
-      "action": "video:https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/hr/9/9a/Tv_jadran_logo.png"
-    },
-    {
-      "title": "TV Nova",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV Nova (Croatia)",
-      "action": "video:https://stream.agatin.hr:3727/live/tvnovalive.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/hr/c/c8/TVnova-logo.png"
-    },
-    {
-      "title": "HRT 1",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "HRT 1 (Croatia)",
-      "action": "video:https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT1/default/index.mpd",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/HRT1-logo.png"
-    },
-    {
-      "title": "HRT 2",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "HRT 2 (Croatia)",
-      "action": "video:https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT2/default/index.mpd",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Htv2-logo.png"
-    },
-    {
-      "title": "Sportska televizija",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Sportska televizija (Croatia)",
-      "action": "video:https://stream.agatin.hr:3087/live/sptvlive.m3u8",
-      "image": "https://i.imgur.com/xdxjcVh.png"
-    },
-    {
-      "title": "Nova TV",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Nova TV (Croatia)",
-      "action": "video:http://176.61.157.250/NovaTV/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nova_TV_Croatia_logo.png/500px-Nova_TV_Croatia_logo.png"
-    },
-    {
-      "title": "Televizija Slavonije i Baranje (STV)",
-      "titleHeader": "Croatia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Televizija Slavonije i Baranje (STV) (Croatia)",
-      "action": "video:http://89.201.163.244:8080/hls/hdmi.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/hr/0/04/STV.PNG"
     }
   ]
 }

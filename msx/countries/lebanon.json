@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Lebanon (15)",
+  "headline": "Lebanon (11)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -20,107 +20,79 @@
     {
       "title": "Al Manar",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Al Manar (Lebanon)",
       "action": "video:https://edge.fastpublish.me/live/index.m3u8"
     },
     {
       "title": "Al Mayadeen",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Al Mayadeen (Lebanon)",
       "action": "video:https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8"
     },
     {
       "title": "Aliman TV",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Aliman TV (Lebanon)",
       "action": "video:https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8"
     },
     {
       "title": "Falestinona Channel",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Falestinona Channel (Lebanon)",
       "action": "video:https://ffs3.gulfsat.com/Falestinona-TV/index.fmp4.m3u8"
     },
     {
       "title": "MTV Lebanon",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MTV Lebanon (Lebanon)",
       "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8"
     },
     {
       "title": "Nour Al Koddas",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Nour Al Koddas (Lebanon)",
       "action": "video:https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8"
     },
     {
       "title": "Nour Al Sharq",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Nour Al Sharq (Lebanon)",
       "action": "video:https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8"
     },
     {
       "title": "NourSAT",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "NourSAT (Lebanon)",
       "action": "video:https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8"
     },
     {
       "title": "Noursat English",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Noursat English (Lebanon)",
       "action": "video:https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8"
     },
     {
       "title": "Tele Liban",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Tele Liban (Lebanon)",
       "action": "video:https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8"
     },
     {
       "title": "Voice of Lebanon",
       "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Voice of Lebanon (Lebanon)",
       "action": "video:https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8"
-    },
-    {
-      "title": "Al Ittihad",
-      "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
-      "playerLabel": "Al Ittihad (Lebanon)",
-      "action": "video:http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8"
-    },
-    {
-      "title": "ALWifak News TV",
-      "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
-      "playerLabel": "ALWifak News TV (Lebanon)",
-      "action": "video:http://alwifaklive.info:1935/live/myStream/playlist.m3u8"
-    },
-    {
-      "title": "Arabica TV",
-      "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
-      "playerLabel": "Arabica TV (Lebanon)",
-      "action": "video:http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8"
-    },
-    {
-      "title": "CharityTV",
-      "titleHeader": "Lebanon",
-      "titleFooter": "Live TV",
-      "playerLabel": "CharityTV (Lebanon)",
-      "action": "video:http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8"
     }
   ]
 }

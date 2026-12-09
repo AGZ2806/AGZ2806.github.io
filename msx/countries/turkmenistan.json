@@ -20,56 +20,56 @@
     {
       "title": "Altyn Asyr",
       "titleHeader": "Turkmenistan",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Altyn Asyr (Turkmenistan)",
       "action": "video:https://alpha.tv.online.tm/hls/ch001.m3u8"
     },
     {
       "title": "ARKADAG",
       "titleHeader": "Turkmenistan",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "ARKADAG (Turkmenistan)",
       "action": "video:https://alpha.tv.online.tm/hls/ch000.m3u8"
     },
     {
       "title": "Ashgabat",
       "titleHeader": "Turkmenistan",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Ashgabat (Turkmenistan)",
       "action": "video:https://alpha.tv.online.tm/hls/ch006.m3u8"
     },
     {
       "title": "Miras",
       "titleHeader": "Turkmenistan",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Miras (Turkmenistan)",
       "action": "video:https://alpha.tv.online.tm/hls/ch003.m3u8"
     },
     {
       "title": "Türkmen Owazy",
       "titleHeader": "Turkmenistan",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Türkmen Owazy (Turkmenistan)",
       "action": "video:https://alpha.tv.online.tm/hls/ch005.m3u8"
     },
     {
       "title": "Türkmen Sporty",
       "titleHeader": "Turkmenistan",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Türkmen Sporty (Turkmenistan)",
       "action": "video:https://alpha.tv.online.tm/hls/ch004.m3u8"
     },
     {
       "title": "Türkmenistan",
       "titleHeader": "Turkmenistan",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Türkmenistan (Turkmenistan)",
       "action": "video:https://alpha.tv.online.tm/hls/ch007.m3u8"
     },
     {
       "title": "Yaslyk",
       "titleHeader": "Turkmenistan",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Yaslyk (Turkmenistan)",
       "action": "video:https://alpha.tv.online.tm/hls/ch002.m3u8"
     }

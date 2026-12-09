@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Moldova (6)",
+  "headline": "Moldova (4)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -20,7 +20,7 @@
     {
       "title": "Moldova 1",
       "titleHeader": "Moldova",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Moldova 1 (Moldova)",
       "action": "video:https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8",
       "image": "https://i.imgur.com/ZbQY56v.png"
@@ -28,42 +28,26 @@
     {
       "title": "Moldova 2",
       "titleHeader": "Moldova",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Moldova 2 (Moldova)",
       "action": "video:https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8",
       "image": "https://i.imgur.com/Hv6Nk8A.png"
     },
     {
-      "title": "Vocea Basarabiei",
-      "titleHeader": "Moldova",
-      "titleFooter": "Live TV",
-      "playerLabel": "Vocea Basarabiei (Moldova)",
-      "action": "video:https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8",
-      "image": "https://i.imgur.com/irP8QLs.png"
-    },
-    {
       "title": "TVR Moldova",
       "titleHeader": "Moldova",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "TVR Moldova (Moldova)",
       "action": "video:https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/TVR_Moldova_Logo_2022.svg/500px-TVR_Moldova_Logo_2022.svg.png"
     },
     {
-      "title": "Balti TV",
+      "title": "Vocea Basarabiei",
       "titleHeader": "Moldova",
-      "titleFooter": "Live TV",
-      "playerLabel": "Balti TV (Moldova)",
-      "action": "video:http://77.89.199.174:8000/play/1024/index.m3u8",
-      "image": "https://i.imgur.com/S1vEqZp.png"
-    },
-    {
-      "title": "Sor TV",
-      "titleHeader": "Moldova",
-      "titleFooter": "Live TV",
-      "playerLabel": "Sor TV (Moldova)",
-      "action": "video:http://188.237.212.16:8888/live/cameraFeed.m3u8",
-      "image": "https://i.imgur.com/BcfZgD8.png"
+      "titleFooter": "HD Live",
+      "playerLabel": "Vocea Basarabiei (Moldova)",
+      "action": "video:https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8",
+      "image": "https://i.imgur.com/irP8QLs.png"
     }
   ]
 }

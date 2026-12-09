@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Brazil (9)",
+  "headline": "Brazil (2)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -19,75 +19,19 @@
   "items": [
     {
       "title": "COM Brasil",
-      "titleHeader": "Brazil",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Brazil",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "COM Brasil (Brazil)",
       "action": "video:https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8",
       "image": "https://i.imgur.com/c8ztQnF.png"
     },
     {
-      "title": "ISTV",
-      "titleHeader": "Brazil",
-      "titleFooter": "Live TV",
-      "playerLabel": "ISTV (Brazil)",
-      "action": "video:https://video08.logicahost.com.br/istvnacional/srt.stream/istvnacional.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png"
-    },
-    {
       "title": "Record News",
-      "titleHeader": "Brazil",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Brazil",
+      "titleFooter": "720p HD",
       "playerLabel": "Record News (Brazil)",
       "action": "video:https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Record_News_logo_2023.svg"
-    },
-    {
-      "title": "Rede Brasil",
-      "titleHeader": "Brazil",
-      "titleFooter": "Live TV",
-      "playerLabel": "Rede Brasil (Brazil)",
-      "action": "video:https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png"
-    },
-    {
-      "title": "TV Cultura",
-      "titleHeader": "Brazil",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV Cultura (Brazil)",
-      "action": "video:https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Cultura_logo_2013.svg"
-    },
-    {
-      "title": "TV Câmara",
-      "titleHeader": "Brazil",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV Câmara (Brazil)",
-      "action": "video:https://stream3.camara.gov.br/tv1/manifest.m3u8",
-      "image": "https://i.imgur.com/UpV2PRk.png"
-    },
-    {
-      "title": "AgroBrasil TV",
-      "titleHeader": "Brazil",
-      "titleFooter": "Live TV",
-      "playerLabel": "AgroBrasil TV (Brazil)",
-      "action": "video:http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/pt/6/60/Logo_AgroBrasilTV.jpg"
-    },
-    {
-      "title": "Futura",
-      "titleHeader": "Brazil",
-      "titleFooter": "Live TV",
-      "playerLabel": "Futura (Brazil)",
-      "action": "video:http://168.197.104.22/FUTURA/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Canal_Futura_2022.svg"
-    },
-    {
-      "title": "TVE RS",
-      "titleHeader": "Brazil",
-      "titleFooter": "Live TV",
-      "playerLabel": "TVE RS (Brazil)",
-      "action": "video:http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png"
     }
   ]
 }

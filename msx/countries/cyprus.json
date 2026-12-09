@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Cyprus (3)",
+  "headline": "Cyprus (1)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,25 +18,9 @@
   },
   "items": [
     {
-      "title": "Ada TV",
-      "titleHeader": "Cyprus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Ada TV (Cyprus)",
-      "action": "video:https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8",
-      "image": "https://i.imgur.com/LPQfdz2.png"
-    },
-    {
-      "title": "Kibris TV",
-      "titleHeader": "Cyprus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Kibris TV (Cyprus)",
-      "action": "video:https://old.kuzeykibris.tv/m3u8/kktv.m3u8",
-      "image": "https://i.imgur.com/5MJZPTo.png"
-    },
-    {
       "title": "RIK Sat",
-      "titleHeader": "Cyprus",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Cyprus",
+      "titleFooter": "720p HD",
       "playerLabel": "RIK Sat (Cyprus)",
       "action": "video:https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Logo_RIK_Sat_2017.svg/500px-Logo_RIK_Sat_2017.svg.png"

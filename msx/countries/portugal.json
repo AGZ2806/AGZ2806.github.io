@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Portugal (14)",
+  "headline": "Portugal (13)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,25 +18,25 @@
   },
   "items": [
     {
-      "title": "ADtv",
-      "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
-      "playerLabel": "ADtv (Portugal)",
-      "action": "video:https://playout172.livextend.cloud/liveiframe/_definst_/ngrp:liveartvabr_abr/playlist.m3u8",
-      "image": "https://i.imgur.com/FvlcU3z.png"
-    },
-    {
       "title": "CNN Portugal",
-      "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Portugal",
+      "titleFooter": "720p HD",
       "playerLabel": "CNN Portugal (Portugal)",
       "action": "video:https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8",
       "image": "https://i.imgur.com/NYH39xs.png"
     },
     {
+      "title": "ADtv",
+      "titleHeader": "Portugal",
+      "titleFooter": "HD Live",
+      "playerLabel": "ADtv (Portugal)",
+      "action": "video:https://playout172.livextend.cloud/liveiframe/_definst_/ngrp:liveartvabr_abr/playlist.m3u8",
+      "image": "https://i.imgur.com/FvlcU3z.png"
+    },
+    {
       "title": "Porto Canal",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Porto Canal (Portugal)",
       "action": "video:https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8",
       "image": "https://i.imgur.com/wsyvP2H.png"
@@ -44,7 +44,7 @@
     {
       "title": "RTP Açores",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTP Açores (Portugal)",
       "action": "video:https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/RTP_A%C3%A7ores_%282016%29.svg/500px-RTP_A%C3%A7ores_%282016%29.svg.png"
@@ -52,7 +52,7 @@
     {
       "title": "RTP Madeira",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTP Madeira (Portugal)",
       "action": "video:https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/en/a/ac/RTP_Madeira_2016.png"
@@ -60,7 +60,7 @@
     {
       "title": "RTP Memória",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTP Memória (Portugal)",
       "action": "video:https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/RtpMemoria_positivo_horiz_RGB.png"
@@ -68,7 +68,7 @@
     {
       "title": "RTP Mundo",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTP Mundo (Portugal)",
       "action": "video:https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RTP_Mundo.svg/330px-RTP_Mundo.svg.png"
@@ -76,7 +76,7 @@
     {
       "title": "RTP notícias",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTP notícias (Portugal)",
       "action": "video:https://streaming-live.rtp.pt/liverepeater/smil:rtpnHD.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Rtp3.png"
@@ -84,7 +84,7 @@
     {
       "title": "RTP África",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTP África (Portugal)",
       "action": "video:https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8",
       "image": "https://i.imgur.com/ISFNy17.png"
@@ -92,15 +92,23 @@
     {
       "title": "RTP1",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTP1 (Portugal)",
       "action": "video:https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/RTP1_-_Logo_2016.svg/500px-RTP1_-_Logo_2016.svg.png"
     },
     {
+      "title": "RTP2",
+      "titleHeader": "Portugal",
+      "titleFooter": "HD Live",
+      "playerLabel": "RTP2 (Portugal)",
+      "action": "video:https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/4d/Rtp2_2016_logo.png"
+    },
+    {
       "title": "RTP3",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTP3 (Portugal)",
       "action": "video:https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8?DVR=",
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Rtp3.png"
@@ -108,26 +116,10 @@
     {
       "title": "SIC",
       "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "SIC (Portugal)",
       "action": "video:https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8",
       "image": "https://i.imgur.com/SPMqiDG.png"
-    },
-    {
-      "title": "TVI",
-      "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
-      "playerLabel": "TVI (Portugal)",
-      "action": "video:https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/en/6/63/TVI_logo_2017.png"
-    },
-    {
-      "title": "RTP2",
-      "titleHeader": "Portugal",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTP2 (Portugal)",
-      "action": "video:https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/en/4/4d/Rtp2_2016_logo.png"
     }
   ]
 }

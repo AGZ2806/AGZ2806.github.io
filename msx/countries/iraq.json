@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Iraq (14)",
+  "headline": "Iraq (1)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,116 +18,12 @@
   },
   "items": [
     {
-      "title": "Al-Hurra",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Al-Hurra (Iraq)",
-      "action": "video:https://mbnvvideoingest-i.akamaihd.net/hls/live/1004673/MBNV_ALHURRA_MAIN/playlist.m3u8",
-      "image": "https://i.imgur.com/0izeu5z.png"
-    },
-    {
-      "title": "Al-Hurra Iraq",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Al-Hurra Iraq (Iraq)",
-      "action": "video:https://mbnvvideoingest-i.akamaihd.net/hls/live/1004674/MBNV_ALHURRA_IRAQ/playlist.m3u8",
-      "image": "https://i.imgur.com/mXBZEQP.png"
-    },
-    {
-      "title": "Al-Iraqiya",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Al-Iraqiya (Iraq)",
-      "action": "video:https://cdn.catiacast.video/abr/8d2ffb0aba244e8d9101a9488a7daa05/playlist.m3u8",
-      "image": "https://i.imgur.com/imdV6kL.png"
-    },
-    {
-      "title": "Al-Rafidain",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Al-Rafidain (Iraq)",
-      "action": "video:https://cdg8.edge.technocdn.com/arrafidaintv/abr_live/playlist.m3u8",
-      "image": "https://i.imgur.com/D78qG91.png"
-    },
-    {
-      "title": "Al-Rasheed",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Al-Rasheed (Iraq)",
-      "action": "video:https://media1.livaat.com/AL-RASHEED-HD/tracks-v1a1/playlist.m3u8",
-      "image": "https://i.imgur.com/SU9HbXY.png"
-    },
-    {
-      "title": "Al-Sharqiya",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Al-Sharqiya (Iraq)",
-      "action": "video:https://5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8",
-      "image": "https://i.imgur.com/bPYyXNf.png"
-    },
-    {
-      "title": "Al-Sharqiya News",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Al-Sharqiya News (Iraq)",
-      "action": "video:https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/playlist.m3u8",
-      "image": "https://i.imgur.com/P6p17ZY.jpg"
-    },
-    {
-      "title": "Alabbassia TV",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Alabbassia TV (Iraq)",
-      "action": "video:https://stream.alabbassia.com/live/alabbassia/index.m3u8",
-      "image": "https://i.imgur.com/BPyrjO5.png"
-    },
-    {
-      "title": "Dijlah Tarab",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Dijlah Tarab (Iraq)",
-      "action": "video:https://ghaasiflu.online/tarab/tracks-v1a1/playlist.m3u8",
-      "image": "https://i.imgur.com/2SBjjBQ.png"
-    },
-    {
       "title": "Dijlah TV",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Iraq",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Dijlah TV (Iraq)",
       "action": "video:https://ghaasiflu.online/Dijlah/index.m3u8",
       "image": "https://i.imgur.com/FJEeYiz.png"
-    },
-    {
-      "title": "iNEWS",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "iNEWS (Iraq)",
-      "action": "video:https://live.i-news.tv/hls/stream.m3u8",
-      "image": "https://i.imgur.com/PeuBkaH.png"
-    },
-    {
-      "title": "Iraq Future",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Iraq Future (Iraq)",
-      "action": "video:https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8",
-      "image": "https://i.imgur.com/Z7woTe5.png"
-    },
-    {
-      "title": "Turkmeneli TV",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Turkmeneli TV (Iraq)",
-      "action": "video:https://137840.global.ssl.fastly.net/edge/live_6b7c6e205afb11ebb010f5a331abaf98/playlist.m3u8",
-      "image": "https://i.imgur.com/iUhhg4B.png"
-    },
-    {
-      "title": "Zagros TV",
-      "titleHeader": "Iraq",
-      "titleFooter": "Live TV",
-      "playerLabel": "Zagros TV (Iraq)",
-      "action": "video:https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/UjIuIQX.png"
     }
   ]
 }

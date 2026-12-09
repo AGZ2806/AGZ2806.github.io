@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Italy (200)",
+  "headline": "Italy (194)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,1604 +18,1556 @@
   },
   "items": [
     {
-      "title": "Rete 8 Sport",
-      "titleHeader": "{txt:msx-green:LIVE} • Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Rete 8 Sport (Italy)",
-      "action": "video:https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8",
-      "image": "https://i.imgur.com/uUAjWlF.png"
-    },
-    {
-      "title": "Rai Sport",
-      "titleHeader": "{txt:msx-green:LIVE} • Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Rai Sport (Italy)",
-      "action": "video:https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5",
-      "image": "https://i.imgur.com/xsGljsb.png"
-    },
-    {
-      "title": "111 Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "111 Tv (Italy)",
-      "action": "video:https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8",
-      "image": "https://i.imgur.com/4jY8yAI.png"
-    },
-    {
-      "title": "12 Tv Parma",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "12 Tv Parma (Italy)",
-      "action": "video:https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8",
-      "image": "https://i.imgur.com/xnUgx6b.png"
-    },
-    {
-      "title": "4 You Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "4 You Tv (Italy)",
-      "action": "video:https://streamsrv2.nets-sr.com:19360/4youtv/4youtv.m3u8",
-      "image": "https://i.imgur.com/NN0cSbz.png"
-    },
-    {
-      "title": "AB Channel",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "AB Channel (Italy)",
-      "action": "video:https://tsw.streamingwebtv24.it:1936/abchanneltv/abchanneltv/playlist.m3u8",
-      "image": "https://i.imgur.com/k8EPLB9.png"
-    },
-    {
-      "title": "Abc Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Abc Tv (Italy)",
-      "action": "video:https://diretta.arcapuglia.it:8080/live/abctv/index.m3u8",
-      "image": "https://i.imgur.com/nVmIeTD.png"
-    },
-    {
-      "title": "Alma TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Alma TV (Italy)",
-      "action": "video:https://5f11919dca3bd.streamlock.net/almatv/almatv/playlist.m3u8",
-      "image": "https://i.imgur.com/Y8JiDwN.png"
-    },
-    {
-      "title": "Alpauno",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Alpauno (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/alpaunotv/alpaunotv/playlist.m3u8",
-      "image": "https://i.imgur.com/4QKFtUa.png"
-    },
-    {
       "title": "Alto Adige Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Alto Adige Tv (Italy)",
       "action": "video:https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8",
       "image": "https://i.imgur.com/S2sCFQi.png"
     },
     {
       "title": "AM Terni Television",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "AM Terni Television (Italy)",
       "action": "video:https://stream9.xdevel.com/video0s976364-1176/stream/playlist.m3u8",
       "image": "https://i.imgur.com/XLuIz5j.png"
     },
     {
-      "title": "Antenna 2 Bergamo",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Antenna 2 Bergamo (Italy)",
-      "action": "video:https://58f12ffd2447a.streamlock.net/Antenna2/livestream/playlist.m3u8",
-      "image": "https://i.imgur.com/NfvHIAw.png"
-    },
-    {
-      "title": "Antenna 3 Massa",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Antenna 3 Massa (Italy)",
-      "action": "video:https://media2021.rtvweb.com/antenna3massa/a3/playlist.m3u8",
-      "image": "https://i.imgur.com/CHDU86j.png"
-    },
-    {
-      "title": "Antenna 3 Veneto Nord Est",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Antenna 3 Veneto Nord Est (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/antennatreveneto/antennatreveneto.stream/playlist.m3u8",
-      "image": "https://i.imgur.com/NiVHLwp.png"
-    },
-    {
-      "title": "Antenna Sicilia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Antenna Sicilia (Italy)",
-      "action": "video:https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8",
-      "image": "https://i.imgur.com/8DOdqsE.png"
-    },
-    {
       "title": "Antenna Sud",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Antenna Sud (Italy)",
       "action": "video:https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/antennasud/master.m3u8",
       "image": "https://i.imgur.com/b8y6ImZ.png"
     },
     {
-      "title": "Antenna Sud Extra",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Antenna Sud Extra (Italy)",
-      "action": "video:https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/extra/master.m3u8",
-      "image": "https://i.imgur.com/6tBv8VD.png"
-    },
-    {
-      "title": "Aristanis SuperTv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Aristanis SuperTv (Italy)",
-      "action": "video:https://video2.azotosolutions.com:1936/supertvoristano/supertvoristano/playlist.m3u8",
-      "image": "https://i.imgur.com/v8PlAJO.png"
-    },
-    {
-      "title": "Arte Network Orler",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Arte Network Orler (Italy)",
-      "action": "video:https://tsw.streamingwebtv24.it:1936/artenetwork/artenetwork/playlist.m3u8",
-      "image": "https://i.imgur.com/DP5y0Er.png"
-    },
-    {
-      "title": "Aurora Arte",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Aurora Arte (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8",
-      "image": "https://i.imgur.com/BoLZ5wG.png"
-    },
-    {
-      "title": "Azzurra Tv Vco",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Azzurra Tv Vco (Italy)",
-      "action": "video:https://ed05.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8",
-      "image": "https://i.imgur.com/mSWw8uW.png"
-    },
-    {
       "title": "BeJoy.Kids",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "BeJoy.Kids (Italy)",
       "action": "video:https://stream.paroledivita.org/bejoy.m3u8",
       "image": "https://i.imgur.com/zuR9Go5.png"
     },
     {
-      "title": "Bella e Monella TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Bella e Monella TV (Italy)",
-      "action": "video:https://58d921499d3d3.streamlock.net/RadioBelllaemonellaTV/livestream/playlist.m3u8",
-      "image": "https://i.imgur.com/yZONx5f.png"
-    },
-    {
       "title": "Bergamo Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Bergamo Tv (Italy)",
       "action": "video:https://db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/playlist.m3u8?DVR",
       "image": "https://i.imgur.com/1doR6Vl.png"
     },
     {
-      "title": "BOM Channel",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "BOM Channel (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8",
-      "image": "https://i.imgur.com/hISoOK3.png"
-    },
-    {
-      "title": "ByoBlu",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "ByoBlu (Italy)",
-      "action": "video:https://09bd1346f7a44cc9ac230cc1cb22ca4f.msvdn.net/live/S39249178/EnTK3KeeN1Eg/playlist.m3u8",
-      "image": "https://i.imgur.com/1xaHGtU.png"
-    },
-    {
       "title": "Cafe Tv 24",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Cafe Tv 24 (Italy)",
       "action": "video:https://srvx1.selftv.video/cafe/live/playlist.m3u8",
       "image": "https://i.imgur.com/KbcbxFw.png"
     },
     {
       "title": "Calabria tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Calabria tv (Italy)",
       "action": "video:https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8",
       "image": "https://i.imgur.com/qWirucd.png"
     },
     {
-      "title": "Calabria Uno Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Calabria Uno Tv (Italy)",
-      "action": "video:https://635320cd397eb.streamlock.net/live/calabriaunolive/playlist.m3u8",
-      "image": "https://i.imgur.com/2TK1GQ5.png"
-    },
-    {
-      "title": "Camera dei Deputati",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Camera dei Deputati (Italy)",
-      "action": "video:https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8",
-      "image": "https://i.imgur.com/fqGn1k9.png"
-    },
-    {
-      "title": "Canale 10",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Canale 10 (Italy)",
-      "action": "video:https://nrvideo1.newradio.it:1936/desxcerbht/desxcerbht/playlist.m3u8",
-      "image": "https://i.imgur.com/KuQcjYV.png"
-    },
-    {
-      "title": "Canale 2",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Canale 2 (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/canale2/canale2/playlist.m3u8",
-      "image": "https://i.imgur.com/ETqDkS1.png"
-    },
-    {
-      "title": "Canale 21",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Canale 21 (Italy)",
-      "action": "video:https://ch21napoli-cdn.encoders.immergo.tv/master.m3u8",
-      "image": "https://i.imgur.com/mU6Cq89.png"
-    },
-    {
-      "title": "Canale 21 Extra",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Canale 21 Extra (Italy)",
-      "action": "video:https://ch21extra-cdn.encoders.immergo.tv/master.m3u8",
-      "image": "https://i.imgur.com/cDAsrBl.png"
-    },
-    {
-      "title": "Canale 74 Sicilia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Canale 74 Sicilia (Italy)",
-      "action": "video:https://stream.cp.ets-sistemi.it:1936/canale74/canale74/playlist.m3u8",
-      "image": "https://i.imgur.com/18JIVgu.png"
-    },
-    {
-      "title": "Canale 8 Campania",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Canale 8 Campania (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/canale8/canale8/playlist.m3u8",
-      "image": "https://i.imgur.com/ElAS2WC.png"
-    },
-    {
-      "title": "Canale Italia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Canale Italia (Italy)",
-      "action": "video:https://ovp-live.akamaized.net/ac115_live/canale1.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/QlwLRyh.png"
-    },
-    {
-      "title": "Carina Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Carina Tv (Italy)",
-      "action": "video:https://samson.streamerr.co:8081/carinatv/index.m3u8",
-      "image": "https://i.imgur.com/FMGcm6I.jpg"
-    },
-    {
-      "title": "Casa Italia 53",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Casa Italia 53 (Italy)",
-      "action": "video:https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/O4GQVCk.png"
-    },
-    {
-      "title": "Casa Sanremo Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Casa Sanremo Tv (Italy)",
-      "action": "video:https://router.xdevel.com/video0s975911-633/stream/playlist_dvr.m3u8",
-      "image": "https://i.imgur.com/WL3SFTs.png"
-    },
-    {
-      "title": "Cittaceleste Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Cittaceleste Tv (Italy)",
-      "action": "video:https://sportitaliaamd.akamaized.net/live/Cittaceleste/hls/A990687F506536598442FC5CD12C97CB78873FBA/index.m3u8",
-      "image": "https://i.imgur.com/9RVriNK.jpeg"
-    },
-    {
-      "title": "Company Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Company Tv (Italy)",
-      "action": "video:https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/IbabUDd.png"
-    },
-    {
-      "title": "Cremona 1",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Cremona 1 (Italy)",
-      "action": "video:https://cdn2.streamshow.it/cloud-cremona1/cremona1/playlist.m3u8",
-      "image": "https://i.imgur.com/a5d0F01.jpg"
-    },
-    {
-      "title": "Cusano Italia Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Cusano Italia Tv (Italy)",
-      "action": "video:https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8",
-      "image": "https://i.imgur.com/9F1sVjZ.png"
-    },
-    {
-      "title": "Cusano News 7",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Cusano News 7 (Italy)",
-      "action": "video:https://router.xdevel.com/video1s975363-1596/stream/playlist.m3u8",
-      "image": "https://i.imgur.com/L49Ie1Q.png"
-    },
-    {
       "title": "Deejay TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Deejay TV (Italy)",
       "action": "video:https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8",
       "image": "https://i.imgur.com/rlaKH6k.png"
     },
     {
-      "title": "Deluxe 139",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Deluxe 139 (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8",
-      "image": "https://i.imgur.com/kRexw3w.png"
-    },
-    {
-      "title": "Di.Tv 80",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Di.Tv 80 (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8",
-      "image": "https://i.imgur.com/kHxTsJw.png"
-    },
-    {
-      "title": "Di.Tv 92",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Di.Tv 92 (Italy)",
-      "action": "video:https://media2021.rtvweb.com/di_tv_92/live/playlist.m3u8",
-      "image": "https://i.imgur.com/g3SI08H.png"
-    },
-    {
       "title": "Discovery Channel",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Discovery Channel (Italy)",
       "action": "video:https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8",
       "image": "https://i.imgur.com/5IxIFJ0.png"
     },
     {
       "title": "DMAX",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "DMAX (Italy)",
       "action": "video:https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8",
       "image": "https://i.imgur.com/dmEmRX7.png"
     },
     {
-      "title": "Donna Shopping Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Donna Shopping Tv (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/fascinotv/fascinotv/playlist.m3u8",
-      "image": "https://i.imgur.com/oLDvx2T.png"
-    },
-    {
-      "title": "Donna TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Donna TV (Italy)",
-      "action": "video:https://5f11919dca3bd.streamlock.net/donnatv/donnatv/playlist.m3u8",
-      "image": "https://i.imgur.com/Aa1Abme.png"
-    },
-    {
-      "title": "E'live Brescia Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "E'live Brescia Tv (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8",
-      "image": "https://i.imgur.com/bZ3B7pi.png"
-    },
-    {
-      "title": "Easy Tv Canale 190",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Easy Tv Canale 190 (Italy)",
-      "action": "video:https://diretta.arcapuglia.it:8080/live/easytv/index.m3u8",
-      "image": "https://i.imgur.com/LKrVuRR.jpg"
-    },
-    {
-      "title": "Enjoy Television",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Enjoy Television (Italy)",
-      "action": "video:https://str27.fluid.stream/EnjoyTelevision/livestream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/04_enjoy_television1ad11f59484e0115.png"
-    },
-    {
-      "title": "Entella Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Entella Tv (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net:443/EntellaTV/EntellaTV/playlist.m3u8",
-      "image": "https://i.imgur.com/1VPXKrW.png"
-    },
-    {
-      "title": "Equos Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Equos Tv (Italy)",
-      "action": "video:https://dacastmmd.mmdlive.lldns.net/dacastmmd/2824fb123d5e44b797232c7abf8195da/playlist.m3u8",
-      "image": "https://i.imgur.com/YwyfNDF.png"
-    },
-    {
-      "title": "EQUtv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "EQUtv (Italy)",
-      "action": "video:https://ippicabetflag-live.morescreens.com/IPPICA_1_003/304p.m3u8",
-      "image": "https://i.imgur.com/x9Wdz7h.png"
-    },
-    {
-      "title": "Espansione Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Espansione Tv (Italy)",
-      "action": "video:https://srvx1.selftv.video/espansione/smil:live.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/mm9HKpD.png"
-    },
-    {
-      "title": "Esperia Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Esperia Tv (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8",
-      "image": "https://patbuweb.com/tivustream/chanlogoz/ita/esperiatv.png"
-    },
-    {
       "title": "Etna Espresso Channel",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Etna Espresso Channel (Italy)",
       "action": "video:https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8",
       "image": "https://i.imgur.com/hMUxytZ.png"
     },
     {
-      "title": "Euro Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Euro Tv (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8",
-      "image": "https://i.imgur.com/HCl5Zbu.png"
-    },
-    {
-      "title": "Extra Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Extra Tv (Italy)",
-      "action": "video:https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8",
-      "image": "https://i.imgur.com/KCBurST.png"
-    },
-    {
-      "title": "Fano Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Fano Tv (Italy)",
-      "action": "video:https://diretta.arcapuglia.it:8080/live/fanotv/index.m3u8",
-      "image": "https://i.imgur.com/orqEzJ6.png"
-    },
-    {
       "title": "Fascino Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Fascino Tv (Italy)",
       "action": "video:https://64b16f23efbee.streamlock.net/canale157/canale157/playlist.m3u8",
       "image": "https://i.imgur.com/4XYYY5B.png"
     },
     {
-      "title": "FM Tv Marche",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "FM Tv Marche (Italy)",
-      "action": "video:https://bbtv.intvstream.net:3988/hybrid/play.m3u8",
-      "image": "https://i.imgur.com/yY01NhL.jpg"
-    },
-    {
       "title": "Food Network",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Food Network (Italy)",
       "action": "video:https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8",
       "image": "https://i.imgur.com/i60OYr9.png"
     },
     {
-      "title": "GarganoTv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "GarganoTv (Italy)",
-      "action": "video:https://cdn80-ger.azotosolutions.com:8443/cdnedge3/smil:live3.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/OlJohKK.png"
-    },
-    {
       "title": "Giallo",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Giallo (Italy)",
       "action": "video:https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8",
       "image": "https://i.imgur.com/0PIRwZS.png"
     },
     {
-      "title": "Giornale Radio Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Giornale Radio Tv (Italy)",
-      "action": "video:https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8",
-      "image": "https://i.imgur.com/TMtvCLL.jpg"
-    },
-    {
-      "title": "Giovanni Paolo Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Giovanni Paolo Tv (Italy)",
-      "action": "video:https://media2021.rtvweb.com/giovannipaolotv/web/chunklist_w663456797.m3u8",
-      "image": "https://i.imgur.com/GH5eJE6.png"
-    },
-    {
-      "title": "Globo Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Globo Tv (Italy)",
-      "action": "video:https://nrvideo1.newradio.it:1936/awrgaebshj/awrgaebshj/playlist.m3u8",
-      "image": "https://i.imgur.com/lR08pb3.jpeg"
-    },
-    {
       "title": "Globus Television",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Globus Television (Italy)",
       "action": "video:https://cdn.cubws.com/live/globus.m3u8",
       "image": "https://i.imgur.com/yUTYqCv.png"
     },
     {
-      "title": "GO-TV Channel",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "GO-TV Channel (Italy)",
-      "action": "video:https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8",
-      "image": "https://i.imgur.com/xgjrAAn.png"
-    },
-    {
       "title": "Gold Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Gold Tv (Italy)",
       "action": "video:https://5f11919dca3bd.streamlock.net/goldtv/goldtv/playlist.m3u8",
       "image": "https://i.imgur.com/3rVi4kD.png"
     },
     {
-      "title": "GRP Televisione",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "GRP Televisione (Italy)",
-      "action": "video:https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5.m3u8",
-      "image": "https://i.imgur.com/1zNPpVE.png"
-    },
-    {
-      "title": "GS Channel",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "GS Channel (Italy)",
-      "action": "video:https://rst.saiuzwebnetwork.it:8081/retereggio/index.m3u8",
-      "image": "https://i.imgur.com/ExfxCRv.png"
-    },
-    {
       "title": "HGTV – Home & Garden Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "HGTV – Home & Garden Tv (Italy)",
       "action": "video:https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8",
       "image": "https://i.imgur.com/emLNC0U.png"
     },
     {
-      "title": "Icaro Tv Rimini",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Icaro Tv Rimini (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8",
-      "image": "https://i.imgur.com/z05VSSN.png"
-    },
-    {
-      "title": "Idea Plus",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Idea Plus (Italy)",
-      "action": "video:https://rst.saiuzwebnetwork.it:19360/teleidea/teleidea.m3u8",
-      "image": "https://i.imgur.com/2edmxYF.png"
-    },
-    {
-      "title": "Italia 2 Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Italia 2 Tv (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8",
-      "image": "https://i.imgur.com/ISbxfY0.png"
-    },
-    {
-      "title": "Italia 7",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Italia 7 (Italy)",
-      "action": "video:https://5f11919dca3bd.streamlock.net/italia7/italia7/playlist.m3u8",
-      "image": "https://i.imgur.com/YBXkY4w.png"
-    },
-    {
-      "title": "Italia 8 Prestige",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Italia 8 Prestige (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/italia8prestige/italia8prestige/playlist.m3u8",
-      "image": "https://i.imgur.com/uDxWI4a.png"
-    },
-    {
-      "title": "Italia Channel",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Italia Channel (Italy)",
-      "action": "video:https://stream1.aswifi.it/italiachannel/stream/index.m3u8",
-      "image": "https://i.imgur.com/zuuKXGv.png"
-    },
-    {
-      "title": "Iunior Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Iunior Tv (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8",
-      "image": "https://i.imgur.com/9jeNlLE.png"
-    },
-    {
-      "title": "L'Altro Corriere Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "L'Altro Corriere Tv (Italy)",
-      "action": "video:https://stream.cp.ets-sistemi.it:1936/laltrocorriere-tv/laltrocorriere-tv/playlist.m3u8",
-      "image": "https://i.imgur.com/dgj79J3.png"
-    },
-    {
-      "title": "La Nuova Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "La Nuova Tv (Italy)",
-      "action": "video:https://5dcabf026b188.streamlock.net/lanuovatvbas/livestream/playlist.m3u8",
-      "image": "https://i.imgur.com/wg8FhdN.png"
-    },
-    {
       "title": "La Tenda Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "La Tenda Tv (Italy)",
       "action": "video:https://2-fss-1.streamhoster.com/pl_148/206202-2980948-1/playlist.m3u8",
       "image": "https://i.imgur.com/XnBp0hT.png"
     },
     {
-      "title": "La tr3 Marsala",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "La tr3 Marsala (Italy)",
-      "action": "video:https://tsw.streamingwebtv24.it:1936/eslife1/eslife1/playlist.m3u8",
-      "image": "https://i.imgur.com/XlxpfEx.png"
-    },
-    {
-      "title": "La7",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "La7 (Italy)",
-      "action": "video:https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8",
-      "image": "https://i.imgur.com/F90mpSa.png"
-    },
-    {
-      "title": "La7 Cinema",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "La7 Cinema (Italy)",
-      "action": "video:https://viamotionhsi.netplus.ch/live/eds/la7d/browser-HLS8/la7d.m3u8",
-      "image": "https://i.imgur.com/khPweok.png"
-    },
-    {
       "title": "Lab Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Lab Tv (Italy)",
       "action": "video:https://customer-yzibk50951uq418a.cloudflarestream.com/a58893dee4b9922a75e41b4ec4243f84/manifest/video.m3u8",
       "image": "https://i.imgur.com/OpRS6Fl.png"
     },
     {
-      "title": "LaC News 24",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "LaC News 24 (Italy)",
-      "action": "video:https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8",
-      "image": "https://i.imgur.com/02vCECa.png"
-    },
-    {
-      "title": "LaC Tv Calabria",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "LaC Tv Calabria (Italy)",
-      "action": "video:https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8",
-      "image": "https://i.imgur.com/2Ef6crS.png"
-    },
-    {
       "title": "Lazio Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Lazio Tv (Italy)",
       "action": "video:https://5f11919dca3bd.streamlock.net/laziotv/laziotv/playlist.m3u8",
       "image": "https://i.imgur.com/DAj5Uwb.png"
     },
     {
       "title": "Lira Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Lira Tv (Italy)",
       "action": "video:https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8",
       "image": "https://i.imgur.com/S0ReVEo.png"
     },
     {
-      "title": "Lombardia Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Lombardia Tv (Italy)",
-      "action": "video:https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8",
-      "image": "https://i.imgur.com/aksVy9f.jpg"
-    },
-    {
-      "title": "Love in Venice",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Love in Venice (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/loveinvenice/loveinvenice.stream/playlist.m3u8",
-      "image": "https://i.imgur.com/lLBzzce.png"
-    },
-    {
-      "title": "Lucania Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Lucania Tv (Italy)",
-      "action": "video:https://cdn15.streamshow.it/cloud-lucaniatv/lucaniatv/playlist.m3u8",
-      "image": "https://i.imgur.com/wuUNVR5.png"
-    },
-    {
       "title": "Made in BO",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Made in BO (Italy)",
       "action": "video:https://srvx1.selftv.video/dmchannel/live/playlist.m3u8",
       "image": "https://i.imgur.com/WFnrMS0.png"
     },
     {
       "title": "MAN-GA",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "MAN-GA (Italy)",
       "action": "video:https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u",
       "image": "https://i.imgur.com/8a6WYU2.png"
     },
     {
       "title": "Maria Vision",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Maria Vision (Italy)",
       "action": "video:https://1601580044.rsc.cdn77.org/live/_jcn_/amls:CHANNEL_2/playlist.m3u8",
       "image": "https://i.imgur.com/fdx5YXi.png"
     },
     {
-      "title": "Matrix Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Matrix Tv (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/GrandeItalia/GrandeItalia/playlist.m3u8",
-      "image": "https://i.imgur.com/m1HeXrn.png"
-    },
-    {
       "title": "Mediaset Italia - America",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Mediaset Italia - America (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8",
       "image": "https://i.imgur.com/oh8ihqr.png"
     },
     {
       "title": "Mediaset Italia - Australia e Asia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Mediaset Italia - Australia e Asia (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8",
       "image": "https://i.imgur.com/oh8ihqr.png"
     },
     {
       "title": "Mediaset Italia - Europa e Africa",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Mediaset Italia - Europa e Africa (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8",
       "image": "https://i.imgur.com/oh8ihqr.png"
     },
     {
-      "title": "Mediterranea Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Mediterranea Tv (Italy)",
-      "action": "video:https://stream10.xdevel.com/video1s975675-1403/stream/playlist.m3u8",
-      "image": "https://i.imgur.com/GUTOqRt.png"
-    },
-    {
-      "title": "Medjugorje Italia Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Medjugorje Italia Tv (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8",
-      "image": "https://i.imgur.com/hkZScXf.png"
-    },
-    {
-      "title": "Medjugorje Tv Puglia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Medjugorje Tv Puglia (Italy)",
-      "action": "video:https://diretta.arcapuglia.it:8080/live/medjugorietv/index.m3u8",
-      "image": "https://i.imgur.com/IWBeddh.png"
-    },
-    {
-      "title": "Minformo Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Minformo Tv (Italy)",
-      "action": "video:https://5db313b643fd8.streamlock.net:443/MinformoTV/MinformoTV/playlist.m3u8",
-      "image": "https://i.imgur.com/VJNtnZM.jpg"
-    },
-    {
-      "title": "Motori Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Motori Tv (Italy)",
-      "action": "video:https://64b16f23efbee.streamlock.net/servizio01/servizio01/playlist.m3u8",
-      "image": "https://i.imgur.com/NWXQKbl.png"
-    },
-    {
-      "title": "News24 City",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "News24 City (Italy)",
-      "action": "video:https://dc3.telesveva.com:4433/news24.mp4",
-      "image": "https://i.imgur.com/dak9AtV.png"
-    },
-    {
       "title": "Nove",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Nove (Italy)",
       "action": "video:https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8",
       "image": "https://i.imgur.com/Hp723RU.png"
     },
     {
-      "title": "NTI Canale 271",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "NTI Canale 271 (Italy)",
-      "action": "video:https://www.ntimedia.it/video/S0B/S0B_master.m3u8",
-      "image": "https://i.imgur.com/zlmcUe0.jpg"
-    },
-    {
-      "title": "Nuova Tv 1",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Nuova Tv 1 (Italy)",
-      "action": "video:https://nuovatv.net:8443/tv/stream.m3u8",
-      "image": "https://i.imgur.com/1yqTZhR.png"
-    },
-    {
-      "title": "Nuova Tv 2",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Nuova Tv 2 (Italy)",
-      "action": "video:https://nuovatv.net:8443/tv2/stream.m3u8",
-      "image": "https://i.imgur.com/0vauyV3.png"
-    },
-    {
       "title": "Nuova TV Nazionale",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Nuova TV Nazionale (Italy)",
       "action": "video:https://stream4.xdevel.com/video0s975955-782/stream/playlist.m3u8",
       "image": "https://i.imgur.com/QWlRuXg.png"
     },
     {
-      "title": "Nuvola Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Nuvola Tv (Italy)",
-      "action": "video:https://stream.nuvola.tv:8181/memfs/4aaa6328-1879-4ebf-b18a-498146d0c61c.m3u8",
-      "image": "https://i.imgur.com/EDGez2x.png"
-    },
-    {
-      "title": "Odeon 24",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Odeon 24 (Italy)",
-      "action": "video:https://streaming.softwarecreation.it/Odeon/Odeon/manifest.m3u8",
-      "image": "https://i.imgur.com/M1tVBuH.png"
-    },
-    {
-      "title": "Ofanto Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Ofanto Tv (Italy)",
-      "action": "video:https://videostream.isgm.it:3276/live/tvofantolive.m3u8",
-      "image": "https://i.imgur.com/UCgATWn.png"
-    },
-    {
-      "title": "Onda Novara Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Onda Novara Tv (Italy)",
-      "action": "video:https://585b674743bbb.streamlock.net/9006/9006/playlist.m3u8",
-      "image": "https://i.imgur.com/Qoh9CFy.png"
-    },
-    {
-      "title": "Onda Tv Sicilia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Onda Tv Sicilia (Italy)",
-      "action": "video:https://5926fc9c7c5b2.streamlock.net/9040/9040/playlist.m3u8",
-      "image": "https://i.imgur.com/0c5Y6lr.png"
-    },
-    {
-      "title": "Ora Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Ora Tv (Italy)",
-      "action": "video:https://5db313b643fd8.streamlock.net/OraTv/OraTv/playlist.m3u8",
-      "image": "https://i.imgur.com/clWVrvE.png"
-    },
-    {
-      "title": "Orler Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Orler Tv (Italy)",
-      "action": "video:https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8",
-      "image": "https://i.imgur.com/dBkxD8e.png"
-    },
-    {
-      "title": "Otto Channel",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Otto Channel (Italy)",
-      "action": "video:https://ottop-live-meride.akamaized.net/hls/live/2039996/ch1/playlist.m3u8",
-      "image": "https://i.imgur.com/HRonD2N.png"
-    },
-    {
       "title": "Padre Pio Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Padre Pio Tv (Italy)",
       "action": "video:https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8",
       "image": "https://i.imgur.com/7ajxEPH.png"
     },
     {
-      "title": "Paradise Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Paradise Tv (Italy)",
-      "action": "video:https://tsw.streamingwebtv24.it:1936/paradisetv/paradisetv/playlist.m3u8",
-      "image": "https://i.imgur.com/okIBfIb.jpg"
-    },
-    {
       "title": "Parole di Vita",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Parole di Vita (Italy)",
       "action": "video:https://stream.paroledivita.org/paroledivita.m3u8",
       "image": "https://i.imgur.com/M9mIiZD.png"
     },
     {
-      "title": "Partenope Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Partenope Tv (Italy)",
-      "action": "video:https://diretta.arcapuglia.it:8080/live/partenope/index.m3u8",
-      "image": "https://i.imgur.com/FtuWkj1.png"
-    },
-    {
-      "title": "Peer Tv Alto Adige",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Peer Tv Alto Adige (Italy)",
-      "action": "video:https://iptv.peer.biz/live/peertv-it.m3u8",
-      "image": "https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png"
-    },
-    {
-      "title": "Peer TV Südtirol",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Peer TV Südtirol (Italy)",
-      "action": "video:https://iptv.peer.biz/live/peertv.m3u8",
-      "image": "https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png"
-    },
-    {
-      "title": "Pop Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Pop Tv (Italy)",
-      "action": "video:https://stream1.aswifi.it/poptelevision/live/index.m3u8",
-      "image": "https://i.imgur.com/TeolCu9.png"
-    },
-    {
-      "title": "Prima Tv Napoli",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Prima Tv Napoli (Italy)",
-      "action": "video:https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8",
-      "image": "https://i.imgur.com/yPuQeEy.jpg"
-    },
-    {
-      "title": "Prima Tv Sicilia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Prima Tv Sicilia (Italy)",
-      "action": "video:https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8",
-      "image": "https://i.imgur.com/br45JER.png"
-    },
-    {
-      "title": "PrimaFREE",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "PrimaFREE (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8",
-      "image": "https://i.imgur.com/YrSSmOL.png"
-    },
-    {
-      "title": "Primantenna Torino",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Primantenna Torino (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8",
-      "image": "https://i.imgur.com/sqEcPFs.gif"
-    },
-    {
       "title": "Primocanale",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Primocanale (Italy)",
       "action": "video:https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8",
       "image": "https://i.imgur.com/xWF1A1U.png"
     },
     {
-      "title": "Promovideo Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Promovideo Tv (Italy)",
-      "action": "video:https://media2021.rtvweb.com/promovideo_web/promovideo/playlist.m3u8",
-      "image": "https://i.imgur.com/MwK9HVG.png"
-    },
-    {
-      "title": "QVC",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "QVC (Italy)",
-      "action": "video:https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8",
-      "image": "https://i.imgur.com/Ea7iUX2.png"
-    },
-    {
-      "title": "Radio 3M InBlu",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio 3M InBlu (Italy)",
-      "action": "video:https://stream.mariatvcdn.com/telemistrettaradio/900bfcc0f9012ea272584fd5ff5281b8.sdp/playlist.m3u8",
-      "image": "https://i.imgur.com/d7O7Uqa.png"
-    },
-    {
-      "title": "Radio 51 Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio 51 Tv (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/canale51/canale51/chunklist_w1193883900.m3u8",
-      "image": "https://uaznao.com/wp-content/uploads/2023/03/radio51.png"
-    },
-    {
-      "title": "Radio Arancia TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Arancia TV (Italy)",
-      "action": "video:https://stream3.xdevel.com/video0s975447-164/stream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/05_radio_arancia_tv84cccbbd33923281.png"
-    },
-    {
-      "title": "Radio Bianconera TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Bianconera TV (Italy)",
-      "action": "video:https://tmw.fluid.stream/RadioBianconeraTV/livestream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/06_radio_bianconera_tv4a5c7bf00662f7ba.png"
-    },
-    {
-      "title": "Radio Birikina Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Birikina Tv (Italy)",
-      "action": "video:https://tvd-bk.fluid.stream/RadioBirikinaTV/livestream/chunklist_w84398277.m3u8",
-      "image": "https://uaznao.com/wp-content/uploads/2023/03/radiobirikina.png"
-    },
-    {
-      "title": "Radio Bruno Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Bruno Tv (Italy)",
-      "action": "video:https://router.xdevel.com/video0s975758-473/stream/playlist.m3u8",
-      "image": "https://i.imgur.com/y4vKE83.png"
-    },
-    {
-      "title": "Radio Delta 1 TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Delta 1 TV (Italy)",
-      "action": "video:https://stream6.xdevel.com/video0s976486-1271/stream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/07_radio_delta_1_tvc17419f8a8df1da6.png"
-    },
-    {
-      "title": "Radio Digiesse TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Digiesse TV (Italy)",
-      "action": "video:https://w1.mediastreaming.it/digiesse/livestream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/08_radio_digiesse_tv62f4f919c0d901ef.png"
-    },
-    {
-      "title": "Radio Ibiza",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Ibiza (Italy)",
-      "action": "video:https://str48.fluid.stream/RadioIbizaTV/livestream/playlist.m3u8",
-      "image": "https://i.imgur.com/uu0DHY5.png"
-    },
-    {
-      "title": "Radio Iglesias Visual Radio",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Iglesias Visual Radio (Italy)",
-      "action": "video:https://59d7d6f47d7fc.streamlock.net/visualradio/visualradio/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/09_radio_iglesias_visual_radio0c4227f7a483885d.png"
-    },
-    {
-      "title": "Radio Immagine Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Immagine Tv (Italy)",
-      "action": "video:https://media.velcom.it:8081/RadioImmagineTV/index.fmp4.m3u8",
-      "image": "https://i.imgur.com/iQlXRAB.png"
-    },
-    {
-      "title": "Radio Italia Cina Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Italia Cina Tv (Italy)",
-      "action": "video:https://585b674743bbb.streamlock.net/9054/9054/playlist.m3u8",
-      "image": "https://i.imgur.com/QGkyrO3.png"
-    },
-    {
-      "title": "Radio Juke Box TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Juke Box TV (Italy)",
-      "action": "video:https://5926fc9c7c5b2.streamlock.net/9108/9108/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/10_radio_juke_box_tvaf2d724a9b16146f.png"
-    },
-    {
-      "title": "Radio Kiss Kiss Italia TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Kiss Kiss Italia TV (Italy)",
-      "action": "video:https://58f12ffd2447a.streamlock.net/KKTV01/livestream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/11_radio_kiss_kiss_italia_tv14a58fd92334188a.png"
-    },
-    {
-      "title": "Radio Kiss Kiss Napoli TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Kiss Kiss Napoli TV (Italy)",
-      "action": "video:https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/12_radio_kiss_kiss_napoli_tv9bfaa8b980862ccb.png"
-    },
-    {
-      "title": "Radio KISS KISS TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio KISS KISS TV (Italy)",
-      "action": "video:https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/UTStxDW.png"
-    },
-    {
-      "title": "Radio Libertà",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Libertà (Italy)",
-      "action": "video:https://router.xdevel.com/video0s975360-67/stream/playlist_dvr.m3u8",
-      "image": "https://i.imgur.com/HRvPlf5.png"
-    },
-    {
-      "title": "Radio m2o Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio m2o Tv (Italy)",
-      "action": "video:https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8",
-      "image": "https://i.imgur.com/wl30UFj.png"
-    },
-    {
-      "title": "Radio Monte Kronio Tv (R.M.K.)",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Monte Kronio Tv (R.M.K.) (Italy)",
-      "action": "video:https://648026e87a75e.streamlock.net/rmktv/rmktv/playlist.m3u8",
-      "image": "https://i.imgur.com/t0I2Shi.jpg"
-    },
-    {
-      "title": "Radio Norba Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Norba Tv (Italy)",
-      "action": "video:https://router.xdevel.com/video0s975885-462/stream/playlist_dvr.m3u8",
-      "image": "https://i.imgur.com/qftBPM9.png"
-    },
-    {
-      "title": "Radio Number One TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Number One TV (Italy)",
-      "action": "video:https://56b50ada2d659.streamlock.net/RN1TV/livestream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/14_radio_number_one_tv7003522663a1b412.png"
-    },
-    {
-      "title": "Radio Padova TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Padova TV (Italy)",
-      "action": "video:https://58d921499d3d3.streamlock.net/RadioPadova/livestream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/15_radio_padova_tv46f0206ee59dba68.png"
-    },
-    {
-      "title": "Radio Piter Pan Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Piter Pan Tv (Italy)",
-      "action": "video:https://tvd-piter.fluid.stream/RadioPiterpanTV/livestream/chunklist_w1866496033.m3u8",
-      "image": "https://uaznao.com/wp-content/uploads/2023/03/radiopiterpan.png"
-    },
-    {
-      "title": "Radio Punto Zero TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Punto Zero TV (Italy)",
-      "action": "video:https://58d921499d3d3.streamlock.net/RPZ/livestream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/16_radio_punto_zero_tvb293db9d29587093.png"
-    },
-    {
-      "title": "Radio Radio Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Radio Tv (Italy)",
-      "action": "video:https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_22f84390fe1411ed919df3da85a483cc/rewind-14400.m3u8",
-      "image": "https://i.imgur.com/iKuRg2b.png"
-    },
-    {
-      "title": "Radio Radiosa Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Radiosa Tv (Italy)",
-      "action": "video:https://stream7.zivoli.it/radiosatv/radiosatv/playlist.m3u8",
-      "image": "https://i.imgur.com/8kqyxvz.png"
-    },
-    {
-      "title": "Radio Ritmo 80 TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Ritmo 80 TV (Italy)",
-      "action": "video:https://tvd-rit80.fluid.stream/Ritmo80TV/livestream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/17_radio_ritmo_80_tv695eff878745049b.png"
-    },
-    {
-      "title": "Radio Roma",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Roma (Italy)",
-      "action": "video:https://585b674743bbb.streamlock.net/9044/9044/playlist.m3u8",
-      "image": "https://i.imgur.com/RKvfStm.png"
-    },
-    {
-      "title": "Radio Roma Television",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Roma Television (Italy)",
-      "action": "video:https://5926fc9c7c5b2.streamlock.net/rtfeunawfu/rtfeunawfu/playlist.m3u8",
-      "image": "https://i.imgur.com/RKvfStm.png"
-    },
-    {
-      "title": "Radio Studio TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Studio TV (Italy)",
-      "action": "video:https://stream10.xdevel.com/video0s978116-2477/stream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/18_radio_studio_tv037362682a113768.png"
-    },
-    {
-      "title": "Radio Taormina TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Taormina TV (Italy)",
-      "action": "video:https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/19_radio_taormina_tvd6556d66aa925cb7.png"
-    },
-    {
-      "title": "Radio Televisione Sarda",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Televisione Sarda (Italy)",
-      "action": "video:https://stream.ejatv.com/memfs/dff807e1-b3b2-49f5-92d6-5b178be4eb6d.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/20_radio_televisione_sarda1e0f712e2f44bb50.png"
-    },
-    {
-      "title": "Radio Tivù Azzurra",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio Tivù Azzurra (Italy)",
-      "action": "video:https://video.azotosolutions.com:9553/radiotivuazzurralive/radiotivuazzurralive/playlist.m3u8",
-      "image": "https://hostux.pics/images/2026/09/11/21_radio_tivu_azzurra44ecaf55746f67ba.png"
-    },
-    {
-      "title": "Radio TV Serie A",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio TV Serie A (Italy)",
-      "action": "video:https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/index%2Em3u8",
-      "image": "https://i.imgur.com/2AvxGJF.png"
-    },
-    {
-      "title": "Radio ZETA",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio ZETA (Italy)",
-      "action": "video:https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8",
-      "image": "https://i.imgur.com/0MgCm1n.png"
+      "title": "R101 TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "R101 TV (Italy)",
+      "action": "video:https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8",
+      "image": "https://i.imgur.com/mWeEa9T.png"
     },
     {
       "title": "Radio24-IlSole24OreTV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Radio24-IlSole24OreTV (Italy)",
       "action": "video:https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8",
       "image": "https://i.imgur.com/NTqrdWW.png"
     },
     {
       "title": "RadioFreccia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "RadioFreccia (Italy)",
       "action": "video:https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist.m3u8",
       "image": "https://i.imgur.com/J5N9F7Z.png"
     },
     {
-      "title": "RadioItaliaTV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "RadioItaliaTV (Italy)",
-      "action": "video:https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8",
-      "image": "https://i.imgur.com/4VCEJuJ.png"
-    },
-    {
       "title": "Rai 1",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai 1 (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8",
       "image": "https://i.imgur.com/CAx7yRm.png"
     },
     {
       "title": "Rai 2",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai 2 (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8",
       "image": "https://i.imgur.com/zA0PTcs.png"
     },
     {
       "title": "Rai 3",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai 3 (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8",
       "image": "https://i.imgur.com/9kuQCIi.png"
     },
     {
       "title": "Rai Italia Asia e Australia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai Italia Asia e Australia (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8",
       "image": "https://i.imgur.com/riXPOTh.png"
     },
     {
       "title": "Rai Italia Europa e Africa",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai Italia Europa e Africa (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8",
       "image": "https://i.imgur.com/riXPOTh.png"
     },
     {
       "title": "Rai Italia Nord America",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai Italia Nord America (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.m3u8",
       "image": "https://i.imgur.com/riXPOTh.png"
     },
     {
       "title": "Rai Italia Sud America",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai Italia Sud America (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8",
       "image": "https://i.imgur.com/riXPOTh.png"
     },
     {
       "title": "Rai News 24",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai News 24 (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
       "image": "https://i.imgur.com/gdzGwB6.png"
     },
     {
-      "title": "Rai Premium",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Rai Premium (Italy)",
-      "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RaiPremium/Live.m3u8",
-      "image": "https://i.imgur.com/RKI4nFy.png"
-    },
-    {
-      "title": "Rai Radio 2 Visual Radio",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Rai Radio 2 Visual Radio (Italy)",
-      "action": "video:https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=5674080&output=7&forceUserAgent=rainet/4.0.5",
-      "image": "https://i.imgur.com/nVBet0h.png"
-    },
-    {
       "title": "Rai Scuola",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai Scuola (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8",
       "image": "https://i.imgur.com/tmtJW6s.png"
     },
     {
       "title": "Rai Storia",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai Storia (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8",
       "image": "https://i.imgur.com/K8y5q8x.png"
     },
     {
       "title": "Rai World Premium",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Rai World Premium (Italy)",
       "action": "video:https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8",
       "image": "https://i.imgur.com/q1EHOhz.png"
     },
     {
-      "title": "Ran Friul",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Ran Friul (Italy)",
-      "action": "video:https://load-balancer.azotosolutions.com/cdnedge34/ranfriul/playlist.m3u8",
-      "image": "https://i.imgur.com/Qs5eQPM.png"
-    },
-    {
-      "title": "RDE Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "RDE Tv (Italy)",
-      "action": "video:https://rst2.saiuzwebnetwork.it:8081/rdetrieste/index.m3u8",
-      "image": "https://i.imgur.com/NiwPlrr.png"
-    },
-    {
       "title": "RDS Social TV",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "RDS Social TV (Italy)",
       "action": "video:https://stream.rdstv.radio/index.m3u8",
       "image": "https://i.imgur.com/TY6FhqI.png"
     },
     {
       "title": "Real Time",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Real Time (Italy)",
       "action": "video:https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
       "image": "https://i.imgur.com/9dcTYg1.png"
     },
     {
-      "title": "Reggio Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Reggio Tv (Italy)",
-      "action": "video:https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8",
-      "image": "https://i.imgur.com/merrg2C.png"
+      "title": "Rete Tv Italia",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Rete Tv Italia (Italy)",
+      "action": "video:https://57068da1deb21.streamlock.net/retetvitalia/retetvitalia/playlist.m3u8",
+      "image": "https://i.imgur.com/lXGWoV9.png"
     },
     {
-      "title": "Rei Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Rei Tv (Italy)",
-      "action": "video:https://5f22d76e220e1.streamlock.net/reitv/reitv/playlist.m3u8",
-      "image": "https://i.imgur.com/YNRWFOo.png"
+      "title": "RTC Quarta Rete",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "RTC Quarta Rete (Italy)",
+      "action": "video:https://msh0232.stream.seeweb.it/live/stream00.sdp/playlist.m3u8",
+      "image": "https://i.imgur.com/rFGA6qL.png"
+    },
+    {
+      "title": "RTC Telecalabria",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "RTC Telecalabria (Italy)",
+      "action": "video:https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/tTYLcuh.jpg"
+    },
+    {
+      "title": "RTL 102.5",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "RTL 102.5 (Italy)",
+      "action": "video:https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8",
+      "image": "https://i.imgur.com/KdissvS.png"
+    },
+    {
+      "title": "RTL 102.5 Traffic",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "RTL 102.5 Traffic (Italy)",
+      "action": "video:https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8",
+      "image": "https://i.imgur.com/GH7byqm.jpeg"
+    },
+    {
+      "title": "Rttr",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Rttr (Italy)",
+      "action": "video:https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/z7xMArA.png"
+    },
+    {
+      "title": "Super J Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Super J Tv (Italy)",
+      "action": "video:https://59d39900ebfb8.streamlock.net/SuperJtv/SuperJtv/playlist.m3u8",
+      "image": "https://i.imgur.com/5oy5Nuu.png"
+    },
+    {
+      "title": "TGCOM 24",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "TGCOM 24 (Italy)",
+      "action": "video:https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8",
+      "image": "https://i.imgur.com/xautVD8.png"
+    },
+    {
+      "title": "Turbo",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Turbo (Italy)",
+      "action": "video:https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8",
+      "image": "https://i.imgur.com/TjjVjV0.png"
+    },
+    {
+      "title": "Antenna Sicilia",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Antenna Sicilia (Italy)",
+      "action": "video:https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8",
+      "image": "https://i.imgur.com/8DOdqsE.png"
+    },
+    {
+      "title": "111 Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "111 Tv (Italy)",
+      "action": "video:https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8",
+      "image": "https://i.imgur.com/4jY8yAI.png"
+    },
+    {
+      "title": "Alpauno",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Alpauno (Italy)",
+      "action": "video:https://5f22d76e220e1.streamlock.net/alpaunotv/alpaunotv/playlist.m3u8",
+      "image": "https://i.imgur.com/4QKFtUa.png"
+    },
+    {
+      "title": "Antenna 2 Bergamo",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Antenna 2 Bergamo (Italy)",
+      "action": "video:https://58f12ffd2447a.streamlock.net/Antenna2/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/NfvHIAw.png"
+    },
+    {
+      "title": "Antenna Sud Extra",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Antenna Sud Extra (Italy)",
+      "action": "video:https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/extra/master.m3u8",
+      "image": "https://i.imgur.com/6tBv8VD.png"
+    },
+    {
+      "title": "Bella e Monella TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Bella e Monella TV (Italy)",
+      "action": "video:https://58d921499d3d3.streamlock.net/RadioBelllaemonellaTV/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/yZONx5f.png"
+    },
+    {
+      "title": "BOM Channel",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "BOM Channel (Italy)",
+      "action": "video:https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8",
+      "image": "https://i.imgur.com/hISoOK3.png"
+    },
+    {
+      "title": "Canale 21",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Canale 21 (Italy)",
+      "action": "video:https://ch21napoli-cdn.encoders.immergo.tv/master.m3u8",
+      "image": "https://i.imgur.com/mU6Cq89.png"
+    },
+    {
+      "title": "Canale 21 Extra",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Canale 21 Extra (Italy)",
+      "action": "video:https://ch21extra-cdn.encoders.immergo.tv/master.m3u8",
+      "image": "https://i.imgur.com/cDAsrBl.png"
+    },
+    {
+      "title": "Cittaceleste Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Cittaceleste Tv (Italy)",
+      "action": "video:https://sportitaliaamd.akamaized.net/live/Cittaceleste/hls/A990687F506536598442FC5CD12C97CB78873FBA/index.m3u8",
+      "image": "https://i.imgur.com/9RVriNK.jpeg"
+    },
+    {
+      "title": "Company Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Company Tv (Italy)",
+      "action": "video:https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/IbabUDd.png"
+    },
+    {
+      "title": "E'live Brescia Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "E'live Brescia Tv (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8",
+      "image": "https://i.imgur.com/bZ3B7pi.png"
+    },
+    {
+      "title": "Enjoy Television",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Enjoy Television (Italy)",
+      "action": "video:https://str27.fluid.stream/EnjoyTelevision/livestream/playlist.m3u8",
+      "image": "https://hostux.pics/images/2026/09/11/04_enjoy_television1ad11f59484e0115.png"
+    },
+    {
+      "title": "Esperia Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Esperia Tv (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8",
+      "image": "https://patbuweb.com/tivustream/chanlogoz/ita/esperiatv.png"
+    },
+    {
+      "title": "GRP Televisione",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "GRP Televisione (Italy)",
+      "action": "video:https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5.m3u8",
+      "image": "https://i.imgur.com/1zNPpVE.png"
+    },
+    {
+      "title": "Icaro Tv Rimini",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Icaro Tv Rimini (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8",
+      "image": "https://i.imgur.com/z05VSSN.png"
+    },
+    {
+      "title": "Italia 2 Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Italia 2 Tv (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8",
+      "image": "https://i.imgur.com/ISbxfY0.png"
+    },
+    {
+      "title": "La7",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "La7 (Italy)",
+      "action": "video:https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8",
+      "image": "https://i.imgur.com/F90mpSa.png"
+    },
+    {
+      "title": "LaC News 24",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "LaC News 24 (Italy)",
+      "action": "video:https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8",
+      "image": "https://i.imgur.com/02vCECa.png"
+    },
+    {
+      "title": "LaC Tv Calabria",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "LaC Tv Calabria (Italy)",
+      "action": "video:https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8",
+      "image": "https://i.imgur.com/2Ef6crS.png"
+    },
+    {
+      "title": "NTI Canale 271",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "NTI Canale 271 (Italy)",
+      "action": "video:https://www.ntimedia.it/video/S0B/S0B_master.m3u8",
+      "image": "https://i.imgur.com/zlmcUe0.jpg"
+    },
+    {
+      "title": "Onda Novara Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Onda Novara Tv (Italy)",
+      "action": "video:https://585b674743bbb.streamlock.net/9006/9006/playlist.m3u8",
+      "image": "https://i.imgur.com/Qoh9CFy.png"
+    },
+    {
+      "title": "Prima Tv Napoli",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Prima Tv Napoli (Italy)",
+      "action": "video:https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8",
+      "image": "https://i.imgur.com/yPuQeEy.jpg"
+    },
+    {
+      "title": "QVC",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "QVC (Italy)",
+      "action": "video:https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8",
+      "image": "https://i.imgur.com/Ea7iUX2.png"
     },
     {
       "title": "Rete 55",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
       "playerLabel": "Rete 55 (Italy)",
       "action": "video:https://live1.giocabet.tv/stream/6/index.m3u8",
       "image": "https://i.imgur.com/EsZn2cj.png"
     },
     {
-      "title": "Rete 7 Tv",
-      "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Rete 7 Tv (Italy)",
-      "action": "video:https://stream.ets-sistemi.it:2020/hls/rete7-live/rete7-live.m3u8",
-      "image": "https://i.imgur.com/lUTxfoh.png"
+      "title": "Rete Biella Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Rete Biella Tv (Italy)",
+      "action": "video:https://sb.top-ix.org/retebiella/streaming/playlist.m3u8",
+      "image": "https://i.imgur.com/e2ryHx7.png"
     },
     {
-      "title": "Rete 8 Vga",
+      "title": "Rete Oro Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Rete Oro Tv (Italy)",
+      "action": "video:https://5926fc9c7c5b2.streamlock.net/9094/9094/playlist.m3u8",
+      "image": "https://i.imgur.com/OCxGtwA.png"
+    },
+    {
+      "title": "RTL 102.5 + Plus",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "RTL 102.5 + Plus (Italy)",
+      "action": "video:https://streamcdng14-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S82929343/cAcsSu4Wecc5/chunklist_b5256000.m3u8",
+      "image": "https://i.imgur.com/mPqDtCO.png"
+    },
+    {
+      "title": "Rtp Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Rtp Tv (Italy)",
+      "action": "video:https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8",
+      "image": "https://i.imgur.com/I1hYI0C.png"
+    },
+    {
+      "title": "Senato TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Senato TV (Italy)",
+      "action": "video:https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8",
+      "image": "https://i.imgur.com/FoQoNZW.png"
+    },
+    {
+      "title": "Sophia Tv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Sophia Tv (Italy)",
+      "action": "video:https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/fiLNK3b.jpg"
+    },
+    {
+      "title": "Stiletv",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Stiletv (Italy)",
+      "action": "video:https://proxy.media.convergenze.it/stiletv/streams/oQOFd7JglHjO1631525551097.m3u8",
+      "image": "https://i.imgur.com/ZP3cJi7.png"
+    },
+    {
+      "title": "Super!",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "Super! (Italy)",
+      "action": "video:https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Super%21_logo_2015.svg/330px-Super%21_logo_2015.svg.png"
+    },
+    {
+      "title": "UniNettuno University TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "720p HD",
+      "playerLabel": "UniNettuno University TV (Italy)",
+      "action": "video:https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8",
+      "image": "https://i.imgur.com/BOGMeio.png"
+    },
+    {
+      "title": "Tcf Tv",
       "titleHeader": "Italy",
-      "titleFooter": "Live TV",
-      "playerLabel": "Rete 8 Vga (Italy)",
-      "action": "video:https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8",
-      "image": "https://i.imgur.com/3wF2AJX.jpg"
+      "titleFooter": "HD Live",
+      "playerLabel": "Tcf Tv (Italy)",
+      "action": "video:https://stream10.xdevel.com/video1s977294-1864/stream/playlist.m3u8",
+      "image": "https://i.imgur.com/fiylFs2.jpg"
+    },
+    {
+      "title": "Tci",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tci (Italy)",
+      "action": "video:https://tbn-jw.cdn.vustreams.com/live/tci/live.isml/2b7d53c5-b504-4d26-b25f-a70deb8d0faf.m3u8",
+      "image": "https://i.imgur.com/lCZTaKs.jpg"
+    },
+    {
+      "title": "Teatro Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Teatro Tv (Italy)",
+      "action": "video:https://teatrotv.iostream.it/teatrotv.m3u8",
+      "image": "https://i.imgur.com/UsvffQL.png"
+    },
+    {
+      "title": "Tele A",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele A (Italy)",
+      "action": "video:https://lostream.it/hls/telea/video.m3u8",
+      "image": "https://i.imgur.com/l7Za9KH.jpg"
+    },
+    {
+      "title": "Tele Acras",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Acras (Italy)",
+      "action": "video:https://5db313b643fd8.streamlock.net/teleacras/teleacras/playlist.m3u8",
+      "image": "https://i.imgur.com/90Lsv8q.png"
+    },
+    {
+      "title": "Tele Arena",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Arena (Italy)",
+      "action": "video:https://5e73cf528f404.streamlock.net/TeleArena/TeleArena.stream/playlist.m3u8",
+      "image": "https://i.imgur.com/9hsoWMO.png"
+    },
+    {
+      "title": "Tele Bari",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Bari (Italy)",
+      "action": "video:https://w1.mediastreaming.it/telebari/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/HYSz4rx.png"
+    },
+    {
+      "title": "Tele Belluno",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Belluno (Italy)",
+      "action": "video:https://g2qd3exzy7an-hls-live.mariatvcdn.it/livetelebelluno/be0e3154b820953ce1a94a937bb2bb5d.sdp/playlist.m3u8",
+      "image": "https://i.imgur.com/YiM2Z7E.png"
+    },
+    {
+      "title": "Tele Boario",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Boario (Italy)",
+      "action": "video:https://stream7.xdevel.com/video0s976425-1244/stream/playlist_dvr.m3u8",
+      "image": "https://i.imgur.com/LlLD3L6.png"
+    },
+    {
+      "title": "Tele Bruzzano",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Bruzzano (Italy)",
+      "action": "video:https://playerssl.telemia.tv/fileadmin/hls/Telebruzzano/telebruzzano_mediachunks.m3u8",
+      "image": "https://i.imgur.com/7TWbCDt.jpg"
+    },
+    {
+      "title": "Tele Club Italia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Club Italia (Italy)",
+      "action": "video:https://www.theclubfactory.com/streaming/index.m3u8",
+      "image": "https://i.imgur.com/WxkOgg0.png"
+    },
+    {
+      "title": "Tele Cupole",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Cupole (Italy)",
+      "action": "video:https://load-balancer.azotosolutions.com/cdnedge40/telecupole/playlist.m3u8",
+      "image": "https://i.imgur.com/ZmUI9zb.png"
+    },
+    {
+      "title": "Tele Estense",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Estense (Italy)",
+      "action": "video:https://5e73cf528f404.streamlock.net/TeleEstense/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/X7i7DWo.png"
+    },
+    {
+      "title": "Tele Foggia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Foggia (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u8",
+      "image": "https://i.imgur.com/M7tqBu9.jpg"
+    },
+    {
+      "title": "Tele Friuli",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Friuli (Italy)",
+      "action": "video:https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8",
+      "image": "https://i.imgur.com/AoQxZxD.png"
+    },
+    {
+      "title": "Tele Gela",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Gela (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8",
+      "image": "https://i.imgur.com/sjrxbgP.png"
+    },
+    {
+      "title": "Tele Granducato",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Granducato (Italy)",
+      "action": "video:https://www.granducatotv.eu/tv/granducato/hls/index.flashls.m3u8.php?cid=0&m3u8=.m3u8",
+      "image": "https://hostux.pics/images/2026/09/11/24_tele_granducatod50b05fad56debe8.png"
+    },
+    {
+      "title": "Tele Ischia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Ischia (Italy)",
+      "action": "video:https://57068da1deb21.streamlock.net/livetv/livetv/playlist.m3u8",
+      "image": "https://i.imgur.com/vihHVQn.jpg"
+    },
+    {
+      "title": "Tele Laser",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Laser (Italy)",
+      "action": "video:https://585b674743bbb.streamlock.net/9022/9022/playlist.m3u8",
+      "image": "https://hostux.pics/images/2026/09/11/26_tele_lasera82328430bd5c30c.png"
+    },
+    {
+      "title": "Tele Liberta' HD",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Liberta' HD (Italy)",
+      "action": "video:https://streaming.liberta.it/hls/liberta.m3u8",
+      "image": "https://i.imgur.com/XzAB5k7.jpg"
+    },
+    {
+      "title": "Tele Liguria Sud",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Liguria Sud (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/teleliguriasud/teleliguriasud/playlist.m3u8",
+      "image": "https://i.imgur.com/BeLAYJ6.jpg"
+    },
+    {
+      "title": "Tele Mantova",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Mantova (Italy)",
+      "action": "video:https://5ce9406b73c33.streamlock.net/TeleMantova/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/bkSPcs4.png"
+    },
+    {
+      "title": "Tele Mia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Mia (Italy)",
+      "action": "video:https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8",
+      "image": "https://i.imgur.com/SdXpCwL.png"
+    },
+    {
+      "title": "Tele Mia Extra",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Mia Extra (Italy)",
+      "action": "video:https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8",
+      "image": "https://i.imgur.com/upzBG32.png"
+    },
+    {
+      "title": "Tele Mistretta",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Mistretta (Italy)",
+      "action": "video:https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8",
+      "image": "https://i.imgur.com/OJ3zUS0.png"
+    },
+    {
+      "title": "Tele Nord Genova",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Nord Genova (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8",
+      "image": "https://i.imgur.com/I6yegEK.png"
+    },
+    {
+      "title": "Tele Nostra",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Nostra (Italy)",
+      "action": "video:https://13574-8.b.cdn12.com/hls/f099fa8883.ulive/_c/master.m3u8",
+      "image": "https://i.imgur.com/FACahKZ.png"
+    },
+    {
+      "title": "Tele Occidente",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Occidente (Italy)",
+      "action": "video:https://stream9.xdevel.com/video0s976532-1292/stream/playlist.m3u8",
+      "image": "https://i.imgur.com/3aOiWKa.png"
+    },
+    {
+      "title": "Tele One",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele One (Italy)",
+      "action": "video:https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8",
+      "image": "https://i.imgur.com/9trB6mj.png"
+    },
+    {
+      "title": "Tele Pace Trento",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Pace Trento (Italy)",
+      "action": "video:https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8",
+      "image": "https://i.imgur.com/o5sQCpF.png"
+    },
+    {
+      "title": "Tele Pegaso",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Pegaso (Italy)",
+      "action": "video:https://flash2.xdevel.com/telepegasocanale812/telepegasocanale812/playlist.m3u8",
+      "image": "https://i.imgur.com/FQkM8Vd.png"
+    },
+    {
+      "title": "Tele Piadena",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Piadena (Italy)",
+      "action": "video:https://stream3.xdevel.com/video0s975441-151/stream/playlist_dvr.m3u8",
+      "image": "https://i.imgur.com/VqaPuQN.png"
+    },
+    {
+      "title": "Tele Pordenone",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Pordenone (Italy)",
+      "action": "video:https://video.wifi4all.it/telepn/telepn.m3u8",
+      "image": "https://i.imgur.com/dbYwXwg.png"
+    },
+    {
+      "title": "Tele Ritmo",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Ritmo (Italy)",
+      "action": "video:https://ed04.top-ix.org/avtvlive/teleritmo/streaming/playlist.m3u8",
+      "image": "https://hostux.pics/images/2026/09/11/27_tele_ritmo751eb955cbd7dec7.png"
+    },
+    {
+      "title": "Tele Sirio",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Sirio (Italy)",
+      "action": "video:https://www.telesirio.it/live/stream.m3u8",
+      "image": "https://i.imgur.com/mDN6QX1.png"
+    },
+    {
+      "title": "Tele Stabia / Gigli TV",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Stabia / Gigli TV (Italy)",
+      "action": "video:https://stream3.aswifi.it/giglitv/live/index.m3u8",
+      "image": "https://hostux.pics/images/2026/09/11/28_tele_stabia_gigli_tv41f3f911222a7901.png"
+    },
+    {
+      "title": "Tele Sud Puglia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Sud Puglia (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/telesud/telesud/playlist.m3u8",
+      "image": "https://i.imgur.com/fqTLtvs.png"
+    },
+    {
+      "title": "Tele Tricolore",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Tricolore (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8",
+      "image": "https://i.imgur.com/A2XouAd.png"
+    },
+    {
+      "title": "Tele Tutto",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Tutto (Italy)",
+      "action": "video:https://600f07e114306.streamlock.net/TT_TELETUTTO/smil:TT.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/sZxMP7g.png"
+    },
+    {
+      "title": "Tele Tutto 2",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Tutto 2 (Italy)",
+      "action": "video:https://600f07e114306.streamlock.net/TT2_TELETUTTO/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/mxXbMaw.png"
+    },
+    {
+      "title": "Tele Tutto 24",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Tutto 24 (Italy)",
+      "action": "video:https://600f07e114306.streamlock.net/TT24_TELETUTTO/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/weKWQgx.png"
+    },
+    {
+      "title": "Tele Venezia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Venezia (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/televenezia/televenezia/playlist.m3u8",
+      "image": "https://i.imgur.com/SavGpCE.jpg"
+    },
+    {
+      "title": "Tele Video Agrigento (T.V.A.)",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele Video Agrigento (T.V.A.) (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/tva/tva/playlist.m3u8",
+      "image": "https://i.imgur.com/AaPr63E.png"
+    },
+    {
+      "title": "Tele8 Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tele8 Tv (Italy)",
+      "action": "video:https://57068da1deb21.streamlock.net/teletv8/teletv8/playlist.m3u8",
+      "image": "https://i.imgur.com/dM0HE6O.png"
+    },
+    {
+      "title": "TeleAmbiente",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TeleAmbiente (Italy)",
+      "action": "video:https://5f22d76e220e1.streamlock.net/teleambiente2024/teleambiente2024/playlist.m3u8",
+      "image": "https://i.imgur.com/jxZcQhU.png"
+    },
+    {
+      "title": "Telecampione",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telecampione (Italy)",
+      "action": "video:https://5f22d76e220e1.streamlock.net/telecampione/telecampione/playlist.m3u8",
+      "image": "https://i.imgur.com/LhjwmME.png"
+    },
+    {
+      "title": "Telecittà Padova",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telecittà Padova (Italy)",
+      "action": "video:https://tango.wifi4all.it/telecitta/telecitta.m3u8",
+      "image": "https://i.imgur.com/xvVgEaA.jpg"
+    },
+    {
+      "title": "Telecity Lombardia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telecity Lombardia (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8",
+      "image": "https://i.imgur.com/ECvJ3ZD.jpeg"
+    },
+    {
+      "title": "Telecity Piemonte",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telecity Piemonte (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/telecitypiemonte/telecitypiemonte/playlist.m3u8",
+      "image": "https://i.imgur.com/CrlzHjv.jpeg"
+    },
+    {
+      "title": "Telecity Valle D'Aosta",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telecity Valle D'Aosta (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/telecityvda/telecityvda/playlist.m3u8",
+      "image": "https://i.imgur.com/T9EsAOX.jpeg"
+    },
+    {
+      "title": "Telecolor",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telecolor (Italy)",
+      "action": "video:https://1aadf145546f475282c5b4e658c0ac4b.msvdn.net/live/324149/hlbAWtl/playlist.m3u8",
+      "image": "https://i.imgur.com/urUG78J.png"
+    },
+    {
+      "title": "Telecolor Sicilia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telecolor Sicilia (Italy)",
+      "action": "video:https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/telecolor/master.m3u8",
+      "image": "https://i.imgur.com/rfNg6fw.png"
+    },
+    {
+      "title": "Telecolore Salerno",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telecolore Salerno (Italy)",
+      "action": "video:https://stream10.xdevel.com/video14s975955-1911/stream/playlist.m3u8",
+      "image": "https://i.imgur.com/3vBq2g2.png"
+    },
+    {
+      "title": "TeleCostaSmeralda",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TeleCostaSmeralda (Italy)",
+      "action": "video:https://7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net/tcs_live/tcs/tcs/playlist.m3u8",
+      "image": "https://i.imgur.com/QLqkbss.png"
+    },
+    {
+      "title": "Telegenova",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telegenova (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/telegenova/telegenova/playlist.m3u8",
+      "image": "https://i.imgur.com/D6HC0So.png"
+    },
+    {
+      "title": "Teleiblea",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Teleiblea (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/teleiblea/teleiblea/playlist.m3u8",
+      "image": "https://i.imgur.com/n1THygZ.png"
+    },
+    {
+      "title": "Teleitalia 41",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Teleitalia 41 (Italy)",
+      "action": "video:https://streaming.softwarecreation.it/teleitalia/teleitalia/playlist.m3u8",
+      "image": "https://i.imgur.com/lTuPSOn.png"
+    },
+    {
+      "title": "Telejato",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telejato (Italy)",
+      "action": "video:https://telejato.liberotratto.com/hls/stream.m3u8",
+      "image": "https://i.imgur.com/r3Dqzdj.png"
+    },
+    {
+      "title": "TeleMajg",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TeleMajg (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/telemajg/telemajg/playlist.m3u8",
+      "image": "https://i.imgur.com/9tefonp.jpg"
+    },
+    {
+      "title": "Telenorba",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telenorba (Italy)",
+      "action": "video:https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/it/thumb/2/28/Telenorba_-_Logo_2014.svg/500px-Telenorba_-_Logo_2014.svg.png"
+    },
+    {
+      "title": "Telenova",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telenova (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8",
+      "image": "https://i.imgur.com/x41IkJK.png"
+    },
+    {
+      "title": "Telerama",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telerama (Italy)",
+      "action": "video:https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/enfqUlI.jpg"
+    },
+    {
+      "title": "TeleRegione",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TeleRegione (Italy)",
+      "action": "video:https://streaming.softwarecreation.it/TR118/TR118/playlist.m3u8",
+      "image": "https://i.imgur.com/i5WozUP.png"
+    },
+    {
+      "title": "TeleRegione Live",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TeleRegione Live (Italy)",
+      "action": "video:https://5f22d76e220e1.streamlock.net/galluralive/galluralive/playlist.m3u8",
+      "image": "https://i.imgur.com/DBrt8L3.png"
+    },
+    {
+      "title": "TeleRent 7Gold",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TeleRent 7Gold (Italy)",
+      "action": "video:https://router.xdevel.com/video0s86-21/stream/playlist.m3u8",
+      "image": "https://i.imgur.com/YZadq0M.png"
+    },
+    {
+      "title": "Telereporter",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telereporter (Italy)",
+      "action": "video:https://5f22d76e220e1.streamlock.net/telereporter/telereporter/playlist.m3u8",
+      "image": "https://i.imgur.com/WIo6SPc.png"
+    },
+    {
+      "title": "TeleRomaDue",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TeleRomaDue (Italy)",
+      "action": "video:https://57068da1deb21.streamlock.net/teletibur/teletibur/playlist.m3u8",
+      "image": "https://i.imgur.com/78hA7ma.png"
+    },
+    {
+      "title": "Teleromagna",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Teleromagna (Italy)",
+      "action": "video:https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8",
+      "image": "https://i.imgur.com/4jWadI8.png"
+    },
+    {
+      "title": "Teleromagna 24",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Teleromagna 24 (Italy)",
+      "action": "video:https://livetr.teleromagna.it/mia/live/playlist.m3u8",
+      "image": "https://i.imgur.com/Bpml478.png"
+    },
+    {
+      "title": "Telesud Trapani",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Telesud Trapani (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/telesudtrapani/telesudtrapani/playlist.m3u8",
+      "image": "https://i.imgur.com/tpZvU1P.png"
+    },
+    {
+      "title": "Televallo Trapani",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Televallo Trapani (Italy)",
+      "action": "video:https://64b16f23efbee.streamlock.net/televallo/televallo/playlist.m3u8",
+      "image": "https://i.imgur.com/P6zuiRH.png"
+    },
+    {
+      "title": "TG Norba 24",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TG Norba 24 (Italy)",
+      "action": "video:https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/tgnorba/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Tg_norba24.png/500px-Tg_norba24.png"
+    },
+    {
+      "title": "TGS Telegiornale di Sicilia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TGS Telegiornale di Sicilia (Italy)",
+      "action": "video:https://stream9.xdevel.com/video1s975436-830/stream/playlist.m3u8",
+      "image": "https://hostux.pics/images/2026/09/11/29_tgs_telegiornale_di_sicilia6c915db0091ed7a6.png"
+    },
+    {
+      "title": "TLT Molise",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TLT Molise (Italy)",
+      "action": "video:https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8",
+      "image": "https://i.imgur.com/wgwD7gh.png"
+    },
+    {
+      "title": "Top Calcio 24",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Top Calcio 24 (Italy)",
+      "action": "video:https://sportitaliaamd.akamaized.net/live/Telelombardia/hls/1CCCD0BCA2F9C979BC0632230F8E31EAEA41562B/index.m3u8",
+      "image": "https://i.imgur.com/DnVPKPE.png"
+    },
+    {
+      "title": "Tremedia Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tremedia Tv (Italy)",
+      "action": "video:https://stream4.xdevel.com/video0s976062-1263/stream/playlist_dvr.m3u8",
+      "image": "https://i.imgur.com/dqRV1ff.jpeg"
+    },
+    {
+      "title": "Trentino Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Trentino Tv (Italy)",
+      "action": "video:https://5e73cf528f404.streamlock.net/TrentinoTV/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/ROKOCR2.png"
+    },
+    {
+      "title": "TRG Media",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TRG Media (Italy)",
+      "action": "video:https://www.trgmedia.it/hls/livestreamHD.m3u8",
+      "image": "https://hostux.pics/images/2026/09/11/30_trg_media50fbce3fd42ecedb.png"
+    },
+    {
+      "title": "TSD Tv Arezzo(Tele San Domenico)",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TSD Tv Arezzo(Tele San Domenico) (Italy)",
+      "action": "video:https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8",
+      "image": "https://i.imgur.com/WQ8eQXc.png"
+    },
+    {
+      "title": "TSN Tele Sondrio News",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TSN Tele Sondrio News (Italy)",
+      "action": "video:https://189790-castr.akamaized.net/633d685a281cd401ae82c2f7/live_bc04bf70449f11ed80952100db9e5fd9/tracks-v1a1/rewind-3600.m3u8",
+      "image": "https://i.imgur.com/24Anl5o.png"
+    },
+    {
+      "title": "Tv 12",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tv 12 (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/tv12/tv12/playlist.m3u8",
+      "image": "https://i.imgur.com/oxv08pJ.png"
+    },
+    {
+      "title": "Tv Prato",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tv Prato (Italy)",
+      "action": "video:https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/mono.m3u8",
+      "image": "https://i.imgur.com/zDeVpZd.png"
+    },
+    {
+      "title": "Tv Qui Modena",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tv Qui Modena (Italy)",
+      "action": "video:https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8",
+      "image": "https://i.imgur.com/4bOYlfg.png"
+    },
+    {
+      "title": "Tv Yes",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tv Yes (Italy)",
+      "action": "video:https://stream1.aswifi.it/radioyes/live/index.m3u8",
+      "image": "https://i.imgur.com/1wsO8U7.png"
+    },
+    {
+      "title": "TVL (TV Libera Pistoia)",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "TVL (TV Libera Pistoia) (Italy)",
+      "action": "video:https://oj7lnw79lg82-hls-live.mariatvcdn.it/mariatvcdn/70564e1c6884c007c76f0c128d679eed.sdp/playlist.m3u8",
+      "image": "https://i.imgur.com/07geF0L.png"
+    },
+    {
+      "title": "Tvm Palermo",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tvm Palermo (Italy)",
+      "action": "video:https://5db313b643fd8.streamlock.net/tvmpa/tvmpa/playlist.m3u8",
+      "image": "https://i.imgur.com/uqOdAXB.png"
+    },
+    {
+      "title": "Tvrs Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Tvrs Tv (Italy)",
+      "action": "video:https://cdn8.streamshow.it/cloud-tvrs/tvrs/playlist.m3u8",
+      "image": "https://i.imgur.com/6p7hTmY.jpg"
+    },
+    {
+      "title": "Uno Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Uno Tv (Italy)",
+      "action": "video:https://stream1.aswifi.it/unotv/live/index.m3u8",
+      "image": "https://i.imgur.com/4PNbqqL.png"
+    },
+    {
+      "title": "Uno4 Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Uno4 Tv (Italy)",
+      "action": "video:https://cdn.uno4.it/index.m3u8",
+      "image": "https://i.imgur.com/wfPPpBA.png"
+    },
+    {
+      "title": "VB33",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "VB33 (Italy)",
+      "action": "video:https://live.ipstream.it/vb33/vb33.stream/playlist.m3u8",
+      "image": "https://i.imgur.com/ygDuIxU.png"
+    },
+    {
+      "title": "Vera Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Vera Tv (Italy)",
+      "action": "video:https://cdn9.streamshow.it/cloud-veratv/veratv/playlist.m3u8",
+      "image": "https://i.imgur.com/djMvkvN.png"
+    },
+    {
+      "title": "Video Calabria",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Video Calabria (Italy)",
+      "action": "video:https://a8a02dd9a49a4fc9810743615c65ab73.msvdn.net/live/S76734991/i6NeNqLYaspb/playlist.m3u8",
+      "image": "https://i.imgur.com/Bc2AvIm.png"
+    },
+    {
+      "title": "Video Mediterraneo",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Video Mediterraneo (Italy)",
+      "action": "video:https://bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8",
+      "image": "https://i.imgur.com/hJHC3uQ.png"
+    },
+    {
+      "title": "Video Nola",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Video Nola (Italy)",
+      "action": "video:https://videonola.aswifi.it/videonolaabr/live.m3u8",
+      "image": "https://i.imgur.com/M5z5UoD.jpg"
+    },
+    {
+      "title": "Video Regione Sicilia",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Video Regione Sicilia (Italy)",
+      "action": "video:https://57214cb172d84f8cb311b91513952b03.msvdn.net/live/S40896499/ZuaLjACsWIL4/playlist.m3u8",
+      "image": "https://i.imgur.com/0szwnR3.png"
+    },
+    {
+      "title": "Video Touring Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Video Touring Tv (Italy)",
+      "action": "video:https://streamingvideo.auranex.cloud/memfs/70baacad-47c6-41a6-aee0-86530c31e080.m3u8",
+      "image": "https://i.imgur.com/E2Feao5.jpg"
+    },
+    {
+      "title": "Videonovara",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Videonovara (Italy)",
+      "action": "video:https://ed04.top-ix.org/avtvlive/videonovara/streaming/playlist.m3u8",
+      "image": "https://i.imgur.com/NnO7E5I.png"
+    },
+    {
+      "title": "Vuemme Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Vuemme Tv (Italy)",
+      "action": "video:https://5db313b643fd8.streamlock.net/Vuemme/Vuemme/playlist.m3u8",
+      "image": "https://i.imgur.com/x5A0xU6.png"
+    },
+    {
+      "title": "Webcom Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Webcom Tv (Italy)",
+      "action": "video:https://www.webcomiptv.it/mistserver/passionelotto/index.m3u8",
+      "image": "https://i.imgur.com/KLwj2vj.png"
+    },
+    {
+      "title": "WLTV",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "WLTV (Italy)",
+      "action": "video:https://5db313b643fd8.streamlock.net/WLTV/WLTV/playlist.m3u8",
+      "image": "https://i.imgur.com/aL8jKtU.png"
+    },
+    {
+      "title": "Yvii Tv",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Yvii Tv (Italy)",
+      "action": "video:https://stream.wired-shop.com/hls/yviitv.m3u8",
+      "image": "https://i.imgur.com/yP5AvDo.png"
+    },
+    {
+      "title": "Zerouno Tv Music",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Zerouno Tv Music (Italy)",
+      "action": "video:https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8",
+      "image": "https://i.imgur.com/r74lqW8.png"
+    },
+    {
+      "title": "Zerouno Tv News",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "Zerouno Tv News (Italy)",
+      "action": "video:https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8",
+      "image": "https://i.imgur.com/vxRzyjE.png"
     }
   ]
 }

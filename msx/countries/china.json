@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "China (19)",
+  "headline": "China (2)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -19,155 +19,19 @@
   "items": [
     {
       "title": "TV BRICS Chinese",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • China",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "TV BRICS Chinese (China)",
       "action": "video:https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8",
       "image": "https://i.imgur.com/896132Z.png"
     },
     {
-      "title": "CCTV-1 综合",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-1 综合 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv1hd.m3u8",
-      "image": "https://i.imgur.com/uHU6Vc0.png"
-    },
-    {
-      "title": "CCTV-10 科教",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-10 科教 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv10hd.m3u8",
-      "image": "https://i.imgur.com/W8JNs1s.png"
-    },
-    {
-      "title": "CCTV-11 戏曲",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-11 戏曲 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv11hd.m3u8",
-      "image": "https://i.imgur.com/0MeegZK.png"
-    },
-    {
-      "title": "CCTV-12 社会与法",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-12 社会与法 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv12hd.m3u8",
-      "image": "https://i.imgur.com/gZNwF1a.png"
-    },
-    {
-      "title": "CCTV-13 新闻",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-13 新闻 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv13hd.m3u8",
-      "image": "https://i.imgur.com/pPO8uJN.png"
-    },
-    {
-      "title": "CCTV-14 少儿",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-14 少儿 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv14hd.m3u8",
-      "image": "https://i.imgur.com/SORrhtE.png"
-    },
-    {
-      "title": "CCTV-15 音乐",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-15 音乐 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv15hd.m3u8",
-      "image": "https://i.imgur.com/V9I1ZyB.png"
-    },
-    {
-      "title": "CCTV-17 农业农村",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-17 农业农村 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv17hd.m3u8",
-      "image": "https://i.imgur.com/XMsoHut.png"
-    },
-    {
-      "title": "CCTV-2 财经",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-2 财经 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv2hd.m3u8",
-      "image": "https://i.imgur.com/6C9JEYt.png"
-    },
-    {
-      "title": "CCTV-3 综艺",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-3 综艺 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv3hd.m3u8",
-      "image": "https://i.imgur.com/Mh1N35D.png"
-    },
-    {
-      "title": "CCTV-4 中文国际（亚）",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-4 中文国际（亚） (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv4hd.m3u8",
-      "image": "https://i.imgur.com/ovUSVEQ.png"
-    },
-    {
-      "title": "CCTV-6 电影",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-6 电影 (China)",
-      "action": "video:http://69.30.245.50/live/cctv6.m3u8",
-      "image": "https://i.imgur.com/SsPN5I3.png"
-    },
-    {
-      "title": "CCTV-7 国防军事",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-7 国防军事 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv7hd.m3u8",
-      "image": "https://i.imgur.com/GhXlUpM.png"
-    },
-    {
-      "title": "CCTV-8 电视剧",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-8 电视剧 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv8hd.m3u8",
-      "image": "https://i.imgur.com/Qg1opg9.png"
-    },
-    {
-      "title": "CCTV-9 纪录",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "CCTV-9 纪录 (China)",
-      "action": "video:http://74.91.26.218:82/live/cctv9hd.m3u8",
-      "image": "https://i.imgur.com/Ruyzhu5.png"
-    },
-    {
-      "title": "FZTV-1 News 新闻综合频道",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "FZTV-1 News 新闻综合频道 (China)",
-      "action": "video:http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
-      "image": "https://i.imgur.com/QvBxGw3.png"
-    },
-    {
-      "title": "FZTV-3 Lifestyle Channel 生活频道",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "FZTV-3 Lifestyle Channel 生活频道 (China)",
-      "action": "video:http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
-      "image": "https://i.imgur.com/jt7CWDT.png"
-    },
-    {
-      "title": "FZTV-4 Children 少儿频道",
-      "titleHeader": "China",
-      "titleFooter": "Live TV",
-      "playerLabel": "FZTV-4 Children 少儿频道 (China)",
-      "action": "video:http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
-      "image": "https://i.imgur.com/J4WtNTX.png"
+      "title": "CCTV-4 中文国际（欧）",
+      "titleHeader": "{txt:msx-green:LIVE} • China",
+      "titleFooter": "720p HD",
+      "playerLabel": "CCTV-4 中文国际（欧） (China)",
+      "action": "video:https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
+      "image": "https://i.imgur.com/kx8metk.png"
     }
   ]
 }

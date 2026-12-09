@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Belgium (10)",
+  "headline": "Belgium (1)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,84 +18,12 @@
   },
   "items": [
     {
-      "title": "Bruzz",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
-      "playerLabel": "Bruzz (Belgium)",
-      "action": "video:https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8",
-      "image": "https://www.bruzz.be/themes/custom/drupack/favicons/favicon-32x32.png"
-    },
-    {
       "title": "BX1",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Belgium",
+      "titleFooter": "720p HD",
       "playerLabel": "BX1 (Belgium)",
       "action": "video:https://59959724487e3.streamlock.net/stream/live/playlist.m3u8",
       "image": "https://i.imgur.com/YjKqWru.png"
-    },
-    {
-      "title": "EEN",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
-      "playerLabel": "EEN (Belgium)",
-      "action": "video:https://live-vrt.rabah.net/groupc/live/8edf3bdf-7db3-41c3-a318-72cb7f82de66/live_aes.isml/playlist.m3u8",
-      "image": "https://i.imgur.com/66GQlc7.png"
-    },
-    {
-      "title": "LN24",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
-      "playerLabel": "LN24 (Belgium)",
-      "action": "video:https://live.cdn.ln24.be/out/v1/b191621c8b9a436cad37bb36a82d2e1c/index.m3u8",
-      "image": "https://i.imgur.com/hePpxnn.png"
-    },
-    {
-      "title": "RTL-Be",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTL-Be (Belgium)",
-      "action": "video:https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8",
-      "image": "https://i.imgur.com/xMhSvax.png"
-    },
-    {
-      "title": "TV5 Monde",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV5 Monde (Belgium)",
-      "action": "video:https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/variant.m3u8",
-      "image": "https://i.imgur.com/7WHwYK3.png"
-    },
-    {
-      "title": "Arte Belgique",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
-      "playerLabel": "Arte Belgique (Belgium)",
-      "action": "video:https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
-      "image": "https://i.imgur.com/w7HzPQh.png"
-    },
-    {
-      "title": "La Trois",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
-      "playerLabel": "La Trois (Belgium)",
-      "action": "video:http://145.239.5.177/330/index.m3u8",
-      "image": "https://i.imgur.com/kC3pJtA.png"
-    },
-    {
-      "title": "La Une",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
-      "playerLabel": "La Une (Belgium)",
-      "action": "video:http://145.239.5.177/329/index.m3u8",
-      "image": "https://i.imgur.com/hJodwJt.png"
-    },
-    {
-      "title": "Tipik",
-      "titleHeader": "Belgium",
-      "titleFooter": "Live TV",
-      "playerLabel": "Tipik (Belgium)",
-      "action": "video:http://193.111.198.85:8589/stream/mstv/rtbftipiklive26/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg",
-      "image": "https://i.imgur.com/PVbVj8o.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Albania (14)",
+  "headline": "Albania (7)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,116 +18,60 @@
   },
   "items": [
     {
-      "title": "A2 CNN Albania",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "A2 CNN Albania (Albania)",
-      "action": "video:https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/TgO3Lzi.png"
-    },
-    {
-      "title": "AlbKanale Music TV",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "AlbKanale Music TV (Albania)",
-      "action": "video:https://albportal.net/albkanalemusic.m3u8",
-      "image": "https://i.imgur.com/JdKxscs.png"
-    },
-    {
-      "title": "Alpo TV",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "Alpo TV (Albania)",
-      "action": "video:https://5d00db0e0fcd5.streamlock.net/7236/7236/playlist.m3u8",
-      "image": "https://i.imgur.com/Pr4ixiA.png"
-    },
-    {
-      "title": "CNA",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "CNA (Albania)",
-      "action": "video:https://live1.mediadesk.al/cnatvlive.m3u8",
-      "image": "https://i.imgur.com/X3ukD5t.png"
-    },
-    {
-      "title": "Kanali 7",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "Kanali 7 (Albania)",
-      "action": "video:https://fe.tring.al/delta/105/out/u/1200_1.m3u8",
-      "image": "https://i.imgur.com/rL2v9pM.png"
-    },
-    {
       "title": "News 24",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Albania",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "News 24 (Albania)",
       "action": "video:https://tv.balkanweb.com/news24/livestream/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/960px-News_24_%28Albania%29.svg.png"
     },
     {
-      "title": "Ora News",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "Ora News (Albania)",
-      "action": "video:https://live1.mediadesk.al/oranews.m3u8",
-      "image": "https://i.imgur.com/ILZY5bJ.png"
-    },
-    {
-      "title": "Report TV",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "Report TV (Albania)",
-      "action": "video:https://deb10stream.duckdns.org/hls/stream.m3u8",
-      "image": "https://i.imgur.com/yuRDJYY.png"
-    },
-    {
-      "title": "Syri",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "Syri (Albania)",
-      "action": "video:https://stream.syritv.al/live/syritv/playlist.m3u8",
-      "image": "https://i.imgur.com/4zVyj1M.png"
-    },
-    {
       "title": "Tropoja",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Albania",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Tropoja (Albania)",
       "action": "video:https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8",
       "image": "https://i.imgur.com/D3hNOVS.png"
     },
     {
       "title": "TV 7 Albania",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Albania",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "TV 7 Albania (Albania)",
       "action": "video:https://rpn3.bozztv.com/albaniatv/Med7-TV7Tirana/index.m3u8",
       "image": "https://i.imgur.com/k9WqPLZ.png"
     },
     {
-      "title": "TV Apollon",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV Apollon (Albania)",
-      "action": "video:https://live.apollon.tv/Apollon-Web/video.m3u8?token=tnt9u76reF0d1",
-      "image": "https://i.imgur.com/gUz2AjM.png"
-    },
-    {
       "title": "Vizion Plus",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Albania",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Vizion Plus (Albania)",
       "action": "video:https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/500px-Vizion_Plus.svg.png"
     },
     {
-      "title": "Panorama TV",
-      "titleHeader": "Albania",
-      "titleFooter": "Live TV",
-      "playerLabel": "Panorama TV (Albania)",
-      "action": "video:http://198.244.188.94/panorama/livestream/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Panorama_logo.svg/500px-Panorama_logo.svg.png"
+      "title": "CNA",
+      "titleHeader": "{txt:msx-green:LIVE} • Albania",
+      "titleFooter": "720p HD",
+      "playerLabel": "CNA (Albania)",
+      "action": "video:https://live1.mediadesk.al/cnatvlive.m3u8",
+      "image": "https://i.imgur.com/X3ukD5t.png"
+    },
+    {
+      "title": "Ora News",
+      "titleHeader": "{txt:msx-green:LIVE} • Albania",
+      "titleFooter": "720p HD",
+      "playerLabel": "Ora News (Albania)",
+      "action": "video:https://live1.mediadesk.al/oranews.m3u8",
+      "image": "https://i.imgur.com/ILZY5bJ.png"
+    },
+    {
+      "title": "Syri",
+      "titleHeader": "{txt:msx-green:LIVE} • Albania",
+      "titleFooter": "720p HD",
+      "playerLabel": "Syri (Albania)",
+      "action": "video:https://stream.syritv.al/live/syritv/playlist.m3u8",
+      "image": "https://i.imgur.com/4zVyj1M.png"
     }
   ]
 }

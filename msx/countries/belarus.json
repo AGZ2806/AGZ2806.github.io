@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Belarus (18)",
+  "headline": "Belarus (7)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,148 +18,60 @@
   },
   "items": [
     {
+      "title": "Первый Информацыйнный",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Первый Информацыйнный (Belarus)",
+      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8",
+      "image": "https://smotret.tv/images/pervyj-informacionnyj.webp"
+    },
+    {
       "title": "Беларусь 1",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Беларусь 1 (Belarus)",
       "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Belarus_1_logo.svg/960px-Belarus_1_logo.svg.png"
     },
     {
-      "title": "Беларусь 2",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Беларусь 2 (Belarus)",
-      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Belarus_2_logo.svg/960px-Belarus_2_logo.svg.png"
-    },
-    {
       "title": "Беларусь 24",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Беларусь 24 (Belarus)",
       "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Belarus_24_logo.svg/960px-Belarus_24_logo.svg.png"
     },
     {
       "title": "Беларусь 3",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Беларусь 3 (Belarus)",
       "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Belarus_3_logo.svg/960px-Belarus_3_logo.svg.png"
     },
     {
       "title": "Беларусь 5",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Беларусь 5 (Belarus)",
       "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Belarus_5_logo.svg/960px-Belarus_5_logo.svg.png"
     },
     {
-      "title": "Беларусь 5 Интернет",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Беларусь 5 Интернет (Belarus)",
-      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/rzPQ9Iz.png"
-    },
-    {
-      "title": "ОНТ",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "ОНТ (Belarus)",
-      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:ont.smil/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%9E%D0%9D%D0%A2%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%9E%D0%9D%D0%A2%C2%BB.svg.png"
-    },
-    {
-      "title": "Первый Информацыйнный",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Первый Информацыйнный (Belarus)",
-      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8",
-      "image": "https://smotret.tv/images/pervyj-informacionnyj.webp"
-    },
-    {
-      "title": "СТВ",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "СТВ (Belarus)",
-      "action": "video:https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/500px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png"
-    },
-    {
       "title": "Belarus 4 Vitebsk",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "720p HD",
       "playerLabel": "Belarus 4 Vitebsk (Belarus)",
       "action": "video:https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8",
       "image": "https://i.imgur.com/TW6Ap71.png"
     },
     {
-      "title": "Belros",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Belros (Belarus)",
-      "action": "video:https://live2.mediacdn.ru/sr1/tro/playlist.m3u8",
-      "image": "https://i.imgur.com/HWqxjGl.png"
-    },
-    {
-      "title": "Planeta RTR",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Planeta RTR (Belarus)",
-      "action": "video:https://a3569455801-s26881.cdn.ngenix.net/live/smil:rtrp.smil/chunklist_b1600000.m3u8",
-      "image": "https://i.imgur.com/yqRuEJd.png"
-    },
-    {
-      "title": "Vitebsk Telekanal",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Vitebsk Telekanal (Belarus)",
-      "action": "video:https://flu.vtv.by/tvt-non-by/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/FXAqELU.jpg"
-    },
-    {
-      "title": "1Mus",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "1Mus (Belarus)",
-      "action": "video:http://hz1.teleport.cc/HLS/HD.m3u8",
-      "image": "https://i.imgur.com/PozF9MT.png"
-    },
-    {
-      "title": "8 Kanal Vitebsk",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "8 Kanal Vitebsk (Belarus)",
-      "action": "video:http://95.46.208.8:24433/art",
-      "image": "https://i.imgur.com/tjwBSTF.jpg"
-    },
-    {
-      "title": "Hawe TV Vitebsk",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Hawe TV Vitebsk (Belarus)",
-      "action": "video:http://95.46.208.8:26259/nashe",
-      "image": "https://i.imgur.com/HOb5m5f.jpg"
-    },
-    {
-      "title": "Pervyy Muzykal'nyy BY",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Pervyy Muzykal'nyy BY (Belarus)",
-      "action": "video:http://rtmp.one.by:1200",
-      "image": "https://i.imgur.com/7tFiG6S.jpg"
-    },
-    {
-      "title": "Radio HIT Orsk",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Radio HIT Orsk (Belarus)",
-      "action": "video:http://hithd.camsh.orsk.ru/hls/hithd.m3u8",
-      "image": "https://i.imgur.com/e2RyN4r.jpg"
+      "title": "СТВ",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "720p HD",
+      "playerLabel": "СТВ (Belarus)",
+      "action": "video:https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/500px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png"
     }
   ]
 }

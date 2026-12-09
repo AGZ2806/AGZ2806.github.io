@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "United Arab Emirates (26)",
+  "headline": "United Arab Emirates (31)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,9 +18,33 @@
   },
   "items": [
     {
+      "title": "Sky News Arabia",
+      "titleHeader": "{txt:msx-green:LIVE} • United Arab Emirates",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Sky News Arabia (United Arab Emirates)",
+      "action": "video:https://stream.skynewsarabia.com/hls/sna.m3u8",
+      "image": "https://i.imgur.com/SvjU4h6.png"
+    },
+    {
+      "title": "Abu Dhabi Sports 1",
+      "titleHeader": "United Arab Emirates",
+      "titleFooter": "HD Live • Sports",
+      "playerLabel": "Abu Dhabi Sports 1 (United Arab Emirates)",
+      "action": "video:https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiSportsChannel1/HLS/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Abu_Dhabi_Sports_logo_2023.svg/1920px-Abu_Dhabi_Sports_logo_2023.svg.png"
+    },
+    {
+      "title": "Abu Dhabi Sports 2",
+      "titleHeader": "United Arab Emirates",
+      "titleFooter": "HD Live • Sports",
+      "playerLabel": "Abu Dhabi Sports 2 (United Arab Emirates)",
+      "action": "video:https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiSportsChannel2/HLS/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Abu_Dhabi_Sports_logo_2023.svg/1920px-Abu_Dhabi_Sports_logo_2023.svg.png"
+    },
+    {
       "title": "Ajman TV",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Ajman TV (United Arab Emirates)",
       "action": "video:https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
       "image": "https://pbs.twimg.com/profile_images/1085187553563561990/KRKuK_iW_400x400.jpg"
@@ -28,7 +52,7 @@
     {
       "title": "Al Aan TV",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Al Aan TV (United Arab Emirates)",
       "action": "video:https://shls-live-ak.akamaized.net/out/v1/dfbdea4c1bf149629764e58c6ff314c8/index.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Al_Aan_TV_new_Logo.png"
@@ -36,7 +60,7 @@
     {
       "title": "Al Arabiya Business",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Al Arabiya Business (United Arab Emirates)",
       "action": "video:https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
       "image": "https://i.imgur.com/eEV4r6J.jpg"
@@ -44,7 +68,7 @@
     {
       "title": "Al Wousta",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Al Wousta (United Arab Emirates)",
       "action": "video:https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
       "image": "https://i5.satexpat.com/cha/ae/al-wousta-95x90.gif"
@@ -52,7 +76,7 @@
     {
       "title": "Baynounah TV",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Baynounah TV (United Arab Emirates)",
       "action": "video:https://vo-live.cdb.cdn.orange.com/Content/Channel/Baynounah/HLS/index.m3u8",
       "image": "https://static.wikia.nocookie.net/logopedia/images/6/60/Baynounah_tv_2023.png"
@@ -60,7 +84,7 @@
     {
       "title": "Cartoon Network Arabic",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Cartoon Network Arabic (United Arab Emirates)",
       "action": "video:https://shls-cartoon-net-prod-dub.shahid.net/out/v1/dc4aa87372374325a66be458f29eab0f/index.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cartoon_Network_Arabic_logo.png"
@@ -68,15 +92,63 @@
     {
       "title": "Dubai One",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Dubai One (United Arab Emirates)",
       "action": "video:https://dminnvll.cdn.mangomolo.com/dubaione/smil:dubaione.stream.smil/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Dubaione-logo.png"
     },
     {
+      "title": "Dubai Racing 1",
+      "titleHeader": "United Arab Emirates",
+      "titleFooter": "HD Live",
+      "playerLabel": "Dubai Racing 1 (United Arab Emirates)",
+      "action": "video:https://dmisvthvll.cdn.mgmlcdn.com/events/smil:events.stream.smil/playlist.m3u8",
+      "image": "https://www.lyngsat.com/logo/tv/dd/dubai-racing-ae.png"
+    },
+    {
+      "title": "Dubai Racing 2",
+      "titleHeader": "United Arab Emirates",
+      "titleFooter": "HD Live",
+      "playerLabel": "Dubai Racing 2 (United Arab Emirates)",
+      "action": "video:https://dmithrvll.cdn.mangomolo.com/dubairacing/smil:dubairacing.smil/playlist.m3u8",
+      "image": "https://www.lyngsat.com/logo/tv/dd/dubai-racing-ae.png"
+    },
+    {
+      "title": "Dubai Racing 3",
+      "titleHeader": "United Arab Emirates",
+      "titleFooter": "HD Live",
+      "playerLabel": "Dubai Racing 3 (United Arab Emirates)",
+      "action": "video:https://dmithrvll.cdn.mangomolo.com/dubaimubasher/smil:dubaimubasher.smil/playlist.m3u8",
+      "image": "https://www.lyngsat.com/logo/tv/dd/dubai-racing-ae.png"
+    },
+    {
+      "title": "Dubai Sports 1",
+      "titleHeader": "United Arab Emirates",
+      "titleFooter": "HD Live • Sports",
+      "playerLabel": "Dubai Sports 1 (United Arab Emirates)",
+      "action": "video:https://dmitnthfr.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/chunklist.m3u8",
+      "image": "https://www.lyngsat.com/logo/tv/dd/dubai-sports-ae.png"
+    },
+    {
+      "title": "Dubai Sports 2",
+      "titleHeader": "United Arab Emirates",
+      "titleFooter": "HD Live • Sports",
+      "playerLabel": "Dubai Sports 2 (United Arab Emirates)",
+      "action": "video:https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/index.m3u8",
+      "image": "https://www.lyngsat.com/logo/tv/dd/dubai-sports-ae.png"
+    },
+    {
+      "title": "Dubai Sports 3",
+      "titleHeader": "United Arab Emirates",
+      "titleFooter": "HD Live • Sports",
+      "playerLabel": "Dubai Sports 3 (United Arab Emirates)",
+      "action": "video:https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/index.m3u8",
+      "image": "https://www.lyngsat.com/logo/tv/dd/dubai-sports-ae.png"
+    },
+    {
       "title": "Dubai TV",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Dubai TV (United Arab Emirates)",
       "action": "video:https://dmisxthvll.cdn.mgmlcdn.com/dubaitvht/smil:dubaitv.stream.smil/playlist.m3u8",
       "image": "https://i.imgur.com/wZMkKF7.png"
@@ -84,7 +156,7 @@
     {
       "title": "Dubai Zaman",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Dubai Zaman (United Arab Emirates)",
       "action": "video:https://dmiffthvll.cdn.mangomolo.com/dubaizaman/smil:dubaizaman.stream.smil/playlist.m3u8",
       "image": "https://www.lyngsat.com/logo/tv/dd/dubai-zaman-ae.png"
@@ -92,7 +164,7 @@
     {
       "title": "MBC 1",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MBC 1 (United Arab Emirates)",
       "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
       "image": "https://i.imgur.com/CiA3plN.png"
@@ -100,7 +172,7 @@
     {
       "title": "MBC 3",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MBC 3 (United Arab Emirates)",
       "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8",
       "image": "https://i.imgur.com/PVt8OPN.png"
@@ -108,7 +180,7 @@
     {
       "title": "MBC 4",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MBC 4 (United Arab Emirates)",
       "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
       "image": "https://i.imgur.com/BcXASJp.png"
@@ -116,7 +188,7 @@
     {
       "title": "MBC 5",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MBC 5 (United Arab Emirates)",
       "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
       "image": "https://i.imgur.com/fRWaDyF.png"
@@ -124,7 +196,7 @@
     {
       "title": "MBC Bollywood",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MBC Bollywood (United Arab Emirates)",
       "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
       "image": "https://i.imgur.com/TTAGFHG.png"
@@ -132,7 +204,7 @@
     {
       "title": "MBC Drama",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MBC Drama (United Arab Emirates)",
       "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
       "image": "https://i.imgur.com/g5PWnqp.png"
@@ -140,7 +212,7 @@
     {
       "title": "MBC Persia",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MBC Persia (United Arab Emirates)",
       "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
       "image": "https://i.imgur.com/4FXiyjn.png"
@@ -148,7 +220,7 @@
     {
       "title": "National Geographic Abu Dhabi",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "National Geographic Abu Dhabi (United Arab Emirates)",
       "action": "video:https://admdn2.cdn.mangomolo.com/nagtv/smil:nagtv.stream.smil/playlist.m3u8",
       "image": "https://i.imgur.com/fNA00VF.png"
@@ -156,7 +228,7 @@
     {
       "title": "Noor Dubai",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Noor Dubai (United Arab Emirates)",
       "action": "video:https://dmiffthvll.cdn.mangomolo.com/noordubaitv/smil:noordubaitv.smil/playlist.m3u8",
       "image": "https://i.imgur.com/DLe7ZuM.png"
@@ -164,66 +236,34 @@
     {
       "title": "Sama Dubai",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Sama Dubai (United Arab Emirates)",
       "action": "video:https://dmieigthvll.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/playlist.m3u8",
       "image": "https://i.imgur.com/bF6I3N1.jpg"
     },
     {
+      "title": "Sharjah Sports",
+      "titleHeader": "United Arab Emirates",
+      "titleFooter": "HD Live • Sports",
+      "playerLabel": "Sharjah Sports (United Arab Emirates)",
+      "action": "video:https://svs.itworkscdn.net/smc4sportslive/smc4.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/IaRaabJ.jpg"
+    },
+    {
       "title": "Sharjah TV",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Sharjah TV (United Arab Emirates)",
       "action": "video:https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
       "image": "https://www.lyngsat.com/logo/tv/ss/sharjah-tv-ae.png"
     },
     {
-      "title": "Sky News Arabia",
-      "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
-      "playerLabel": "Sky News Arabia (United Arab Emirates)",
-      "action": "video:https://stream.skynewsarabia.com/hls/sna.m3u8",
-      "image": "https://i.imgur.com/SvjU4h6.png"
-    },
-    {
       "title": "Wanasah",
       "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Wanasah (United Arab Emirates)",
       "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8",
       "image": "https://i.imgur.com/nLtiXNf.png"
-    },
-    {
-      "title": "Abu Dhabi TV",
-      "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
-      "playerLabel": "Abu Dhabi TV (United Arab Emirates)",
-      "action": "video:http://admdn2.cdn.mangomolo.com/adtv/smil:adtv.stream.smil/chunklist.m3u8",
-      "image": "https://i.imgur.com/7cNke07.png"
-    },
-    {
-      "title": "MBC 2",
-      "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
-      "playerLabel": "MBC 2 (United Arab Emirates)",
-      "action": "video:http://37.122.156.107:4000/play/a07g/index.m3u8",
-      "image": "https://i.imgur.com/n9mSHuP.png"
-    },
-    {
-      "title": "MBC Action",
-      "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
-      "playerLabel": "MBC Action (United Arab Emirates)",
-      "action": "video:http://37.122.156.107:4000/play/a07h/index.m3u8",
-      "image": "https://i.imgur.com/OWZAghw.png"
-    },
-    {
-      "title": "MBC Max",
-      "titleHeader": "United Arab Emirates",
-      "titleFooter": "Live TV",
-      "playerLabel": "MBC Max (United Arab Emirates)",
-      "action": "video:http://37.122.156.107:4000/play/a07i/index.m3u8",
-      "image": "https://i.imgur.com/A02CptP.png"
     }
   ]
 }

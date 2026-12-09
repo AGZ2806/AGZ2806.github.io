@@ -16,18 +16,26 @@ import urllib.request
 
 BASE_URL = "https://agz2806.github.io"
 ROOT_DIR = Path(__file__).resolve().parent.parent
-USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+PROBE_CACHE_PATH = ROOT_DIR / "data" / "baku_probe_cache.json"
+USER_AGENT = (
+    "Mozilla/5.0 (SMART-TV; LINUX; Tizen 7.0) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) 94.0.4606.31/7.0 TV Safari/537.36"
+)
 
 UPSTREAM_SOURCES = [
     ("free_tv", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8", None),
+    ("tdt_es", "https://www.tdtchannels.com/lists/tv.m3u8", "Spain"),
+    ("qazim_tr", "https://qazim.github.io/IPTV/all_channels.m3u", "Turkey"),
+    ("ngrch_ru", "https://ngrch.github.io/iptv/ru_full.m3u", "Russia"),
     ("iptv_az", "https://iptv-org.github.io/iptv/countries/az.m3u", "Azerbaijan"),
     ("iptv_tr", "https://iptv-org.github.io/iptv/countries/tr.m3u", "Turkey"),
-    ("iptv_ru", "https://iptv-org.github.io/iptv/countries/ru.m3u", "Russia"),
+    ("iptv_us", "https://iptv-org.github.io/iptv/countries/us.m3u", "United States"),
+    ("iptv_uk", "https://iptv-org.github.io/iptv/countries/uk.m3u", "United Kingdom"),
     ("iptv_es", "https://iptv-org.github.io/iptv/countries/es.m3u", "Spain"),
-    ("iptv_sports", "https://iptv-org.github.io/iptv/categories/sports.m3u", "Sports"),
 ]
 
-# Baku-verified working direct HLS feeds placed first and protected from broken upstream URLs.
+# Official HTTPS CDN feeds scoped to AZ, TR, RU, UK/US (EN), and Spain (ES),
+# all re-verified by 3-stage video segment streaming during --probe-local.
 PRIORITY_CHANNELS = [
     {
         "title": "CBC Sport HD",
@@ -40,34 +48,74 @@ PRIORITY_CHANNELS = [
         "url": "https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8",
     },
     {
-        "title": "TRT 1 HD",
-        "country": "Turkey",
-        "lang": "TR",
-        "badge": "Champions League • 1080p",
+        "title": "beIN SPORTS XTRA HD",
+        "country": "United States",
+        "lang": "EN",
+        "badge": "Live Football • 1080p",
         "category": "Sports",
         "sports": True,
-        "logo": "https://i.imgur.com/j786OLG.png",
-        "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+        "logo": "",
+        "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
     },
     {
-        "title": "TRT Spor HD",
-        "country": "Turkey",
-        "lang": "TR",
-        "badge": "UEFA & Football • HD",
+        "title": "beIN SPORTS XTRA Español",
+        "country": "United States",
+        "lang": "ES",
+        "badge": "Fútbol en Vivo • 1080p",
         "category": "Sports",
         "sports": True,
-        "logo": "https://i.imgur.com/N2wGZyf.png",
-        "url": "https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor",
+        "logo": "",
+        "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
     },
     {
-        "title": "TRT Spor Yildiz HD",
-        "country": "Turkey",
-        "lang": "TR",
-        "badge": "Live Sports • 1440p",
+        "title": "FIFA+ HD",
+        "country": "United Kingdom",
+        "lang": "EN",
+        "badge": "Official FIFA • 1080p",
         "category": "Sports",
         "sports": True,
-        "logo": "https://i.imgur.com/ysKteM8.png",
-        "url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor",
+        "logo": "",
+        "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8",
+    },
+    {
+        "title": "FIFA+ USA HD",
+        "country": "United States",
+        "lang": "EN",
+        "badge": "Official FIFA US • 720p",
+        "category": "Sports",
+        "sports": True,
+        "logo": "",
+        "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8",
+    },
+    {
+        "title": "Real Madrid TV (EN)",
+        "country": "Spain",
+        "lang": "EN",
+        "badge": "Official Club TV • HD",
+        "category": "Sports",
+        "sports": True,
+        "logo": "",
+        "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
+    },
+    {
+        "title": "Real Madrid TV (ES)",
+        "country": "Spain",
+        "lang": "ES",
+        "badge": "Official Club TV • HD",
+        "category": "Sports",
+        "sports": True,
+        "logo": "",
+        "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
+    },
+    {
+        "title": "TOP Barca 1080p",
+        "country": "United Kingdom",
+        "lang": "EN",
+        "badge": "FC Barcelona • 1080p",
+        "category": "Sports",
+        "sports": True,
+        "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg",
+        "url": "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
     },
     {
         "title": "A Spor HD",
@@ -90,34 +138,54 @@ PRIORITY_CHANNELS = [
         "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
     },
     {
-        "title": "FB TV",
-        "country": "Turkey",
-        "lang": "TR",
-        "badge": "Fenerbahce TV • 720p",
-        "category": "Sports",
-        "sports": True,
-        "logo": "",
-        "url": "http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8",
-    },
-    {
-        "title": "viju+ Sport HD",
-        "country": "Russia",
-        "lang": "RU",
-        "badge": "Russian Sports • 1080p",
-        "category": "Sports",
-        "sports": True,
-        "logo": "",
-        "url": "https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8",
-    },
-    {
-        "title": "TOP Barca 1080p",
-        "country": "United Kingdom",
+        "title": "NBC Sports NOW",
+        "country": "United States",
         "lang": "EN",
-        "badge": "FC Barcelona • 1080p",
+        "badge": "Official NBC Sports • 1080p",
         "category": "Sports",
         "sports": True,
-        "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg",
-        "url": "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
+        "logo": "",
+        "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008",
+    },
+    {
+        "title": "Red Bull TV HD",
+        "country": "United States",
+        "lang": "EN",
+        "badge": "Official Red Bull • 1080p",
+        "category": "Sports",
+        "sports": True,
+        "logo": "",
+        "url": "https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8",
+    },
+    {
+        "title": "Tennis Channel HD",
+        "country": "United States",
+        "lang": "EN",
+        "badge": "Official Tennis • 1080p",
+        "category": "Sports",
+        "sports": True,
+        "logo": "",
+        "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+    },
+    {
+        "title": "PGA Tour HD",
+        "country": "United States",
+        "lang": "EN",
+        "badge": "Official PGA • 1080p",
+        "category": "Sports",
+        "sports": True,
+        "logo": "",
+        "url": "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8",
+    },
+    {
+        "title": "NHL Network HD",
+        "country": "United States",
+        "lang": "EN",
+        "badge": "Official NHL • 1080p",
+        "category": "Sports",
+        "sports": True,
+        "logo": "",
+        "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
     },
     {
         "title": "AzTV",
@@ -138,6 +206,76 @@ PRIORITY_CHANNELS = [
         "sports": False,
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Baku_TV_%282018%29.png/500px-Baku_TV_%282018%29.png",
         "url": "https://rtmp.baku.tv/hls/bakutv.m3u8",
+    },
+    {
+        "title": "Kanal D HD",
+        "country": "Turkey",
+        "lang": "TR",
+        "badge": "National • 1080p",
+        "category": "General",
+        "sports": False,
+        "logo": "https://i.imgur.com/ULv7b06.png",
+        "url": "https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?app=kanald_web",
+    },
+    {
+        "title": "Show TV HD",
+        "country": "Turkey",
+        "lang": "TR",
+        "badge": "National • 1080p",
+        "category": "General",
+        "sports": False,
+        "logo": "",
+        "url": "https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?app=showtv_web",
+    },
+    {
+        "title": "ATV HD",
+        "country": "Turkey",
+        "lang": "TR",
+        "badge": "National & Turkish Cup",
+        "category": "General",
+        "sports": False,
+        "logo": "",
+        "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
+    },
+    {
+        "title": "Star TV HD",
+        "country": "Turkey",
+        "lang": "TR",
+        "badge": "National • HD",
+        "category": "General",
+        "sports": False,
+        "logo": "",
+        "url": "https://dogus.daioncdn.net/startv/startv.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9",
+    },
+    {
+        "title": "TRT Turk HD",
+        "country": "Turkey",
+        "lang": "TR",
+        "badge": "International • 1440p",
+        "category": "General",
+        "sports": False,
+        "logo": "",
+        "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+    },
+    {
+        "title": "TRT Haber HD",
+        "country": "Turkey",
+        "lang": "TR",
+        "badge": "News • 1440p",
+        "category": "News",
+        "sports": False,
+        "logo": "",
+        "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+    },
+    {
+        "title": "TRT Avaz HD",
+        "country": "Turkey",
+        "lang": "TR",
+        "badge": "Turkic World • 720p",
+        "category": "General",
+        "sports": False,
+        "logo": "",
+        "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
     },
 ]
 
@@ -265,16 +403,67 @@ NON_COUNTRY_GROUPS = {
 }
 
 SPORTS_RE = re.compile(
-    r"\b(?:sports?|spor|futbol|football|soccer|match!|match\s*tv|матч|гол|golazo|"
-    r"barca|real\s*madrid|uefa|fifa|eurosport|espn|fox\s*sports|cbs\s*sports|tnt\s*sports|"
-    r"bein|dazn|arena\s*sport|viju\+\s*sport|htspor|fb\s*tv|bjk|gs\s*tv|tivibu\s*spor|"
-    r"fenerbahce|galatasaray|khl|nba|nhl|ufc|boxing|boks|tennis|golf|cricket|willow|motorsport|racing)\b",
+    r"(?:(?:^|[^a-z0-9])\+?tdp\b|\b(?:sports?|spor|futbol|football|soccer|match!|match\s*tv|матч|golazo|"
+    r"barca|barça|real\s*madrid|uefa|fifa|eurosport|espn|fox\s*sports|cbs\s*sports|nbc\s*sports|tnt\s*sports|"
+    r"bein|dazn|arena\s*sport|htspor|fb\s*tv|bjk|gs\s*tv|tivibu\s*spor|teledeporte|betis|sevilla|"
+    r"fenerbahce|galatasaray|khl|nba|nhl|mlb|pga|ufc|boxing|boks|tennis|golf|cricket|willow|motorsport|red\s*bull)\b)",
     re.IGNORECASE,
 )
 
+MAINSTREAM_RE = re.compile(
+    r"(?:(?:^|[^a-z0-9])\+?tdp\b|\b(?:cbc\s*sport|aztv|az\s*tv|baku\s*tv|mədəniyyət|ictimai|xəzər|xezer|ayaz|"
+    r"матч|первый|россия\s*1|россия\s*24|россия\s*к|культура|нтв|стс|тнт|рен\s*тв|пятница|звезда|мир\s*24|мир|муз-тв|карусель|твц|"
+    r"bein|fifa|uefa|real\s*madrid|barca|barça|teledeporte|rtve|la\s*1|la\s*2|24h|antena\s*3|lasexta|la\s*sexta|cuatro|telecinco|gol|betis|sevilla|"
+    r"trt|atv|kanal\s*d|show\s*tv|show\s*hd|star\s*tv|a\s*spor|htspor|tivibu|habertürk|haberturk|haber\s*global|tgrt|halk\s*tv|beyaz|euro\s*d|teve2|kanal\s*7|"
+    r"nbc\s*(?:news|sports|lx)|cbs\s*(?:news|sports)|abc\s*(?:news|australia)|fox\s*(?:news|sports|weather)|pbs|cnn|bbc|sky\s*news|sky\s*sports|euronews|bloomberg|cnbc|al\s*jazeera|france\s*24|dw|red\s*bull|tennis\s*channel|pga|nhl|mlb|motorvision|dazn|"
+    r"nhk|cgtn|arirang|trt\s*world)\b)",
+    re.IGNORECASE,
+)
+
+SKETCHY_HOST_RE = re.compile(
+    r"(?:raw\.githubusercontent\.com|github\.io|workers\.dev|alwaysdata\.net|ddns\.net|hopto\.org|zapto\.org|sytes\.net|myftp\.|"
+    r"catcast\.tv|vavoo\.to|cinerama\.uz|merlive\.am|televizor-24|thestream\.|iptv-24\.net|"
+    r"siteyaptim\.live|aynascope\.net|webcaster\.pro|flussonic\.|bonus-tv\.ru|proofix\.ru|"
+    r"otcnet\.ru|vintera\.tv|jmp2\.uk|fonbet\.|smartplaytv\.in|youtube\.com|youtu\.be|twitch\.tv|dailymotion\.com)",
+    re.IGNORECASE,
+)
+SKETCHY_TLD_RE = re.compile(r"\.(?:cyou|xyz|lat|top|click|tk|ml|ga|cf)$", re.IGNORECASE)
+SD_TAG_RE = re.compile(r"\((?:576p|540p|480p|360p|240p|180p)\)|_(?:480|360)p?\.m3u8", re.IGNORECASE)
+CLUTTER_RE = re.compile(
+    r"(?:\s[+-]\d+\b|\bTJK\b|\bFON\s*TV\b|\bCornhole\b|\bPoker\b|\b(?:radio|радио|фм)\b|\bFM\b|azeri-muzik|Catcast)",
+    re.IGNORECASE,
+)
+DUP_SUFFIX_RE = re.compile(r"\s*\([1-9]\)\s*$")
+
 ATTR_RE = re.compile(r'([a-zA-Z0-9_-]+)="([^"]*)"')
 MARKER_RE = re.compile(r"(?:\[(?:Geo-blocked|Not 24/7)\]|[ⓈⒼⓎ])", re.IGNORECASE)
-DISALLOWED_STREAM_RE = re.compile(r"(youtube\.com|youtu\.be|twitch\.tv|dailymotion\.com|^udp://|/udp/)", re.IGNORECASE)
+PREFERRED_LANGS = {"AZ", "TR", "RU", "EN", "ES"}
+
+
+def is_legit_stream_url(url: str) -> tuple[bool, str]:
+    if url.startswith("http://ciner.daioncdn.net/"):
+        url = "https://" + url[len("http://"):]
+    parsed = urllib.parse.urlparse(url)
+    host = (parsed.hostname or "").lower()
+    if parsed.scheme != "https" or parsed.port not in (None, 443) or not host:
+        return False, url
+    if re.match(r"^\d+\.\d+\.\d+\.\d+$", host) or ":" in host:
+        return False, url
+    if SKETCHY_HOST_RE.search(url) or SKETCHY_TLD_RE.search(host):
+        return False, url
+    return True, url
+
+
+def format_res(height: int) -> str:
+    if height >= 2160:
+        return "4K UHD"
+    if height >= 1440:
+        return "1440p QHD"
+    if height >= 1080:
+        return "1080p Full HD"
+    if height >= 720:
+        return "720p HD"
+    return "HD Live"
 
 
 def fetch_text(url: str, timeout: int = 15) -> str:
@@ -287,12 +476,13 @@ def clean_title(raw_title: str) -> tuple[str, bool, bool]:
     geo = "[geo-blocked]" in raw_title.lower() or "Ⓖ" in raw_title
     not_247 = "[not 24/7]" in raw_title.lower()
     cleaned = MARKER_RE.sub("", raw_title)
+    cleaned = DUP_SUFFIX_RE.sub("", cleaned)
     cleaned = re.sub(r"\s{2,}", " ", cleaned).strip(" -|\t\r\n")
     return cleaned, geo, not_247
 
 
 def norm_key(title: str) -> str:
-    s = re.sub(r"\((?:1080p|720p|576p|480p|360p|4k|uhd|hd|sd)\)", "", title, flags=re.IGNORECASE)
+    s = re.sub(r"\((?:1080p|720p|576p|480p|360p|4k|uhd|hd|sd|\d+)\)", "", title, flags=re.IGNORECASE)
     s = re.sub(r"\b(?:hd|sd|fhd|uhd|4k)\b", "", s, flags=re.IGNORECASE)
     return re.sub(r"[^a-z0-9а-яёəğıöüşç]+", "", s.lower())
 
@@ -317,14 +507,12 @@ def infer_lang(country: str, title: str, source_tag: str) -> str:
         return "AZ"
     if country == "Turkey" or source_tag == "iptv_tr":
         return "TR"
-    if country == "Russia" or source_tag == "iptv_ru":
+    if country in {"Russia", "Belarus"} or source_tag == "ngrch_ru":
         return "RU"
-    if country in SPANISH_COUNTRIES or source_tag == "iptv_es":
+    if country in SPANISH_COUNTRIES or source_tag in {"iptv_es", "tdt_es"}:
         return "ES"
-    if country in ENGLISH_COUNTRIES:
+    if country in ENGLISH_COUNTRIES or source_tag in {"iptv_us", "iptv_uk"}:
         return "EN"
-    if re.search(r"[а-яА-ЯёЁ]", title):
-        return "RU"
     if re.search(r"[əƏ]", title):
         return "AZ"
     if re.search(r"[ğĞşŞıİ]", title):
@@ -382,16 +570,36 @@ def parse_m3u(text: str, default_group: str | None, source_tag: str) -> list[dic
             j += 1
 
         i = j
-        if not stream_url or has_referrer or DISALLOWED_STREAM_RE.search(stream_url):
+        if not stream_url or has_referrer:
             continue
 
-        title, geo, not_247 = clean_title(raw_title or attrs.get("tvg-name", ""))
-        if not title:
+        ok_url, stream_url = is_legit_stream_url(stream_url)
+        if not ok_url:
             continue
 
         group_title = attrs.get("group-title", "")
-        country = resolve_country(attrs.get("tvg-country", ""), group_title, default_group)
-        category = group_title if group_title and group_title.lower() != country.lower() else ("Sports" if source_tag == "iptv_sports" else "Live TV")
+        if " | " in raw_title or SD_TAG_RE.search(f"{raw_title} {stream_url}") or CLUTTER_RE.search(f"{raw_title} {group_title}"):
+            continue
+
+        title, geo, not_247 = clean_title(raw_title or attrs.get("tvg-name", ""))
+        if source_tag == "qazim_tr":
+            title = re.sub(r"^TR:\s*", "", title, flags=re.IGNORECASE).strip()
+        if not title:
+            continue
+
+        if source_tag in {"iptv_us", "iptv_uk", "iptv_es", "iptv_tr", "ngrch_ru"} and not MAINSTREAM_RE.search(title):
+            continue
+
+        effective_default = default_group
+        if source_tag == "qazim_tr":
+            gt_low = group_title.strip().lower()
+            if gt_low == "azeri":
+                effective_default = "Azerbaijan"
+            elif gt_low == "rus":
+                effective_default = "Russia"
+
+        country = resolve_country(attrs.get("tvg-country", ""), group_title, effective_default)
+        category = group_title if group_title and group_title.lower() != country.lower() else ("Sports" if is_sports_channel(title, group_title, source_tag) else "Live TV")
         logo = attrs.get("tvg-logo", "")
         if not logo.startswith("https://"):
             logo = ""
@@ -411,24 +619,102 @@ def parse_m3u(text: str, default_group: str | None, source_tag: str) -> list[dic
                 "not_247": not_247,
                 "has_ua": has_ua,
                 "verified": False,
+                "height": 0,
+                "res_label": "",
                 "source": source_tag,
             }
         )
     return channels
 
 
-def probe_stream(url: str, timeout: float = 4.0) -> bool:
+def probe_real_stream(url: str, title: str = "", timeout: float = 4.5) -> tuple[bool, int, str]:
     ctx = ssl.create_default_context()
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    headers = {"User-Agent": USER_AGENT}
     try:
+        req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
             if resp.status != 200:
-                return False
-            ctype = (resp.headers.get("Content-Type") or "").lower()
-            head = resp.read(256).decode("utf-8", errors="ignore")
-            return "#extm3u" in head.lower() or "mpegurl" in ctype or "video/" in ctype or "octet-stream" in ctype
+                return False, 0, ""
+            raw = resp.read(16384)
+        if raw[:1] == b"\x47" and len(raw) >= 4096:
+            return True, 720, "720p HD"
+
+        text = raw.decode("utf-8", errors="ignore")
+        if "#EXTM3U" not in text or "#EXT-X-ENDLIST" in text:
+            return False, 0, ""
+
+        lines = text.splitlines()
+        variants: list[tuple[int, int, str]] = []
+        for idx, line in enumerate(lines):
+            if line.startswith("#EXT-X-STREAM-INF"):
+                res_m = re.search(r"RESOLUTION=(\d+)x(\d+)", line)
+                bw_m = re.search(r"BANDWIDTH=(\d+)", line)
+                h = int(res_m.group(2)) if res_m else 0
+                bw = int(bw_m.group(1)) if bw_m else 0
+                for j in range(idx + 1, len(lines)):
+                    cand = lines[j].strip()
+                    if cand and not cand.startswith("#"):
+                        variants.append((h, bw, cand))
+                        break
+
+        if variants:
+            best_h, best_bw, best_uri = max(variants, key=lambda x: (x[0], x[1]))
+            if 0 < best_h < 720:
+                return False, best_h, "SD"
+            if best_h == 0 and 0 < best_bw < 1_500_000:
+                return False, 480, "low-bw"
+            variant_url = urllib.parse.urljoin(url, best_uri)
+            with urllib.request.urlopen(urllib.request.Request(variant_url, headers=headers), timeout=timeout, context=ctx) as r2:
+                if r2.status != 200:
+                    return False, 0, ""
+                raw2 = r2.read(16384)
+            if raw2[:1] == b"\x47" and len(raw2) >= 4096:
+                h_eff = best_h or 720
+                return True, h_eff, format_res(h_eff)
+            sm = raw2.decode("utf-8", errors="ignore")
+            if "#EXT-X-ENDLIST" in sm or "block" in sm.lower():
+                return False, 0, ""
+            if "#EXT-X-KEY" in sm and "METHOD=NONE" not in sm:
+                return False, 0, ""
+            segs = [l.strip() for l in sm.splitlines() if l.strip() and not l.strip().startswith("#")]
+            if not segs:
+                return False, 0, ""
+            seg_url = urllib.parse.urljoin(variant_url, segs[0])
+        else:
+            if "block" in text.lower() or ("#EXT-X-KEY" in text and "METHOD=NONE" not in text):
+                return False, 0, ""
+            segs = [l.strip() for l in lines if l.strip() and not l.strip().startswith("#")]
+            if not segs:
+                return False, 0, ""
+            seg_url = urllib.parse.urljoin(url, segs[0])
+            hint = f"{title} {url}".lower()
+            best_h = 1080 if "1080" in hint else 720
+
+        if "block" in seg_url.lower():
+            return False, 0, ""
+
+        with urllib.request.urlopen(urllib.request.Request(seg_url, headers=headers), timeout=timeout, context=ctx) as r3:
+            if r3.status != 200:
+                return False, 0, ""
+            seg_bytes = r3.read(16384)
+        if len(seg_bytes) < 4096 or seg_bytes.lstrip().startswith(b"<"):
+            return False, 0, ""
+
+        h_eff = best_h or 720
+        return True, h_eff, format_res(h_eff)
     except Exception:
+        return False, 0, ""
+
+
+def is_mainstream_brand(title: str) -> bool:
+    return bool(MAINSTREAM_RE.search(title))
+
+
+def is_real_country(name: str) -> bool:
+    if not name or name == "International" or "(" in name:
         return False
+    low = name.lower()
+    return not low.startswith(("news", "music", "doc", "vod"))
 
 
 def slugify(name: str) -> str:
@@ -439,24 +725,30 @@ def slugify(name: str) -> str:
 def build_channel_catalog(probe_local: bool) -> dict:
     all_channels: list[dict] = []
     seen_urls: set[str] = set()
-    seen_name_country: set[tuple[str, str]] = set()
+    name_counts: dict[tuple[str, str], int] = {}
     priority_keys: set[tuple[str, str]] = set()
 
     for idx, p in enumerate(PRIORITY_CHANNELS):
+        ok_url, clean_u = is_legit_stream_url(p["url"])
+        if not ok_url:
+            continue
         item = {
             **p,
+            "url": clean_u,
             "priority": True,
             "geo": False,
             "not_247": False,
             "has_ua": False,
-            "verified": True,
+            "verified": not probe_local,
+            "height": 1080 if "1080" in p.get("badge", "") else 720,
+            "res_label": "1080p Full HD" if "1080" in p.get("badge", "") else "720p HD",
             "source": "priority",
             "priority_order": idx,
         }
         all_channels.append(item)
         seen_urls.add(item["url"])
         key = (item["country"].lower(), norm_key(item["title"]))
-        seen_name_country.add(key)
+        name_counts[key] = name_counts.get(key, 0) + 1
         priority_keys.add(key)
 
     for source_tag, url, default_group in UPSTREAM_SOURCES:
@@ -466,110 +758,141 @@ def build_channel_catalog(probe_local: bool) -> dict:
             print(f"[warn] failed to fetch {source_tag} ({url}): {exc}")
             continue
         parsed = parse_m3u(raw, default_group, source_tag)
-        print(f"[fetch] {source_tag}: parsed {len(parsed)} usable streams")
+        print(f"[fetch] {source_tag}: parsed {len(parsed)} official-CDN HD candidate streams")
         for ch in parsed:
             if ch["url"] in seen_urls:
                 continue
             key = (ch["country"].lower(), norm_key(ch["title"]))
-            if key in priority_keys or key in seen_name_country:
+            if key in priority_keys or name_counts.get(key, 0) >= 3:
                 continue
             seen_urls.add(ch["url"])
-            seen_name_country.add(key)
+            name_counts[key] = name_counts.get(key, 0) + 1
             all_channels.append(ch)
 
+    hard_failed: set[str] = set()
     if probe_local:
+        # Prioritize ALL priority items + AZ/TR/RU/EN/ES sports & mainstream channels first.
+        def probe_order(c: dict) -> tuple:
+            in_pref = c["lang"] in PREFERRED_LANGS
+            return (
+                0 if c["priority"] else 1,
+                0 if (c["sports"] and in_pref) else 1,
+                0 if c["country"] == "Azerbaijan" else 1 if in_pref else 2,
+                0 if is_mainstream_brand(c["title"]) else 1,
+                0 if c["source"] in {"free_tv", "tdt_es", "qazim_tr"} else 1,
+                c.get("priority_order", 999),
+            )
+
         candidates = [
-            ch
-            for ch in all_channels
-            if not ch["priority"]
-            and (
-                ch["sports"]
-                or ch["country"] in {"Azerbaijan", "Turkey", "Russia"}
-            )
+            ch for ch in all_channels
+            if ch["priority"] or ch["lang"] in PREFERRED_LANGS or is_real_country(ch["country"])
         ]
-        # Probe ALL sports candidates first, then Azerbaijan, Turkey, and Russia channels.
-        candidates.sort(
-            key=lambda c: (
-                0 if c["sports"] else 1,
-                0 if c["country"] == "Azerbaijan" else 1 if c["lang"] in {"TR", "RU", "EN", "ES"} else 2,
-                0 if c["url"].startswith("https://") else 1,
-                0 if c["source"] == "free_tv" else 1,
-            )
-        )
-        probe_pool = candidates[:800]
-        print(f"[probe] checking {len(probe_pool)} Baku candidate streams...")
+        candidates.sort(key=probe_order)
+        probe_pool = candidates[:1400]
+        print(f"[probe] running 3-stage HD segment check on {len(probe_pool)} Baku streams...")
         t0 = time.time()
-        hard_failed: set[str] = set()
-        with ThreadPoolExecutor(max_workers=32) as pool:
-            futs = {pool.submit(probe_stream, ch["url"], 3.5): ch for ch in probe_pool}
+        verified_map: dict[str, dict] = {}
+        with ThreadPoolExecutor(max_workers=48) as pool:
+            futs = {pool.submit(probe_real_stream, ch["url"], ch["title"], 4.5): ch for ch in probe_pool}
             for fut in as_completed(futs):
                 ch = futs[fut]
-                ok = fut.result()
+                ok, height, res_label = fut.result()
                 ch["verified"] = ok
-                if not ok:
+                ch["height"] = height
+                ch["res_label"] = res_label
+                if ok:
+                    verified_map[ch["url"]] = {"height": height, "res": res_label}
+                else:
                     hard_failed.add(ch["url"])
         live_count = sum(1 for ch in probe_pool if ch["verified"])
-        print(f"[probe] {live_count}/{len(probe_pool)} verified LIVE from Baku in {time.time() - t0:.1f}s")
+        print(f"[probe] {live_count}/{len(probe_pool)} passed 3-stage HD video check in {time.time() - t0:.1f}s")
+        write_json(
+            PROBE_CACHE_PATH,
+            {
+                "updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
+                "verified": verified_map,
+                "blocked": sorted(hard_failed),
+            },
+        )
     else:
-        hard_failed = set()
+        cache = {}
+        if PROBE_CACHE_PATH.exists():
+            try:
+                cache = json.loads(PROBE_CACHE_PATH.read_text(encoding="utf-8"))
+            except Exception:
+                cache = {}
+        verified_map = cache.get("verified", {})
+        hard_failed = set(cache.get("blocked", []))
+        for ch in all_channels:
+            if ch["url"] in verified_map:
+                ch["verified"] = True
+                ch["height"] = verified_map[ch["url"]].get("height", 720)
+                ch["res_label"] = verified_map[ch["url"]].get("res", "720p HD")
+            elif ch["url"] in hard_failed:
+                ch["verified"] = False
 
     def rank_key(ch: dict) -> tuple:
-        lang_pref = {"AZ": 0, "TR": 1, "RU": 2, "EN": 3, "ES": 4}.get(ch["lang"], 5)
+        lang_pref = {"AZ": 0, "TR": 1, "EN": 2, "ES": 3, "RU": 4}.get(ch["lang"], 5)
         return (
             0 if ch["priority"] else 1,
             ch.get("priority_order", 999),
             0 if ch["verified"] else 1,
+            0 if is_mainstream_brand(ch["title"]) else 1,
+            -ch.get("height", 0),
             lang_pref,
-            0 if ch["source"] == "free_tv" else 1,
-            0 if ch["url"].startswith("https://") else 1,
-            1 if ch["geo"] or ch["not_247"] else 0,
+            0 if ch["source"] in {"free_tv", "tdt_es", "qazim_tr"} else 1,
             ch["title"].lower(),
         )
 
-    # Football & Sports list
-    sports_candidates = [ch for ch in all_channels if ch["sports"]]
-    if probe_local:
-        sports_channels = [
-            ch for ch in sports_candidates
-            if ch["priority"] or (ch["verified"] and ch["url"] not in hard_failed)
-        ]
-    else:
-        sports_channels = [
-            ch for ch in sports_candidates
-            if ch["priority"] or ch["source"] == "free_tv" or (ch["url"].startswith("https://") and not ch["not_247"])
-        ]
-    sports_channels.sort(key=rank_key)
-    sports_channels = sports_channels[:120]
+    def dedupe_sorted(items: list[dict], limit: int) -> list[dict]:
+        ordered = sorted(items, key=rank_key)
+        out: list[dict] = []
+        seen_keys: set[tuple[str, str]] = set()
+        for ch in ordered:
+            k = (ch["country"].lower(), norm_key(ch["title"]))
+            if k in seen_keys:
+                continue
+            seen_keys.add(k)
+            out.append(ch)
+            if len(out) >= limit:
+                break
+        return out
+
+    # Football & Sports list — strictly AZ, TR, RU, EN (UK/US), ES (Spain) verified HD streams
+    sports_candidates = [
+        ch for ch in all_channels
+        if ch["sports"] and ch["lang"] in PREFERRED_LANGS and ch["verified"] and ch["url"] not in hard_failed
+    ]
+    sports_channels = dedupe_sorted(sports_candidates, 120)
 
     def build_tab(predicate, limit: int = 200) -> list[dict]:
-        items = [ch for ch in all_channels if predicate(ch)]
-        if probe_local:
-            # Keep verified items + unprobed Free-TV fallbacks; exclude probed hard failures.
-            items = [ch for ch in items if ch["priority"] or ch["url"] not in hard_failed]
-        items.sort(key=rank_key)
-        return items[:limit]
+        items = [
+            ch for ch in all_channels
+            if predicate(ch) and ch["verified"] and ch["url"] not in hard_failed
+        ]
+        return dedupe_sorted(items, limit)
 
     az_channels = build_tab(lambda c: c["country"] == "Azerbaijan" or c["lang"] == "AZ", 120)
     tr_channels = build_tab(lambda c: c["country"] == "Turkey" or c["lang"] == "TR", 200)
     ru_channels = build_tab(lambda c: c["country"] == "Russia" or c["lang"] == "RU", 200)
-    en_channels = build_tab(lambda c: c["country"] in ENGLISH_COUNTRIES or c["lang"] == "EN", 200)
-    es_channels = build_tab(lambda c: c["country"] in SPANISH_COUNTRIES or c["lang"] == "ES", 200)
+    en_channels = build_tab(lambda c: c["lang"] == "EN", 200)
+    es_channels = build_tab(lambda c: c["lang"] == "ES", 200)
 
-    # Countries A-Z from Free-TV + merged AZ/TR/RU/ES
+    # Countries A-Z (clean real countries only, free of probed dead/geo-blocked feeds)
     by_country: dict[str, list[dict]] = {}
     for ch in all_channels:
         c_name = ch["country"]
-        if not c_name or c_name == "International":
+        if not is_real_country(c_name):
             continue
-        if ch["source"] != "free_tv" and not ch["priority"] and c_name not in {"Azerbaijan", "Turkey", "Russia", "Spain"}:
+        if ch["url"] in hard_failed:
             continue
-        if probe_local and not ch["priority"] and ch["url"] in hard_failed:
+        if ch["source"] not in {"free_tv", "tdt_es", "qazim_tr", "priority"} and not ch["verified"]:
             continue
         by_country.setdefault(c_name, []).append(ch)
 
     countries_sorted: dict[str, list[dict]] = {}
     for c_name in sorted(by_country.keys(), key=lambda s: s.lower()):
-        clist = sorted(by_country[c_name], key=rank_key)[:200]
+        clist = dedupe_sorted(by_country[c_name], 200)
         if clist:
             countries_sorted[c_name] = clist
 
@@ -592,10 +915,14 @@ def channel_to_msx_item(ch: dict) -> dict:
     else:
         header = ch["country"]
 
+    res_str = ch.get("res_label") or format_res(ch.get("height", 720))
+    cat = ch.get("category") or "Live TV"
+    footer = f"{res_str} • {cat}" if cat != "Live TV" else res_str
+
     item = {
         "title": ch["title"],
         "titleHeader": header,
-        "titleFooter": ch["category"] or "Live TV",
+        "titleFooter": footer,
         "playerLabel": f"{ch['title']} ({ch['country']})",
         "action": f"video:{ch['url']}",
     }
@@ -723,7 +1050,7 @@ def main() -> None:
             "t": ch["title"],
             "c": ch["country"],
             "l": ch["lang"],
-            "g": ch["badge"] or ch["category"],
+            "g": ch["badge"] or ch.get("res_label") or ch["category"],
             "i": ch["logo"],
             "u": ch["url"],
             "v": ch["verified"],

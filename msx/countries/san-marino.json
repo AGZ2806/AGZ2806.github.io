@@ -18,20 +18,20 @@
   },
   "items": [
     {
-      "title": "San Marino Rtv Sport",
-      "titleHeader": "{txt:msx-green:LIVE} • San Marino",
-      "titleFooter": "Live TV",
-      "playerLabel": "San Marino Rtv Sport (San Marino)",
-      "action": "video:https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8",
-      "image": "https://i.imgur.com/PGm944g.png"
-    },
-    {
       "title": "San Marino Rtv",
       "titleHeader": "San Marino",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "San Marino Rtv (San Marino)",
       "action": "video:https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/smil:ch-01.smil/chunklist.m3u8",
       "image": "https://i.imgur.com/lJpOlLv.png"
+    },
+    {
+      "title": "San Marino Rtv Sport",
+      "titleHeader": "San Marino",
+      "titleFooter": "HD Live • Sports",
+      "playerLabel": "San Marino Rtv Sport (San Marino)",
+      "action": "video:https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8",
+      "image": "https://i.imgur.com/PGm944g.png"
     }
   ]
 }

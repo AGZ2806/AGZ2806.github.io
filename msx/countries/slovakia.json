@@ -20,7 +20,7 @@
     {
       "title": "Klasik",
       "titleHeader": "Slovakia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Klasik (Slovakia)",
       "action": "video:https://cdnsk003.panaccess.com/local/Markiza_Klasik/index.m3u8",
       "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/markiza-sk.png"
@@ -28,7 +28,7 @@
     {
       "title": "Markíza",
       "titleHeader": "Slovakia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Markíza (Slovakia)",
       "action": "video:https://cdnsk003.panaccess.com/local/Markiza/index.m3u8",
       "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/markiza-sk.png"
@@ -36,14 +36,14 @@
     {
       "title": "NR SR",
       "titleHeader": "Slovakia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "NR SR (Slovakia)",
       "action": "video:https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8"
     },
     {
       "title": "STVR :24",
       "titleHeader": "Slovakia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "STVR :24 (Slovakia)",
       "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24",
       "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-24-sk.png"
@@ -51,21 +51,21 @@
     {
       "title": "STVR :O",
       "titleHeader": "Slovakia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "STVR :O (Slovakia)",
       "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3AO"
     },
     {
       "title": "STVR Live",
       "titleHeader": "Slovakia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "STVR Live (Slovakia)",
       "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20Live"
     },
     {
       "title": "TA3",
       "titleHeader": "Slovakia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "TA3 (Slovakia)",
       "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=TA3",
       "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/ta3-sk.png"
@@ -73,7 +73,7 @@
     {
       "title": "Šport",
       "titleHeader": "Slovakia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Šport (Slovakia)",
       "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port",
       "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-sport-sk.png"

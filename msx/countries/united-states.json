@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "United States (27)",
+  "headline": "United States (49)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,219 +18,388 @@
   },
   "items": [
     {
-      "title": "ABC News",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "ABC News (United States)",
-      "action": "video:https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
-      "image": "https://i.imgur.com/7sJLzKi.png"
+      "title": "beIN SPORTS XTRA HD",
+      "titleHeader": "{txt:msx-green:Live Football • 1080p}",
+      "titleFooter": "1080p Full HD • Sports",
+      "playerLabel": "beIN SPORTS XTRA HD (United States)",
+      "action": "video:https://bein-xtra-bein.amagi.tv/playlist.m3u8"
     },
     {
-      "title": "America TeVe",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "America TeVe (United States)",
-      "action": "video:https://live.gideo.video/americateve2/master.m3u8",
-      "image": "https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg"
+      "title": "beIN SPORTS XTRA Español",
+      "titleHeader": "{txt:msx-green:Fútbol en Vivo • 1080p}",
+      "titleFooter": "1080p Full HD • Sports",
+      "playerLabel": "beIN SPORTS XTRA Español (United States)",
+      "action": "video:https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
     },
     {
-      "title": "America's Voice",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "America's Voice (United States)",
-      "action": "video:https://d2jiqiw4g5lj5k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/AmericasVoiceChannel-prod/AVSamsung/AVSamsung.m3u8",
-      "image": "https://graph.facebook.com/RealAmericasVoice/picture?width=200&height=200"
+      "title": "FIFA+ USA HD",
+      "titleHeader": "{txt:msx-green:Official FIFA US • 720p}",
+      "titleFooter": "720p HD • Sports",
+      "playerLabel": "FIFA+ USA HD (United States)",
+      "action": "video:https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8"
     },
     {
-      "title": "BBC Food",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "BBC Food (United States)",
-      "action": "video:https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-      "image": "https://i.imgur.com/N3xiz4m.png"
+      "title": "NBC Sports NOW",
+      "titleHeader": "{txt:msx-green:Official NBC Sports • 1080p}",
+      "titleFooter": "1080p Full HD • Sports",
+      "playerLabel": "NBC Sports NOW (United States)",
+      "action": "video:https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008"
     },
     {
-      "title": "BBC Home",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "BBC Home (United States)",
-      "action": "video:https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5836fe745b600070fc743/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-      "image": "https://i.imgur.com/Ii8DX1x.png"
+      "title": "Red Bull TV HD",
+      "titleHeader": "{txt:msx-green:Official Red Bull • 1080p}",
+      "titleFooter": "1080p Full HD • Sports",
+      "playerLabel": "Red Bull TV HD (United States)",
+      "action": "video:https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8"
     },
     {
-      "title": "Biz TV",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Biz TV (United States)",
-      "action": "video:https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8",
-      "image": "https://i.imgur.com/cbGvXyF.jpg"
+      "title": "Tennis Channel HD",
+      "titleHeader": "{txt:msx-green:Official Tennis • 1080p}",
+      "titleFooter": "1080p Full HD • Sports",
+      "playerLabel": "Tennis Channel HD (United States)",
+      "action": "video:https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8"
+    },
+    {
+      "title": "PGA Tour HD",
+      "titleHeader": "{txt:msx-green:Official PGA • 1080p}",
+      "titleFooter": "1080p Full HD • Sports",
+      "playerLabel": "PGA Tour HD (United States)",
+      "action": "video:https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8"
+    },
+    {
+      "title": "NHL Network HD",
+      "titleHeader": "{txt:msx-green:Official NHL • 1080p}",
+      "titleFooter": "1080p Full HD • Sports",
+      "playerLabel": "NHL Network HD (United States)",
+      "action": "video:https://nhl-firetv.amagi.tv/playlist.m3u8"
+    },
+    {
+      "title": "NBC News",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • USA",
+      "playerLabel": "NBC News (United States)",
+      "action": "video:https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003",
+      "image": "https://i.imgur.com/v48mMRT.png"
+    },
+    {
+      "title": "ABC News Live 1 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 1 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "ABC News Live 10 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 10 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "ABC News Live 2 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 2 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "ABC News Live 3 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 3 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "ABC News Live 4 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 4 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "ABC News Live 5 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 5 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "ABC News Live 6 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 6 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "ABC News Live 7 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 7 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "ABC News Live 8 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 8 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "ABC News Live 9 (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "ABC News Live 9 (1080p) (United States)",
+      "action": "video:https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+    },
+    {
+      "title": "BBC Drama US (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • Series",
+      "playerLabel": "BBC Drama US (1080p) (United States)",
+      "action": "video:https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8",
+      "image": "https://i.imgur.com/HctHhLL.png"
+    },
+    {
+      "title": "BBC Earth US (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • Documentary",
+      "playerLabel": "BBC Earth US (1080p) (United States)",
+      "action": "video:https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg"
+    },
+    {
+      "title": "Bloomberg Originals (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • Business;Documentary",
+      "playerLabel": "Bloomberg Originals (1080p) (United States)",
+      "action": "video:https://bloomberg.com/media-manifest/streams/qt.m3u8",
+      "image": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png"
+    },
+    {
+      "title": "CNN en Espanol (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "CNN en Espanol (1080p) (United States)",
+      "action": "video:https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png"
+    },
+    {
+      "title": "CNN Originals (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • News",
+      "playerLabel": "CNN Originals (1080p) (United States)",
+      "action": "video:https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8",
+      "image": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png"
+    },
+    {
+      "title": "Fox Weather KTVU (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • Weather",
+      "playerLabel": "Fox Weather KTVU (1080p) (United States)",
+      "action": "video:https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png"
+    },
+    {
+      "title": "Fox Weather WOFL (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • Weather",
+      "playerLabel": "Fox Weather WOFL (1080p) (United States)",
+      "action": "video:https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8",
+      "image": "https://i.imgur.com/9zu00TZ.png"
+    },
+    {
+      "title": "NBC LX Home (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • Entertainment;Lifestyle",
+      "playerLabel": "NBC LX Home (1080p) (United States)",
+      "action": "video:https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/NBC_LX_Home_2023.svg"
+    },
+    {
+      "title": "NBCLX (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • Entertainment",
+      "playerLabel": "NBCLX (1080p) (United States)",
+      "action": "video:https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8",
+      "image": "https://i.imgur.com/5iT7hEa.png"
+    },
+    {
+      "title": "PBS Antiques Roadshow (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • Series",
+      "playerLabel": "PBS Antiques Roadshow (1080p) (United States)",
+      "action": "video:https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/playlist.m3u8",
+      "image": "https://i.imgur.com/U9CYaok.png"
     },
     {
       "title": "Bloomberg",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • USA",
       "playerLabel": "Bloomberg (United States)",
       "action": "video:https://bloomberg.com/media-manifest/streams/us.m3u8",
       "image": "https://i.imgur.com/VnCcH73.png"
     },
     {
-      "title": "Botflix Radioo",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Botflix Radioo (United States)",
-      "action": "video:https://hls.botflix.tv/radioo/index.m3u8",
-      "image": "https://i.imgur.com/JBEM8lP.png"
+      "title": "Bloomberg TV Live Event (720p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • Business",
+      "playerLabel": "Bloomberg TV Live Event (720p) (United States)",
+      "action": "video:https://bloomberg.com/media-manifest/streams/us-event.m3u8",
+      "image": "https://i.imgur.com/OuogLHx.png"
     },
     {
-      "title": "Botflix TV",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Botflix TV (United States)",
-      "action": "video:https://hls.botflix.tv/tv/index.m3u8",
-      "image": "https://i.imgur.com/JBEM8lP.png"
+      "title": "Bloomberg TV Politics Live Event (720p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • Business",
+      "playerLabel": "Bloomberg TV Politics Live Event (720p) (United States)",
+      "action": "video:https://bloomberg.com/media-manifest/streams/politics.m3u8",
+      "image": "https://i.imgur.com/OuogLHx.png"
     },
     {
-      "title": "CBS News",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "CBS News (United States)",
-      "action": "video:https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8",
-      "image": "https://i.imgur.com/nki2HDQ.png"
+      "title": "CBS News Baltimore (720p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • News",
+      "playerLabel": "CBS News Baltimore (720p) (United States)",
+      "action": "video:https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8",
+      "image": "https://i.imgur.com/jy3UfCe.png"
+    },
+    {
+      "title": "CBS News Sacramento (720p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • News",
+      "playerLabel": "CBS News Sacramento (720p) (United States)",
+      "action": "video:https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8",
+      "image": "https://i.imgur.com/0e1kSGX.png"
+    },
+    {
+      "title": "Hmong Star TV (720p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • Culture",
+      "playerLabel": "Hmong Star TV (720p) (United States)",
+      "action": "video:https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
+      "image": "https://i.imgur.com/dRsacao.png"
+    },
+    {
+      "title": "PBS Kids (720p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • Education;Kids",
+      "playerLabel": "PBS Kids (720p) (United States)",
+      "action": "video:https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
+      "image": "https://i.imgur.com/fg8c9WK.png"
+    },
+    {
+      "title": "PBS Kids Alaska (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • Education;Kids",
+      "playerLabel": "PBS Kids Alaska (1080p) (United States)",
+      "action": "video:https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8",
+      "image": "https://i.imgur.com/ambc9le.png"
+    },
+    {
+      "title": "PBS Kids Hawaii (720p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • Education;Kids",
+      "playerLabel": "PBS Kids Hawaii (720p) (United States)",
+      "action": "video:https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8",
+      "image": "https://i.imgur.com/ambc9le.png"
+    },
+    {
+      "title": "PBS Kids Mountain (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • Education;Kids",
+      "playerLabel": "PBS Kids Mountain (1080p) (United States)",
+      "action": "video:https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg"
+    },
+    {
+      "title": "PBS Kids Pacific (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • Education;Kids",
+      "playerLabel": "PBS Kids Pacific (1080p) (United States)",
+      "action": "video:https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg"
+    },
+    {
+      "title": "PBS WJXT (720p)",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • Education",
+      "playerLabel": "PBS WJXT (720p) (United States)",
+      "action": "video:https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8",
+      "image": "https://i.imgur.com/8c8isLj.png"
+    },
+    {
+      "title": "America TeVe",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • USA",
+      "playerLabel": "America TeVe (United States)",
+      "action": "video:https://live.gideo.video/americateve2/master.m3u8",
+      "image": "https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg"
+    },
+    {
+      "title": "Biz TV",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • USA",
+      "playerLabel": "Biz TV (United States)",
+      "action": "video:https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8",
+      "image": "https://i.imgur.com/cbGvXyF.jpg"
     },
     {
       "title": "Cheddar",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • USA",
       "playerLabel": "Cheddar (United States)",
       "action": "video:https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8",
       "image": "https://graph.facebook.com/cheddar/picture?width=200&height=200"
     },
     {
-      "title": "Court TV",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Court TV (United States)",
-      "action": "video:https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8",
-      "image": "https://graph.facebook.com/courttv/picture?width=200&height=200"
+      "title": "Newsmax TV",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "1080p Full HD • USA",
+      "playerLabel": "Newsmax TV (United States)",
+      "action": "video:https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8",
+      "image": "https://graph.facebook.com/newsmax/picture?width=200&height=200"
     },
     {
-      "title": "Docurama",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Docurama (United States)",
-      "action": "video:https://cinedigm.vo.llnwd.net/conssui/amagi_hls_data_xumo1234A-docuramaA/CDN/master.m3u8",
-      "image": "https://i.imgur.com/bNg8mze.png"
+      "title": "America's Voice",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • USA",
+      "playerLabel": "America's Voice (United States)",
+      "action": "video:https://d2jiqiw4g5lj5k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/AmericasVoiceChannel-prod/AVSamsung/AVSamsung.m3u8",
+      "image": "https://graph.facebook.com/RealAmericasVoice/picture?width=200&height=200"
     },
     {
       "title": "Drybar Comedy",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • USA",
       "playerLabel": "Drybar Comedy (United States)",
       "action": "video:https://drybar-drybarcomedy-1-us.samsung.wurl.tv/playlist.m3u8",
       "image": "https://i.imgur.com/EldlmTp.png"
     },
     {
       "title": "FOX Live Now",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • USA",
       "playerLabel": "FOX Live Now (United States)",
       "action": "video:https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
       "image": "https://graph.facebook.com/livenowfox/picture?width=200&height=200"
     },
     {
-      "title": "Heartland",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Heartland (United States)",
-      "action": "video:https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8",
-      "image": "https://i.imgur.com/a67bbag.png"
-    },
-    {
-      "title": "NASA TV Media",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "NASA TV Media (United States)",
-      "action": "video:https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8",
-      "image": "https://i.imgur.com/rmyfoOI.png"
-    },
-    {
-      "title": "NBC News",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "NBC News (United States)",
-      "action": "video:https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003",
-      "image": "https://i.imgur.com/v48mMRT.png"
-    },
-    {
-      "title": "Newsmax TV",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Newsmax TV (United States)",
-      "action": "video:https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8",
-      "image": "https://graph.facebook.com/newsmax/picture?width=200&height=200"
-    },
-    {
-      "title": "Retro TV",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Retro TV (United States)",
-      "action": "video:https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/retro/index.m3u8",
-      "image": "https://i.imgur.com/PNTYOgg.png"
-    },
-    {
-      "title": "Reuters TV",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Reuters TV (United States)",
-      "action": "video:https://reuters-reutersnow-1-eu.rakuten.wurl.tv/playlist.m3u8",
-      "image": "https://i.imgur.com/AbvCnoH.png"
-    },
-    {
-      "title": "Rev'n",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Rev'n (United States)",
-      "action": "video:https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8",
-      "image": "https://i.imgur.com/VUhqVgG.png"
-    },
-    {
-      "title": "Stadium",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Stadium (United States)",
-      "action": "video:https://bcovlive-a.akamaihd.net/e64d564b9275484f85981d8c146fb915/us-east-1/5994000126001/profile_1/976f34cf5a614518b7b539cbf9812080/chunklist_ssaiV.m3u8",
-      "image": "https://i.imgur.com/6ae9E8d.png"
-    },
-    {
-      "title": "Stryk TV",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Stryk TV (United States)",
-      "action": "video:https://FFFFFFF110156200.tvustream.com/ryfy.m3u8",
-      "image": "https://stryktv.com/wp-content/uploads/2021/08/StrykTV-MTS.png"
-    },
-    {
       "title": "WeatherNation",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
+      "titleHeader": "{txt:msx-green:LIVE} • United States",
+      "titleFooter": "720p HD • USA",
       "playerLabel": "WeatherNation (United States)",
       "action": "video:https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
       "image": "https://graph.facebook.com/WeatherNation/picture?width=200&height=200"
-    },
-    {
-      "title": "Music Channel",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Music Channel (United States)",
-      "action": "video:http://media.boni-records.com/index.m3u8"
-    },
-    {
-      "title": "Buzzr",
-      "titleHeader": "United States",
-      "titleFooter": "USA",
-      "playerLabel": "Buzzr (United States)",
-      "action": "video:http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Buzzr_logo.svg/960px-Buzzr_logo.svg.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Bulgaria (6)",
+  "headline": "Bulgaria (1)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,52 +18,12 @@
   },
   "items": [
     {
-      "title": "BNT1",
-      "titleHeader": "Bulgaria",
-      "titleFooter": "Live TV",
-      "playerLabel": "BNT1 (Bulgaria)",
-      "action": "video:https://shift03.isp.bg/BNT1_HD/index.m3u8",
-      "image": "https://i.imgur.com/7JU9b5j.png"
-    },
-    {
-      "title": "BNT2",
-      "titleHeader": "Bulgaria",
-      "titleFooter": "Live TV",
-      "playerLabel": "BNT2 (Bulgaria)",
-      "action": "video:https://shift03.isp.bg/BNT2_HD/index.m3u8",
-      "image": "https://i.imgur.com/FyTUr9Q.png"
-    },
-    {
-      "title": "BNT3",
-      "titleHeader": "Bulgaria",
-      "titleFooter": "Live TV",
-      "playerLabel": "BNT3 (Bulgaria)",
-      "action": "video:https://shift03.isp.bg/BNT3_HD/index.m3u8",
-      "image": "https://i.imgur.com/pPpSJ4u.png"
-    },
-    {
-      "title": "BNT4",
-      "titleHeader": "Bulgaria",
-      "titleFooter": "Live TV",
-      "playerLabel": "BNT4 (Bulgaria)",
-      "action": "video:https://shift03.isp.bg/BNT4_HD/index.m3u8",
-      "image": "https://i.imgur.com/Lw8b3yu.png"
-    },
-    {
       "title": "City TV",
-      "titleHeader": "Bulgaria",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Bulgaria",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "City TV (Bulgaria)",
       "action": "video:https://tv.city.bg/play/tshls/citytv/index.m3u8",
       "image": "https://i.imgur.com/BjRTbrU.png"
-    },
-    {
-      "title": "TV1",
-      "titleHeader": "Bulgaria",
-      "titleFooter": "Live TV",
-      "playerLabel": "TV1 (Bulgaria)",
-      "action": "video:https://tv1.cloudcdn.bg/temp/livestream.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Tv1-new.png"
     }
   ]
 }

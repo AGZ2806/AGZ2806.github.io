@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Netherlands (13)",
+  "headline": "Netherlands (9)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -20,7 +20,7 @@
     {
       "title": "NH Nieuws",
       "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "NH Nieuws (Netherlands)",
       "action": "video:https://rrr.sz.xlcdn.com/?account=nhnieuws&file=live&type=live&service=wowza&protocol=https&output=playlist.m3u8",
       "image": "https://i.imgur.com/SQPVOwn.png"
@@ -28,7 +28,7 @@
     {
       "title": "Omroep Flevoland",
       "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Omroep Flevoland (Netherlands)",
       "action": "video:https://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/index.m3u8",
       "image": "https://i.imgur.com/d1CmTcI.png"
@@ -36,7 +36,7 @@
     {
       "title": "Omroep Gelderland",
       "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Omroep Gelderland (Netherlands)",
       "action": "video:https://d2od87akyl46nm.cloudfront.net/live/omroepgelderland/tvgelderland-hls/index.m3u8",
       "image": "https://i.imgur.com/TPlyvUQ.png"
@@ -44,7 +44,7 @@
     {
       "title": "Omroep West",
       "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Omroep West (Netherlands)",
       "action": "video:https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8",
       "image": "https://i.imgur.com/aax1HPH.png"
@@ -52,7 +52,7 @@
     {
       "title": "Omrop Fryslân",
       "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Omrop Fryslân (Netherlands)",
       "action": "video:https://d3pvma9xb2775h.cloudfront.net/live/omropfryslan/f8f68bd5/playlist.m3u8",
       "image": "https://i.imgur.com/0VKJLAK.png"
@@ -60,7 +60,7 @@
     {
       "title": "RTV Drenthe",
       "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTV Drenthe (Netherlands)",
       "action": "video:https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8",
       "image": "https://i.imgur.com/GaGqM4z.png"
@@ -68,7 +68,7 @@
     {
       "title": "RTV Noord",
       "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTV Noord (Netherlands)",
       "action": "video:https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8",
       "image": "https://i.imgur.com/pO5Mexa.png"
@@ -76,7 +76,7 @@
     {
       "title": "RTV Oost",
       "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTV Oost (Netherlands)",
       "action": "video:https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8",
       "image": "https://i.imgur.com/8ropV29.png"
@@ -84,42 +84,10 @@
     {
       "title": "RTV Rijnmond",
       "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTV Rijnmond (Netherlands)",
       "action": "video:https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8",
       "image": "https://i.imgur.com/TNhUVEm.png"
-    },
-    {
-      "title": "L1",
-      "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
-      "playerLabel": "L1 (Netherlands)",
-      "action": "video:http://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8",
-      "image": "https://i.imgur.com/Jyhn1iP.png"
-    },
-    {
-      "title": "Omroep Brabant",
-      "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
-      "playerLabel": "Omroep Brabant (Netherlands)",
-      "action": "video:http://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8",
-      "image": "https://i.imgur.com/Jv7IjHJ.png"
-    },
-    {
-      "title": "Omroep Zeeland",
-      "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
-      "playerLabel": "Omroep Zeeland (Netherlands)",
-      "action": "video:http://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8",
-      "image": "https://i.imgur.com/8aLDyUI.png"
-    },
-    {
-      "title": "RTV Utrecht",
-      "titleHeader": "Netherlands",
-      "titleFooter": "Live TV",
-      "playerLabel": "RTV Utrecht (Netherlands)",
-      "action": "video:http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8",
-      "image": "https://i.imgur.com/c0I24N6.png"
     }
   ]
 }

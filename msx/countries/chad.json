@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Chad (2)",
+  "headline": "Chad (1)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -19,19 +19,11 @@
   "items": [
     {
       "title": "Télé Tchad",
-      "titleHeader": "Chad",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Chad",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Télé Tchad (Chad)",
       "action": "video:https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/fr/b/b6/Logo_T%C3%A9l%C3%A9_Tchad.png"
-    },
-    {
-      "title": "Tchad 24",
-      "titleHeader": "Chad",
-      "titleFooter": "Live TV",
-      "playerLabel": "Tchad 24 (Chad)",
-      "action": "video:http://102.131.58.110/out_1/index.m3u8",
-      "image": "https://www.lyngsat.com/logo/tv/tt/tchad-24-td.png"
     }
   ]
 }

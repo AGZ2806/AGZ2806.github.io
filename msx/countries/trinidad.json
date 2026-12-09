@@ -20,7 +20,7 @@
     {
       "title": "CNC3",
       "titleHeader": "Trinidad",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "CNC3 (Trinidad)",
       "action": "video:https://sktv-forwarders.7m.pl/get.php?x=CNC3",
       "image": "https://i.imgur.com/1E73l2j.png"
@@ -28,7 +28,7 @@
     {
       "title": "gayelle",
       "titleHeader": "Trinidad",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "gayelle (Trinidad)",
       "action": "video:https://sktv-forwarders.7m.pl/get.php?x=gayelle",
       "image": "https://i.imgur.com/GhWdqLq.jpg"
@@ -36,7 +36,7 @@
     {
       "title": "IBN",
       "titleHeader": "Trinidad",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "IBN (Trinidad)",
       "action": "video:https://sktv-forwarders.7m.pl/get.php?x=IBN",
       "image": "https://i.imgur.com/hSJGncF.jpg"
@@ -44,7 +44,7 @@
     {
       "title": "Synergy TV",
       "titleHeader": "Trinidad",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Synergy TV (Trinidad)",
       "action": "video:https://sktv-forwarders.7m.pl/get.php?x=Synergy_TV",
       "image": "https://i.imgur.com/ugAy0UG.jpg"
@@ -52,7 +52,7 @@
     {
       "title": "Trinity TV",
       "titleHeader": "Trinidad",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Trinity TV (Trinidad)",
       "action": "video:https://sktv-forwarders.7m.pl/get.php?x=Trinity_TV",
       "image": "https://i.imgur.com/prgVynR.jpg"
@@ -60,7 +60,7 @@
     {
       "title": "TTT",
       "titleHeader": "Trinidad",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "TTT (Trinidad)",
       "action": "video:https://sktv-forwarders.7m.pl/get.php?x=TTT",
       "image": "https://i.imgur.com/rxf4x8J.jpg"

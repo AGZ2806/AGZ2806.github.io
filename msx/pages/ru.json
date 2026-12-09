@@ -18,80 +18,17 @@
   },
   "items": [
     {
-      "title": "viju+ Sport HD",
-      "titleHeader": "{txt:msx-green:Russian Sports • 1080p}",
-      "titleFooter": "Sports",
-      "playerLabel": "viju+ Sport HD (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8"
-    },
-    {
-      "title": "360 Новости",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "360 Новости (Russia)",
-      "action": "video:https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/YXDeX8q.png"
-    },
-    {
-      "title": "CGTN Pусский",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "CGTN Pусский (Russia)",
-      "action": "video:https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8",
-      "image": "https://i.imgur.com/fMsJYzl.png"
-    },
-    {
-      "title": "Архыз 24",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Архыз 24 (Russia)",
-      "action": "video:https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8",
-      "image": "https://i.imgur.com/mve0sSS.png"
-    },
-    {
-      "title": "Астрахан 24",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Астрахан 24 (Russia)",
-      "action": "video:https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8",
-      "image": "https://i.imgur.com/9WcnjQN.png"
-    },
-    {
-      "title": "Вести ФМ",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Вести ФМ (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=7a04ce47ac48dd9b7ee0a99025656417",
-      "image": "https://cdn-st3.smotrim.ru/vh/pictures/r/371/033/8.png"
-    },
-    {
-      "title": "Министерство Идей",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Министерство Идей (Russia)",
-      "action": "video:https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8",
-      "image": "https://minidey.ru/media/images/logo_minidey_tv.png"
-    },
-    {
-      "title": "Москва 24",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Москва 24 (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21",
-      "image": "https://i.imgur.com/gXbUMVy.png"
-    },
-    {
-      "title": "Нижний Новгород 24",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Нижний Новгород 24 (Russia)",
-      "action": "video:https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8",
-      "image": "https://i.imgur.com/ZWgPVIC.png"
+      "title": "Первый Информацыйнный",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Первый Информацыйнный (Belarus)",
+      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8",
+      "image": "https://smotret.tv/images/pervyj-informacionnyj.webp"
     },
     {
       "title": "Россия 1",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Россия 1 (Russia)",
       "action": "video:https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png"
@@ -99,23 +36,100 @@
     {
       "title": "Россия-Культура",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Россия-Культура (Russia)",
       "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8",
       "image": "https://i.imgur.com/S12gaLc.png"
     },
     {
-      "title": "Север",
+      "title": "DW",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Север (Russia)",
-      "action": "video:https://live.mediacdn.ru/sr1/sever/playlist.m3u8",
-      "image": "https://i.imgur.com/sTOQLYl.png"
+      "titleFooter": "1080p Full HD • Информационные",
+      "playerLabel": "DW (Russia)",
+      "action": "video:https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8"
+    },
+    {
+      "title": "Мир",
+      "titleHeader": "{txt:msx-green:LIVE} • Russia",
+      "titleFooter": "1080p Full HD • Основные",
+      "playerLabel": "Мир (Russia)",
+      "action": "video:https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8",
+      "image": "https://ngrch.github.io/iptv/logos/mir.png"
+    },
+    {
+      "title": "НТВ",
+      "titleHeader": "{txt:msx-green:LIVE} • Russia",
+      "titleFooter": "1080p Full HD • Основные",
+      "playerLabel": "НТВ (Russia)",
+      "action": "video:https://cdn.ntv.ru/ntv-msk_hd/index.m3u8",
+      "image": "https://ngrch.github.io/iptv/logos/ntv.png"
+    },
+    {
+      "title": "ТНТ",
+      "titleHeader": "{txt:msx-green:LIVE} • Russia",
+      "titleFooter": "1080p Full HD • Основные",
+      "playerLabel": "ТНТ (Russia)",
+      "action": "video:https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024&scheme=https",
+      "image": "https://ngrch.github.io/iptv/logos/tnt.png"
+    },
+    {
+      "title": "CGTN Русский",
+      "titleHeader": "{txt:msx-green:LIVE} • Russia",
+      "titleFooter": "720p HD • Информационные",
+      "playerLabel": "CGTN Русский (Russia)",
+      "action": "video:https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8"
+    },
+    {
+      "title": "Euronews",
+      "titleHeader": "{txt:msx-green:LIVE} • Russia",
+      "titleFooter": "720p HD • Информационные",
+      "playerLabel": "Euronews (Russia)",
+      "action": "video:https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8"
+    },
+    {
+      "title": "360 Новости",
+      "titleHeader": "{txt:msx-green:LIVE} • Russia",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "360 Новости (Russia)",
+      "action": "video:https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/YXDeX8q.png"
+    },
+    {
+      "title": "Беларусь 1",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Беларусь 1 (Belarus)",
+      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Belarus_1_logo.svg/960px-Belarus_1_logo.svg.png"
+    },
+    {
+      "title": "Беларусь 24",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Беларусь 24 (Belarus)",
+      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Belarus_24_logo.svg/960px-Belarus_24_logo.svg.png"
+    },
+    {
+      "title": "Беларусь 3",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Беларусь 3 (Belarus)",
+      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Belarus_3_logo.svg/960px-Belarus_3_logo.svg.png"
+    },
+    {
+      "title": "Беларусь 5",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "Беларусь 5 (Belarus)",
+      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Belarus_5_logo.svg/960px-Belarus_5_logo.svg.png"
     },
     {
       "title": "Смотрим: Честный Детектив",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Смотрим: Честный Детектив (Russia)",
       "action": "video:https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8",
       "image": "https://cdn-st3.smotrim.ru/vh/pictures/r/444/241/8.png"
@@ -123,1495 +137,58 @@
     {
       "title": "Соловьёв Live",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Соловьёв Live (Russia)",
       "action": "video:https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37",
       "image": "https://i.imgur.com/v0OYe1d.png"
     },
     {
-      "title": "Че",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Че (Russia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8"
-    },
-    {
       "title": "Якутия 24",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Live TV",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Якутия 24 (Russia)",
       "action": "video:https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8",
       "image": "https://i.imgur.com/2BAQklm.png"
     },
     {
-      "title": "360° (1080p)",
+      "title": "Belarus 4 Vitebsk",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "720p HD",
+      "playerLabel": "Belarus 4 Vitebsk (Belarus)",
+      "action": "video:https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8",
+      "image": "https://i.imgur.com/TW6Ap71.png"
+    },
+    {
+      "title": "Архыз 24",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "360° (1080p) (Russia)",
-      "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
-      "image": "https://i.imgur.com/VTJqdoX.png"
+      "titleFooter": "720p HD",
+      "playerLabel": "Архыз 24 (Russia)",
+      "action": "video:https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8",
+      "image": "https://i.imgur.com/mve0sSS.png"
     },
     {
-      "title": "360° News (1080p)",
+      "title": "Астрахан 24",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "News",
-      "playerLabel": "360° News (1080p) (Russia)",
-      "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
-      "image": "https://i.imgur.com/YXDeX8q.png"
+      "titleFooter": "720p HD",
+      "playerLabel": "Астрахан 24 (Russia)",
+      "action": "video:https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8",
+      "image": "https://i.imgur.com/9WcnjQN.png"
     },
     {
-      "title": "3ABN Russia (720p)",
+      "title": "Нижний Новгород 24",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Religious",
-      "playerLabel": "3ABN Russia (720p) (Russia)",
-      "action": "video:https://hls.tv.3angels.ru/stream.m3u8",
-      "image": "https://i.imgur.com/4fhBbam.png"
-    },
-    {
-      "title": "5 minut tishiny (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Series",
-      "playerLabel": "5 minut tishiny (1080p) (Russia)",
-      "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8",
-      "image": "https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg"
-    },
-    {
-      "title": "Angel TV Russian (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Religious",
-      "playerLabel": "Angel TV Russian (720p) (Russia)",
-      "action": "video:https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8",
-      "image": "https://i.imgur.com/qKLEGU7.png"
-    },
-    {
-      "title": "Arkhyz 24 (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "Arkhyz 24 (1080p) (Russia)",
-      "action": "video:https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8",
-      "image": "https://i.imgur.com/blAtdkJ.png"
-    },
-    {
-      "title": "Arktika 24 (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Arktika 24 (1080p) (Russia)",
-      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8",
-      "image": "https://i.imgur.com/kmbdyr6.png"
-    },
-    {
-      "title": "Arsenal (576p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Documentary",
-      "playerLabel": "Arsenal (576p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/DBpVeb0.png"
-    },
-    {
-      "title": "Astrahan.Ru Sport (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Sports",
-      "playerLabel": "Astrahan.Ru Sport (720p) (Russia)",
-      "action": "video:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
-      "image": "https://i.imgur.com/BKaEtqL.png"
-    },
-    {
-      "title": "Astrahan.Ru TV (480p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "Astrahan.Ru TV (480p) (Russia)",
-      "action": "video:https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8",
-      "image": "https://i.imgur.com/w4ys6zm.png"
-    },
-    {
-      "title": "Auto Plus (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Auto",
-      "playerLabel": "Auto Plus (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/sVc8cFt.png"
-    },
-    {
-      "title": "Balabol (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Series",
-      "playerLabel": "Balabol (1080p) (Russia)",
-      "action": "video:https://cdn-dvr.ntv.ru/Balabol/index.m3u8",
-      "image": "https://cdn2-static.ntv.ru/home/promo/24740/balabol_vse.jpg"
-    },
-    {
-      "title": "Bashkortostan 24 (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Bashkortostan 24 (1080p) (Russia)",
-      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8",
-      "image": "https://i.imgur.com/s34Wtz6.png"
-    },
-    {
-      "title": "Belgorod 24 (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Belgorod 24 (1080p) (Russia)",
-      "action": "video:https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8",
-      "image": "https://i.imgur.com/EEirvyx.png"
-    },
-    {
-      "title": "Bollywood HD Russia (576p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Bollywood HD Russia (576p) (Russia)",
-      "action": "video:https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8",
-      "image": "https://i.imgur.com/scDKOLS.png"
-    },
-    {
-      "title": "Carousel (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Kids",
-      "playerLabel": "Carousel (1080p) (Russia)",
-      "action": "video:https://stream.russian-tv.com/stream?channel=karusel",
-      "image": "https://i.imgur.com/4wmnx1W.png"
-    },
-    {
-      "title": "Channel 10 (Russia) (576i)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Channel 10 (Russia) (576i) (Russia)",
-      "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https",
-      "image": "https://i.imgur.com/k8JjFDw.png"
-    },
-    {
-      "title": "Channel 12 (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Channel 12 (1080p) (Russia)",
-      "action": "video:https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8",
-      "image": "https://i.imgur.com/OA9hm6e.png"
-    },
-    {
-      "title": "Cinema (Russia) (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Cinema (Russia) (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/b5e9qUA.png"
-    },
-    {
-      "title": "Crimea 24 (576p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "News",
-      "playerLabel": "Crimea 24 (576p) (Russia)",
-      "action": "video:https://streaming.televizor-24-tochka.ru/live/28.m3u8",
-      "image": "https://i.imgur.com/k4C0uvp.png"
-    },
-    {
-      "title": "Current Time TV (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "News",
-      "playerLabel": "Current Time TV (1080p) (Russia)",
-      "action": "video:https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8",
-      "image": "https://i.imgur.com/hKo8ApU.png"
-    },
-    {
-      "title": "Da Vinci (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Education",
-      "playerLabel": "Da Vinci (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/V8AUJP6.png"
-    },
-    {
-      "title": "Dagestan (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "Dagestan (1080p) (Russia)",
-      "action": "video:https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8",
-      "image": "https://i.imgur.com/jumkRvc.png"
-    },
-    {
-      "title": "Detskiy (576p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Kids",
-      "playerLabel": "Detskiy (576p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8",
-      "image": "https://mt.media/upload/iblock/c22/pndw8yi2jwgppdrjikm3eusqp8087kr3.png"
-    },
-    {
-      "title": "Dikij (576p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Outdoor",
-      "playerLabel": "Dikij (576p) (Russia)",
-      "action": "video:https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/VDXDiPC.png"
-    },
-    {
-      "title": "Dom kino (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Dom kino (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png"
-    },
-    {
-      "title": "Dorama (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Dorama (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/ZH5LuXU.png"
-    },
-    {
-      "title": "Drive (576i)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Auto",
-      "playerLabel": "Drive (576i) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/FnuwfSC.png"
-    },
-    {
-      "title": "Eurasia (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Eurasia (720p) (Russia)",
-      "action": "video:https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8",
-      "image": "https://i.imgur.com/4JUHIVS.png"
-    },
-    {
-      "title": "Euronews Russian (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "News",
-      "playerLabel": "Euronews Russian (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/8t9mdg9.png"
-    },
-    {
-      "title": "FON Music (576p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Music",
-      "playerLabel": "FON Music (576p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/tXABQDE.png"
-    },
-    {
-      "title": "FON TV (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Sports",
-      "playerLabel": "FON TV (1080p) (Russia)",
-      "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
-      "image": "https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ"
-    },
-    {
-      "title": "Glazami Turista (576i)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Travel",
-      "playerLabel": "Glazami Turista (576i) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/GXJKWdy.png"
-    },
-    {
-      "title": "Groznyj (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Groznyj (720p) (Russia)",
-      "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8",
-      "image": "https://i.imgur.com/yrN0Vl6.png"
-    },
-    {
-      "title": "Gulli Girl (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Kids",
-      "playerLabel": "Gulli Girl (720p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/lbViDuC.png"
-    },
-    {
-      "title": "Hope Channel Russia (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Religious",
-      "playerLabel": "Hope Channel Russia (720p) (Russia)",
-      "action": "video:https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8",
-      "image": "https://i.imgur.com/ah6VnFJ.png"
-    },
-    {
-      "title": "Horoshee Kino (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Horoshee Kino (720p) (Russia)",
-      "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
-      "image": "https://i.imgur.com/ZbOqfy4.png"
-    },
-    {
-      "title": "Indiyskoye Kino (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Indiyskoye Kino (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/LL8GyCh.png"
-    },
-    {
-      "title": "Ingushetia (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Ingushetia (1080p) (Russia)",
-      "action": "video:https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8",
-      "image": "https://i.imgur.com/Fw2Hkk4.png"
-    },
-    {
-      "title": "Istoki (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Istoki (1080p) (Russia)",
-      "action": "video:https://istoki.tv/live/stream1/playlist.m3u8",
-      "image": "https://istoki.tv/local/templates/istoki_new/img/logo.png"
-    },
-    {
-      "title": "Kapitan Fantastika (576p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Kids",
-      "playerLabel": "Kapitan Fantastika (576p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/K3PSHiT.png"
-    },
-    {
-      "title": "Kavkaz 24 (576p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "Kavkaz 24 (576p) (Russia)",
-      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8",
-      "image": "https://i.imgur.com/DyJw1Pi.png"
-    },
-    {
-      "title": "KinoHit (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "KinoHit (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/Ge8vkQM.png"
-    },
-    {
-      "title": "like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0\" group-title=\"General\",Channel 8 Novosibirsk (480i)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0\" group-title=\"General\",Channel 8 Novosibirsk (480i) (Russia)",
-      "action": "video:https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8",
-      "image": "https://i.imgur.com/eHGETvU.png"
-    },
-    {
-      "title": "MMA-TV.com (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Sports",
-      "playerLabel": "MMA-TV.com (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/QhdxNsB.png"
-    },
-    {
-      "title": "Sportivnyy (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Sports",
-      "playerLabel": "Sportivnyy (1080p) (Russia)",
-      "action": "video:https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "image": "https://i.imgur.com/ujS6mMo.png"
-    },
-    {
-      "title": "Trace Sport Stars Russia (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Sports",
-      "playerLabel": "Trace Sport Stars Russia (720p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/FabFP5A.png"
-    },
-    {
-      "title": "Volleyball (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Sports",
-      "playerLabel": "Volleyball (1080p) (Russia)",
-      "action": "video:https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8",
-      "image": "https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png"
-    },
-    {
-      "title": "86 (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "General",
-      "playerLabel": "86 (1080p) (Russia)",
-      "action": "video:https://sitv.ru/hls/s86.m3u8",
-      "image": "https://i.imgur.com/0dRS4Cb.png"
-    },
-    {
-      "title": "Match! Premier (576p)",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "Sports",
-      "playerLabel": "Match! Premier (576p) (Russia)",
-      "action": "video:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8",
-      "image": "https://i.imgur.com/GQPyHYK.png"
-    },
-    {
-      "title": "MNB Гэр бүл",
-      "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
-      "playerLabel": "MNB Гэр бүл (Mongolia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/MNB_Family/HLSv3-FTA/MNB_Family.m3u8"
-    },
-    {
-      "title": "MNB Монголын Мэдээ",
-      "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
-      "playerLabel": "MNB Монголын Мэдээ (Mongolia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/MNB2/HLSv3-FTA/MNB2.m3u8"
-    },
-    {
-      "title": "Армія ТБ",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Армія ТБ (Ukraine)",
-      "action": "video:https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/ArmyTV_logo_%282023%29.svg/500px-ArmyTV_logo_%282023%29.svg.png"
-    },
-    {
-      "title": "Беларусь 1",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Беларусь 1 (Belarus)",
-      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Belarus_1_logo.svg/960px-Belarus_1_logo.svg.png"
-    },
-    {
-      "title": "Беларусь 2",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Беларусь 2 (Belarus)",
-      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Belarus_2_logo.svg/960px-Belarus_2_logo.svg.png"
-    },
-    {
-      "title": "Беларусь 24",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Беларусь 24 (Belarus)",
-      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Belarus_24_logo.svg/960px-Belarus_24_logo.svg.png"
-    },
-    {
-      "title": "Беларусь 3",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Беларусь 3 (Belarus)",
-      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Belarus_3_logo.svg/960px-Belarus_3_logo.svg.png"
-    },
-    {
-      "title": "Беларусь 5",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Беларусь 5 (Belarus)",
-      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Belarus_5_logo.svg/960px-Belarus_5_logo.svg.png"
-    },
-    {
-      "title": "Беларусь 5 Интернет",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Беларусь 5 Интернет (Belarus)",
-      "action": "video:https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/rzPQ9Iz.png"
-    },
-    {
-      "title": "Вистел",
-      "titleHeader": "North Macedonia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Вистел (North Macedonia)",
-      "action": "video:https://live.vtv.mk/live/vtv/chunks.m3u8",
-      "image": "https://i.imgur.com/MbM0E6L.png"
-    },
-    {
-      "title": "ГІТ",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "ГІТ (Ukraine)",
-      "action": "video:https://stream.uagit.tv/gittv.m3u8",
-      "image": "https://i.imgur.com/b5K5Uwh.png"
-    },
-    {
-      "title": "ДІМ",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "ДІМ (Ukraine)",
-      "action": "video:https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8",
-      "image": "https://i.imgur.com/3cjaXIF.png"
-    },
-    {
-      "title": "ЗОНА М1 ТВ",
-      "titleHeader": "North Macedonia",
-      "titleFooter": "Live TV",
-      "playerLabel": "ЗОНА М1 ТВ (North Macedonia)",
-      "action": "video:https://zonam1.ddns.net/hls/stream1.m3u8",
-      "image": "https://i.imgur.com/yTR7A0d.png"
-    },
-    {
-      "title": "Київ 24",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Київ 24 (Ukraine)",
-      "action": "video:https://ext.cdn.nashnet.tv/228.0.0.15/index.m3u8",
-      "image": "https://i.imgur.com/TVuCY4N.png"
-    },
-    {
-      "title": "Наша ТВ",
-      "titleHeader": "North Macedonia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Наша ТВ (North Macedonia)",
-      "action": "video:https://stream.nasatv.com.mk/hls/nasatv_live.m3u8",
-      "image": "https://i.imgur.com/EOLrXvB.png"
-    },
-    {
-      "title": "ОНТ",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "ОНТ (Belarus)",
-      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:ont.smil/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%9E%D0%9D%D0%A2%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%9E%D0%9D%D0%A2%C2%BB.svg.png"
-    },
-    {
-      "title": "Первый Информацыйнный",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "Первый Информацыйнный (Belarus)",
-      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8",
-      "image": "https://smotret.tv/images/pervyj-informacionnyj.webp"
-    },
-    {
-      "title": "Піксель TV",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Піксель TV (Ukraine)",
-      "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8",
-      "image": "https://i.imgur.com/ECro8Ah.png"
-    },
-    {
-      "title": "СТВ",
-      "titleHeader": "Belarus",
-      "titleFooter": "Live TV",
-      "playerLabel": "СТВ (Belarus)",
-      "action": "video:https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/500px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png"
-    },
-    {
-      "title": "Суспільне Київ",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Київ (Ukraine)",
-      "action": "video:https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Suspilne_Kyiv_%282022%29.svg/500px-Suspilne_Kyiv_%282022%29.svg.png"
-    },
-    {
-      "title": "Суспільне Крим",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Крим (Ukraine)",
-      "action": "video:https://ext.cdn.nashnet.tv/228.0.0.71/index.m3u8",
-      "image": "https://i.imgur.com/m7znCes.png"
-    },
-    {
-      "title": "Тернопіль 1",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Тернопіль 1 (Ukraine)",
-      "action": "video:https://ott.columbus.te.ua/ternopil1/index.m3u8",
-      "image": "https://i.imgur.com/f5EtIzV.png"
-    },
-    {
-      "title": "MTM 1 Скопска",
-      "titleHeader": "North Macedonia",
-      "titleFooter": "Live TV",
-      "playerLabel": "MTM 1 Скопска (North Macedonia)",
-      "action": "video:https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MTM)/index.m3u8",
-      "image": "https://i.imgur.com/w6Uy2Zd.png"
-    },
-    {
-      "title": "FREEДOM",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "FREEДOM (Ukraine)",
-      "action": "video:http://95.67.106.242/mobile-app/main/freedom/master.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/500px-FreeDOMUAlogo.svg.png"
-    },
-    {
-      "title": "Белгород 24",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Белгород 24 (Russia)",
-      "action": "video:http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8",
-      "image": "https://i.imgur.com/EEirvyx.png"
-    },
-    {
-      "title": "Ветта 24",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Ветта 24 (Russia)",
-      "action": "video:http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8",
-      "image": "https://i.imgur.com/zKH1b5k.png"
-    },
-    {
-      "title": "Дніпро TV",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Дніпро TV (Ukraine)",
-      "action": "video:http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8",
-      "image": "https://i.imgur.com/mbPTVh1.png"
-    },
-    {
-      "title": "Домашний",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Домашний (Russia)",
-      "action": "video:http://ott-cdn.ucom.am/s88/index.m3u8",
-      "image": "https://i.imgur.com/e8wlMIt.png"
-    },
-    {
-      "title": "Мир",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Мир (Russia)",
-      "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8",
-      "image": "https://i.imgur.com/L2slsbG.png"
-    },
-    {
-      "title": "Мир Белогорья",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Мир Белогорья (Russia)",
-      "action": "video:http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8",
-      "image": "https://i.imgur.com/CCNAg7R.png"
-    },
-    {
-      "title": "НТВ",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "НТВ (Russia)",
-      "action": "video:http://ott-cdn.ucom.am/s17/index.m3u8",
-      "image": "https://i.imgur.com/DtQX5P2.png"
-    },
-    {
-      "title": "Орбис",
-      "titleHeader": "North Macedonia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Орбис (North Macedonia)",
-      "action": "video:http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Orbis-logo.png"
-    },
-    {
-      "title": "ПлюсПлюс",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "ПлюсПлюс (Ukraine)",
-      "action": "video:http://stream.mcquack.net/339/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/PLUSPLUSUA.svg/500px-PLUSPLUSUA.svg.png"
-    },
-    {
-      "title": "РБК",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "РБК (Russia)",
-      "action": "video:http://92.50.128.180/utv/1358/index.m3u8",
-      "image": "https://i.imgur.com/P2Qii5B.png"
-    },
-    {
-      "title": "СТС",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "СТС (Russia)",
-      "action": "video:http://ott-cdn.ucom.am/s52/04.m3u8",
-      "image": "https://i.imgur.com/y9bpqUD.png"
-    },
-    {
-      "title": "Суспільне Kropyvnytskyi",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Kropyvnytskyi (Ukraine)",
-      "action": "video:http://cdnua05.hls.tv/650/hls/f62d71219200da4130d13b21d23fb23c/4788/stream.m3u8",
-      "image": "https://i.imgur.com/zzYJr87.png"
-    },
-    {
-      "title": "Суспільне Дніпро",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Дніпро (Ukraine)",
-      "action": "video:http://cdnua05.hls.tv/648/hls/f62d71219200da4130d13b21d23fb23c/4786/stream.m3u8",
-      "image": "https://i.imgur.com/nMHd9FK.png"
-    },
-    {
-      "title": "Суспільне Житомир",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Житомир (Ukraine)",
-      "action": "video:http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4787/stream.m3u8",
-      "image": "https://i.imgur.com/lCv1Xaq.png"
-    },
-    {
-      "title": "Суспільне Луцьк",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Луцьк (Ukraine)",
-      "action": "video:http://193.107.168.98:7006/play/508/index.m3u8",
-      "image": "https://i.imgur.com/QIin5nZ.png"
-    },
-    {
-      "title": "Суспільне Одеса",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Одеса (Ukraine)",
-      "action": "video:http://cdnua05.hls.tv/653/hls/f62d71219200da4130d13b21d23fb23c/4833/stream.m3u8",
-      "image": "https://i.imgur.com/giTdUK9.png"
-    },
-    {
-      "title": "Суспільне Суми",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Суми (Ukraine)",
-      "action": "video:http://cdnua05.hls.tv/630/hls/f62d71219200da4130d13b21d23fb23c/4798/stream.m3u8",
-      "image": "https://i.imgur.com/U5GQiUz.png"
-    },
-    {
-      "title": "Суспільне Тернопіль",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Тернопіль (Ukraine)",
-      "action": "video:http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4789/stream.m3u8",
-      "image": "https://i.imgur.com/rxXyCY7.png"
-    },
-    {
-      "title": "Суспільне Хмельницький",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Хмельницький (Ukraine)",
-      "action": "video:http://cdnua05.hls.tv/632/hls/f62d71219200da4130d13b21d23fb23c/4800/stream.m3u8",
-      "image": "https://i.imgur.com/uoTcTbU.png"
-    },
-    {
-      "title": "Суспільне Чернівці",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Чернівці (Ukraine)",
-      "action": "video:http://cdnua05.hls.tv/643/hls/f62d71219200da4130d13b21d23fb23c/4790/stream.m3u8",
-      "image": "https://i.imgur.com/mzYRGp2.png"
-    },
-    {
-      "title": "Суспільне Чернігів",
-      "titleHeader": "Ukraine",
-      "titleFooter": "Live TV",
-      "playerLabel": "Суспільне Чернігів (Ukraine)",
-      "action": "video:http://cdnua05.hls.tv/645/hls/f62d71219200da4130d13b21d23fb23c/4791/stream.m3u8",
-      "image": "https://i.imgur.com/WBChVXj.png"
-    },
-    {
-      "title": "ТВ НОВА 12",
-      "titleHeader": "North Macedonia",
-      "titleFooter": "Live TV",
-      "playerLabel": "ТВ НОВА 12 (North Macedonia)",
-      "action": "video:http://151.236.247.171:8080/nova/index.m3u8",
-      "image": "https://i.imgur.com/Qo3Hj3t.png"
-    },
-    {
-      "title": "ТВ Центр",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "ТВ Центр (Russia)",
-      "action": "video:http://ott-cdn.ucom.am/s54/index.m3u8",
-      "image": "https://i.imgur.com/ZP0D6Rd.png"
-    },
-    {
-      "title": "Телевизија Здравкин",
-      "titleHeader": "North Macedonia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Телевизија Здравкин (North Macedonia)",
-      "action": "video:http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8",
-      "image": "https://i.imgur.com/kSmcAER.png"
-    },
-    {
-      "title": "ТНТ",
-      "titleHeader": "Russia",
-      "titleFooter": "Live TV",
-      "playerLabel": "ТНТ (Russia)",
-      "action": "video:http://ott-cdn.ucom.am/s19/index.m3u8",
-      "image": "https://i.imgur.com/1WqIPOB.png"
-    },
-    {
-      "title": "Хуго 2",
-      "titleHeader": "North Macedonia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Хуго 2 (North Macedonia)",
-      "action": "video:http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8",
-      "image": "https://i.imgur.com/yb3xjOZ.png"
-    },
-    {
-      "title": "Kinokomedija (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Comedy",
-      "playerLabel": "Kinokomedija (576p) (Russia)",
-      "action": "video:https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv",
-      "image": "https://i.imgur.com/dVjtth0.png"
-    },
-    {
-      "title": "Kinopokaz (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Kinopokaz (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/nNjMyAq.png"
-    },
-    {
-      "title": "Kinopremyera (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Kinopremyera (1080p) (Russia)",
-      "action": "video:https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv",
-      "image": "https://i.imgur.com/s0UYT8T.png"
-    },
-    {
-      "title": "Kinosemja (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Kinosemja (576p) (Russia)",
-      "action": "video:https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv",
-      "image": "https://i.imgur.com/4BF5VeK.png"
-    },
-    {
-      "title": "Kinoseriya (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Kinoseriya (576p) (Russia)",
-      "action": "video:https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
-      "image": "https://i.imgur.com/iao7zLZ.png"
-    },
-    {
-      "title": "Kinosvidanie (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Kinosvidanie (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/ZRaWqxj.png"
-    },
-    {
-      "title": "Kinouzhas (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Kinouzhas (576p) (Russia)",
-      "action": "video:https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv",
-      "image": "https://i.imgur.com/mAcAAQF.png"
-    },
-    {
-      "title": "Klukva TV (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Entertainment",
-      "playerLabel": "Klukva TV (1080p) (Russia)",
-      "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8",
-      "image": "https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png"
-    },
-    {
-      "title": "Kongress TV (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Kongress TV (1080p) (Russia)",
-      "action": "video:https://live-3.otcnet.ru/congresstv/index.m3u8",
-      "image": "https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg"
-    },
-    {
-      "title": "Kuhnya (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Cooking",
-      "playerLabel": "Kuhnya (576p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8",
-      "image": "https://cdn2.red-media.ru/wp-content/uploads/2016/08/Kuhnya-mediakit.png"
-    },
-    {
-      "title": "Kulinar TV (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Cooking",
-      "playerLabel": "Kulinar TV (576p) (Russia)",
-      "action": "video:https://api.alpaca.t62a.com/hls/9110/stream0.m3u8",
-      "image": "https://smotret.tv/images/kulinar-tv.webp"
-    },
-    {
-      "title": "Kuraj-TV (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Kuraj-TV (576p) (Russia)",
-      "action": "video:https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8",
-      "image": "https://i.imgur.com/hZXBD9F.png"
-    },
-    {
-      "title": "Lapki Live (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "Lapki Live (576p) (Russia)",
-      "action": "video:https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv",
-      "image": "https://lapki.live/lapki_og.png"
-    },
-    {
-      "title": "Legendarnyy 24",
-      "titleHeader": "Russia",
-      "titleFooter": "News",
-      "playerLabel": "Legendarnyy 24 (Russia)",
-      "action": "video:https://sevas.1tvcrimea.ru/legendarniy24.m3u8",
-      "image": "https://i.imgur.com/z9t6x8B.png"
-    },
-    {
-      "title": "LenTV24",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "LenTV24 (Russia)",
-      "action": "video:https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657",
-      "image": "https://i.imgur.com/d02uxkB.png"
-    },
-    {
-      "title": "Leomax 24 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Shop",
-      "playerLabel": "Leomax 24 (1080p) (Russia)",
-      "action": "video:https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8",
-      "image": "https://i.imgur.com/qU9ohQu.png"
-    },
-    {
-      "title": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Family\",STS Love (576i)",
-      "titleHeader": "Russia",
-      "titleFooter": "Family",
-      "playerLabel": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Family\",STS Love (576i) (Russia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png"
-    },
-    {
-      "title": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Undefined\",Pobeda (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Undefined\",Pobeda (576p) (Russia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8",
-      "image": "https://i.imgur.com/4KiYSln.png"
-    },
-    {
-      "title": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Undefined\",Vremya (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Undefined\",Vremya (720p) (Russia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8",
-      "image": "https://i.imgur.com/jZlj3ga.png"
-    },
-    {
-      "title": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"General\",RTVi (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"General\",RTVi (576p) (Russia)",
-      "action": "video:https://shift03.isp.bg/RTVi/index.m3u8",
-      "image": "https://i.imgur.com/1AEhXyS.png"
-    },
-    {
-      "title": "Lugansk 24 (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Lugansk 24 (576p) (Russia)",
-      "action": "video:https://streaming.televizor-24-tochka.ru/live/29.m3u8",
-      "image": "https://i.imgur.com/AihoVc0.png"
-    },
-    {
-      "title": "Magnat (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Shop",
-      "playerLabel": "Magnat (1080p) (Russia)",
-      "action": "video:https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8",
-      "image": "https://i.imgur.com/r485aZL.png"
-    },
-    {
-      "title": "Maidan (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Music",
-      "playerLabel": "Maidan (720p) (Russia)",
-      "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/C8CCjZK.png"
-    },
-    {
-      "title": "Millet (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "News",
-      "playerLabel": "Millet (720p) (Russia)",
-      "action": "video:https://live1.1tvcrimea.ru/milletlive.m3u8",
-      "image": "https://i.imgur.com/hUjLRLy.png"
-    },
-    {
-      "title": "Mir (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Mir (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/AqWaJT8.png"
-    },
-    {
-      "title": "Mir 24 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "News",
-      "playerLabel": "Mir 24 (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/dj9c8Yd.png"
-    },
-    {
-      "title": "Moskva 24 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Moskva 24 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58",
-      "image": "https://i.imgur.com/gXbUMVy.png"
-    },
-    {
-      "title": "Moskva. Doveriye (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Moskva. Doveriye (576p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8",
-      "image": "https://i.imgur.com/QDqDQzt.png"
-    },
-    {
-      "title": "Moy mir (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Shop",
-      "playerLabel": "Moy mir (720p) (Russia)",
-      "action": "video:https://moymir.ru/hls/onair.m3u8",
-      "image": "https://www.cableman.ru/sites/default/files/MM-TV_logo-1%5B1509%5D.png"
-    },
-    {
-      "title": "Mult International (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Kids",
-      "playerLabel": "Mult International (576p) (Russia)",
-      "action": "video:https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv",
-      "image": "https://i.imgur.com/xi351Fx.png"
-    },
-    {
-      "title": "Muz Soyuz (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Music;Religious",
-      "playerLabel": "Muz Soyuz (576p) (Russia)",
-      "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8",
-      "image": "https://i.imgur.com/Puk1Bhx.png"
-    },
-    {
-      "title": "Muz-TV (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Music",
-      "playerLabel": "Muz-TV (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/BtqrHmz.png"
-    },
-    {
-      "title": "Muzhskoe kino (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Muzhskoe kino (576p) (Russia)",
-      "action": "video:https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv",
-      "image": "https://i.imgur.com/8RN3tQC.png"
-    },
-    {
-      "title": "Muzhskoy HD (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Muzhskoy HD (1080p) (Russia)",
-      "action": "video:https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
-      "image": "https://i.imgur.com/xyztpBf.png"
-    },
-    {
-      "title": "Muzyka Pervogo (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Music",
-      "playerLabel": "Muzyka Pervogo (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/U0vKj3P.png"
-    },
-    {
-      "title": "Nasha Tema (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Outdoor;Travel",
-      "playerLabel": "Nasha Tema (1080p) (Russia)",
-      "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8",
-      "image": "https://i.imgur.com/67ZVDKW.png"
-    },
-    {
-      "title": "Nashe Novoe Kino (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Nashe Novoe Kino (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/IOxIsPj.png"
-    },
-    {
-      "title": "National Geographic Wild (Russia) (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Documentary",
-      "playerLabel": "National Geographic Wild (Russia) (576p) (Russia)",
-      "action": "video:https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png"
-    },
-    {
-      "title": "Nevskiy (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Series",
-      "playerLabel": "Nevskiy (1080p) (Russia)",
-      "action": "video:https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8",
-      "image": "https://cdn2-static.ntv.ru/home/promo/24740/nevski_llive.jpg"
-    },
-    {
-      "title": "Nizhniy Novgorod 24 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Nizhniy Novgorod 24 (1080p) (Russia)",
-      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8",
+      "titleFooter": "720p HD",
+      "playerLabel": "Нижний Новгород 24 (Russia)",
+      "action": "video:https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8",
       "image": "https://i.imgur.com/ZWgPVIC.png"
     },
     {
-      "title": "NST (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "NST (576p) (Russia)",
-      "action": "video:https://vod.tuva.ru/nst/index.m3u8",
-      "image": "https://i.imgur.com/uv2yxa5.png"
-    },
-    {
-      "title": "NTV (Russia) (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "NTV (Russia) (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/9r1BKzK.png"
-    },
-    {
-      "title": "NTV (Russia) +1 (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "NTV (Russia) +1 (576p) (Russia)",
-      "action": "video:https://cdn.ntv.ru/ntv1/playlist.m3u8",
-      "image": "https://i.imgur.com/9r1BKzK.png"
-    },
-    {
-      "title": "NTV (Russia) +2 (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "NTV (Russia) +2 (576p) (Russia)",
-      "action": "video:https://cdn.ntv.ru/ntv2/playlist.m3u8",
-      "image": "https://i.imgur.com/9r1BKzK.png"
-    },
-    {
-      "title": "NTV (Russia) +4 (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "NTV (Russia) +4 (576p) (Russia)",
-      "action": "video:https://cdn.ntv.ru/ntv4/playlist.m3u8",
-      "image": "https://i.imgur.com/9r1BKzK.png"
-    },
-    {
-      "title": "NTV (Russia) +7 (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "NTV (Russia) +7 (576p) (Russia)",
-      "action": "video:https://cdn.ntv.ru/ntv7/playlist.m3u8",
-      "image": "https://i.imgur.com/9r1BKzK.png"
-    },
-    {
-      "title": "NTV Law (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "NTV Law (576p) (Russia)",
-      "action": "video:https://cdn.ntv.ru/th_pravo/playlist.m3u8",
-      "image": "https://i.imgur.com/3ChnWGg.png"
-    },
-    {
-      "title": "NTV Series (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Series",
-      "playerLabel": "NTV Series (576p) (Russia)",
-      "action": "video:https://cdn.ntv.ru/th_serial/playlist.m3u8",
-      "image": "https://i.imgur.com/QdVa8tl.png"
-    },
-    {
-      "title": "NTV Style (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Lifestyle",
-      "playerLabel": "NTV Style (576p) (Russia)",
-      "action": "video:https://cdn.ntv.ru/th_style/playlist.m3u8",
-      "image": "https://i.imgur.com/rX6K6qT.png"
-    },
-    {
-      "title": "NTV Vitrina (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "NTV Vitrina (720p) (Russia)",
-      "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/NTV_logo_2003.svg/1280px-NTV_logo_2003.svg.png"
-    },
-    {
-      "title": "Ohotnik i rybolov (576i)",
-      "titleHeader": "Russia",
-      "titleFooter": "Outdoor",
-      "playerLabel": "Ohotnik i rybolov (576i) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/Bj1jI7F.png"
-    },
-    {
-      "title": "Okhota i rybalka (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Outdoor",
-      "playerLabel": "Okhota i rybalka (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/nZwBaeW.png"
-    },
-    {
-      "title": "Osetiya-Iryston (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Osetiya-Iryston (1080p) (Russia)",
-      "action": "video:https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8",
-      "image": "https://i.imgur.com/N0Zn4zU.png"
-    },
-    {
-      "title": "Otkritiy mir. Zdorove (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Lifestyle",
-      "playerLabel": "Otkritiy mir. Zdorove (576p) (Russia)",
-      "action": "video:https://v4.proofix.ru/0mir/index.m3u8",
-      "image": "https://i.imgur.com/7orZOJA.png"
-    },
-    {
-      "title": "OTV-Prim (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Entertainment",
-      "playerLabel": "OTV-Prim (720p) (Russia)",
-      "action": "video:https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/2zd8trG.png"
-    },
-    {
-      "title": "Patriot (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Patriot (720p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/static/playlist_4.m3u8",
-      "image": "https://patriotkanal.ru/assets/cached/2025/02/resize/264_112_q100_patriot-only-logo.png"
-    },
-    {
-      "title": "Perviy Krymskiy (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Perviy Krymskiy (720p) (Russia)",
-      "action": "video:https://live1.1tvcrimea.ru/1tvcrimea.m3u8",
-      "image": "https://i.imgur.com/i6hg7QG.png"
-    },
-    {
-      "title": "Perviy otdel (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Series",
-      "playerLabel": "Perviy otdel (1080p) (Russia)",
-      "action": "video:https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8",
-      "image": "https://cdn2-static.ntv.ru/home/promo/24740/perv_otdel_llive.jpg"
-    },
-    {
-      "title": "Pervyy Respublikanskiy (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "News",
-      "playerLabel": "Pervyy Respublikanskiy (576p) (Russia)",
-      "action": "video:https://streaming.televizor-24-tochka.ru/live/27.m3u8",
-      "image": "https://i.imgur.com/ti4OMBv.png"
-    },
-    {
-      "title": "Pes (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Series",
-      "playerLabel": "Pes (1080p) (Russia)",
-      "action": "video:https://cdn-dvr.ntv.ru/Pes/index.m3u8",
-      "image": "https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg"
-    },
-    {
-      "title": "Priklyucheniya (576p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "Priklyucheniya (576p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/qQ6pPPQ.png"
-    },
-    {
-      "title": "Prima (Russia) (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "Prima (Russia) (1080p) (Russia)",
-      "action": "video:https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8",
-      "image": "https://i.imgur.com/33XGMch.png"
-    },
-    {
-      "title": "Pro Business (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Business",
-      "playerLabel": "Pro Business (720p) (Russia)",
-      "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
-      "image": "https://i.imgur.com/1u8KvTD.png"
-    },
-    {
-      "title": "Prodvizhenie (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Undefined",
-      "playerLabel": "Prodvizhenie (1080p) (Russia)",
-      "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8",
-      "image": "https://i.imgur.com/KlsnfG9.png"
-    },
-    {
-      "title": "Radio Mir (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Radio Mir (720p) (Russia)",
-      "action": "video:https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8",
-      "image": "https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg"
-    },
-    {
-      "title": "Radio Rossii (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Radio Rossii (720p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png"
-    },
-    {
-      "title": "Retro (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Classic",
-      "playerLabel": "Retro (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8",
-      "image": "https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/69.png"
-    },
-    {
-      "title": "Rodnoe Kino (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Movies",
-      "playerLabel": "Rodnoe Kino (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/H70LxoZ.png"
-    },
-    {
-      "title": "RT Balkan (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "News",
-      "playerLabel": "RT Balkan (1080p) (Russia)",
-      "action": "video:https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8",
-      "image": "https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg"
-    },
-    {
-      "title": "RT Documentary Russian (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Documentary",
-      "playerLabel": "RT Documentary Russian (1080p) (Russia)",
-      "action": "video:https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
-      "image": "https://i.imgur.com/aeu5zIC.png"
-    },
-    {
-      "title": "RU.TV (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Music",
-      "playerLabel": "RU.TV (1080p) (Russia)",
-      "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https",
-      "image": "https://i.imgur.com/Z7HUU7V.png"
-    },
-    {
-      "title": "RU.TV Kids (720p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Kids",
-      "playerLabel": "RU.TV Kids (720p) (Russia)",
-      "action": "video:https://rutvkids.ru/live/efir/index.m3u8",
-      "image": "https://rutvkids.ru/brand/logo-kids.png"
-    },
-    {
-      "title": "Russia-1 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-1 +1 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 +1 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-1 +2 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 +2 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-1 +3 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 +3 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-1 +4 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 +4 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-1 +5 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 +5 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-1 +6 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 +6 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-1 +7 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 +7 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-1 +8 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 +8 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-1 +9 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "General",
-      "playerLabel": "Russia-1 +9 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8",
-      "image": "https://i.imgur.com/Osd2JHL.png"
-    },
-    {
-      "title": "Russia-24 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "News",
-      "playerLabel": "Russia-24 (1080p) (Russia)",
-      "action": "video:https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png"
-    },
-    {
-      "title": "Russia-K +2 (1080p)",
-      "titleHeader": "Russia",
-      "titleFooter": "Culture",
-      "playerLabel": "Russia-K +2 (1080p) (Russia)",
-      "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png"
+      "title": "СТВ",
+      "titleHeader": "{txt:msx-green:LIVE} • Belarus",
+      "titleFooter": "720p HD",
+      "playerLabel": "СТВ (Belarus)",
+      "action": "video:https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/500px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png"
     }
   ]
 }

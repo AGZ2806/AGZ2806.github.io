@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Japan (10)",
+  "headline": "Japan (11)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,41 +18,65 @@
   },
   "items": [
     {
-      "title": "FNNプライムオンライン",
-      "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
-      "playerLabel": "FNNプライムオンライン (Japan)",
-      "action": "video:https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8",
-      "image": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn.png"
-    },
-    {
-      "title": "MBSニュース",
-      "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
-      "playerLabel": "MBSニュース (Japan)",
-      "action": "video:https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8",
-      "image": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png"
-    },
-    {
       "title": "NHK WORLD JAPAN",
-      "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
+      "titleHeader": "{txt:msx-green:LIVE} • Japan",
+      "titleFooter": "720p HD • 日本 / Japan",
       "playerLabel": "NHK WORLD JAPAN (Japan)",
       "action": "video:https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8",
       "image": "https://i.imgur.com/Mhw1Ihk.png"
     },
     {
+      "title": "FNNプライムオンライン",
+      "titleHeader": "Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
+      "playerLabel": "FNNプライムオンライン (Japan)",
+      "action": "video:https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8",
+      "image": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn.png"
+    },
+    {
+      "title": "GSTV",
+      "titleHeader": "Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
+      "playerLabel": "GSTV (Japan)",
+      "action": "video:https://gstv-tnz-gsmediastreaming.preview-jpea.channel.media.azure.net/dfd06b62-e9d1-4a7f-bcbb-89d2ecbc82ee/preview.ism/manifest(format=mpd-time-csf,audio-only=false)",
+      "image": "https://i.imgur.com/ECnVG5I.png"
+    },
+    {
+      "title": "MBSニュース",
+      "titleHeader": "Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
+      "playerLabel": "MBSニュース (Japan)",
+      "action": "video:https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8",
+      "image": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png"
+    },
+    {
+      "title": "NHK総合 (東京)",
+      "titleHeader": "Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
+      "playerLabel": "NHK総合 (東京) (Japan)",
+      "action": "video:https://nhk4.mov3.co/hls/nhk.m3u8",
+      "image": "https://i.imgur.com/fAZ2BEZ.png"
+    },
+    {
       "title": "QVC",
       "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
       "playerLabel": "QVC (Japan)",
       "action": "video:https://cdn-live1.qvc.jp/iPhone/1501/1501.m3u8",
       "image": "https://i.imgur.com/FznYA39.png"
     },
     {
+      "title": "TBSテレビ",
+      "titleHeader": "Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
+      "playerLabel": "TBSテレビ (Japan)",
+      "action": "video:https://tbs5.mov3.co/hls/tbs.m3u8",
+      "image": "https://i.imgur.com/jIZ9TlO.png"
+    },
+    {
       "title": "TOKYO MX チャンネル",
       "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
       "playerLabel": "TOKYO MX チャンネル (Japan)",
       "action": "video:https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-tokyomx-cmaf-rakutenjp/playlist.m3u8",
       "image": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/108_mx.png"
@@ -60,42 +84,26 @@
     {
       "title": "ウェザーニュースLiVE",
       "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
       "playerLabel": "ウェザーニュースLiVE (Japan)",
       "action": "video:https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8",
       "image": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_whethernews.png"
     },
     {
+      "title": "テレビ朝日",
+      "titleHeader": "Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
+      "playerLabel": "テレビ朝日 (Japan)",
+      "action": "video:https://tvasahi.mov3.co/hls/tvasahi.m3u8",
+      "image": "https://i.imgur.com/5XnMfcR.png"
+    },
+    {
       "title": "日テレNEWS",
       "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
+      "titleFooter": "HD Live • 日本 / Japan",
       "playerLabel": "日テレNEWS (Japan)",
       "action": "video:https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8",
       "image": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png"
-    },
-    {
-      "title": "NHK総合 (東京)",
-      "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
-      "playerLabel": "NHK総合 (東京) (Japan)",
-      "action": "video:https://nhk4.mov3.co/hls/nhk.m3u8",
-      "image": "https://i.imgur.com/fAZ2BEZ.png"
-    },
-    {
-      "title": "TBSテレビ",
-      "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
-      "playerLabel": "TBSテレビ (Japan)",
-      "action": "video:https://tbs5.mov3.co/hls/tbs.m3u8",
-      "image": "https://i.imgur.com/jIZ9TlO.png"
-    },
-    {
-      "title": "日本テレビ",
-      "titleHeader": "Japan",
-      "titleFooter": "日本 / Japan",
-      "playerLabel": "日本テレビ (Japan)",
-      "action": "video:https://ntv5.mov3.co/hls/ntv.m3u8",
-      "image": "https://i.imgur.com/ecbM7QS.png"
     }
   ]
 }

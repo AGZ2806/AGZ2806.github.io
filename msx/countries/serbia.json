@@ -20,7 +20,7 @@
     {
       "title": "Blic TV",
       "titleHeader": "Serbia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Blic TV (Serbia)",
       "action": "video:https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8",
       "image": "https://i.imgur.com/XM5Qz1i.png"
@@ -28,7 +28,7 @@
     {
       "title": "IDJ TV",
       "titleHeader": "Serbia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "IDJ TV (Serbia)",
       "action": "video:https://best-str.umn.cdn.united.cloud/stream?stream=hp1400&sp=idjtv&u=idjtv&p=In$trum300na765ta&channel=idjhd&player=m3u8",
       "image": "https://i.imgur.com/btvyrzr.png"
@@ -36,7 +36,7 @@
     {
       "title": "Kurir TV",
       "titleHeader": "Serbia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Kurir TV (Serbia)",
       "action": "video:https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8",
       "image": "https://i.imgur.com/HBPnUD5.png"
@@ -44,7 +44,7 @@
     {
       "title": "Red TV",
       "titleHeader": "Serbia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Red TV (Serbia)",
       "action": "video:https://edge8.pink.rs/redtv/index.m3u8",
       "image": "https://i.imgur.com/cpN7NrL.png"
@@ -52,7 +52,7 @@
     {
       "title": "RTS 1",
       "titleHeader": "Serbia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTS 1 (Serbia)",
       "action": "video:https://webtvstream.bhtelecom.ba/rts1.m3u8",
       "image": "https://i.imgur.com/S1pKHSR.png"
@@ -60,7 +60,7 @@
     {
       "title": "RTS 2",
       "titleHeader": "Serbia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTS 2 (Serbia)",
       "action": "video:https://webtvstream.bhtelecom.ba/rts2.m3u8",
       "image": "https://i.imgur.com/jltAf5h.png"
@@ -68,7 +68,7 @@
     {
       "title": "RTS Svet",
       "titleHeader": "Serbia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "RTS Svet (Serbia)",
       "action": "video:https://webtvstream.bhtelecom.ba/rts_svet.m3u8",
       "image": "https://i.imgur.com/LjunOdy.png"

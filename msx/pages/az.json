@@ -20,7 +20,7 @@
     {
       "title": "CBC Sport HD",
       "titleHeader": "{txt:msx-green:Champions League • 1080p}",
-      "titleFooter": "Sports",
+      "titleFooter": "1080p Full HD • Sports",
       "playerLabel": "CBC Sport HD (Azerbaijan)",
       "action": "video:https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8",
       "image": "https://i.imgur.com/3mEdjuq.png"
@@ -28,42 +28,25 @@
     {
       "title": "AzTV",
       "titleHeader": "{txt:msx-green:National • HD}",
-      "titleFooter": "General",
+      "titleFooter": "1080p Full HD • General",
       "playerLabel": "AzTV (Azerbaijan)",
       "action": "video:https://str.yodacdn.net/azertv/index.m3u8",
       "image": "https://i.imgur.com/snBMMeH.png"
     },
     {
-      "title": "Baku TV",
-      "titleHeader": "{txt:msx-green:Baku News • HD}",
-      "titleFooter": "News",
-      "playerLabel": "Baku TV (Azerbaijan)",
-      "action": "video:https://rtmp.baku.tv/hls/bakutv.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Baku_TV_%282018%29.png/500px-Baku_TV_%282018%29.png"
-    },
-    {
       "title": "Mədəniyyət TV",
       "titleHeader": "{txt:msx-green:LIVE} • Azerbaijan",
-      "titleFooter": "Live TV",
+      "titleFooter": "1080p Full HD",
       "playerLabel": "Mədəniyyət TV (Azerbaijan)",
       "action": "video:https://str.yodacdn.net/medeniyyettele/index.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/M%C9%99d%C9%99niyy%C9%99t_TV_logo.png"
     },
     {
-      "title": "AzStarTV",
-      "titleHeader": "{txt:msx-green:LIVE} • Azerbaijan",
-      "titleFooter": "Live TV",
-      "playerLabel": "AzStarTV (Azerbaijan)",
-      "action": "video:http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8",
-      "image": "https://i.imgur.com/di3XX5L.png"
-    },
-    {
       "title": "Ayaz TV",
       "titleHeader": "{txt:msx-green:LIVE} • Azerbaijan",
-      "titleFooter": "General",
+      "titleFooter": "720p HD • Azeri",
       "playerLabel": "Ayaz TV (Azerbaijan)",
-      "action": "video:https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8",
-      "image": "https://www.ayaztv.com/storage/assets/site_logo.png"
+      "action": "video:https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8"
     }
   ]
 }

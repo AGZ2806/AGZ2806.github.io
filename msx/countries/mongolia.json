@@ -18,275 +18,275 @@
   },
   "items": [
     {
-      "title": "N Sports",
+      "title": "Bloomberg TV Mongolia HD (720p)",
       "titleHeader": "{txt:msx-green:LIVE} • Mongolia",
-      "titleFooter": "Live TV",
-      "playerLabel": "N Sports (Mongolia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8"
+      "titleFooter": "720p HD",
+      "playerLabel": "Bloomberg TV Mongolia HD (720p) (Mongolia)",
+      "action": "video:https://cdn4.skygo.mn/live/disk1/BloombergMon/HLSv3-FTA/BloombergMon.m3u8"
     },
     {
-      "title": "MNB Гэр бүл",
-      "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
-      "playerLabel": "MNB Гэр бүл (Mongolia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/MNB_Family/HLSv3-FTA/MNB_Family.m3u8"
-    },
-    {
-      "title": "MNB Монголын Мэдээ",
-      "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
-      "playerLabel": "MNB Монголын Мэдээ (Mongolia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/MNB2/HLSv3-FTA/MNB2.m3u8"
+      "title": "CNBC MGL",
+      "titleHeader": "{txt:msx-green:LIVE} • Mongolia",
+      "titleFooter": "720p HD",
+      "playerLabel": "CNBC MGL (Mongolia)",
+      "action": "video:https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8"
     },
     {
       "title": "Aist Global",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Aist Global (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/GlobalTV/HLSv3-FTA/GlobalTV.m3u8"
     },
     {
       "title": "AsianBox",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "AsianBox (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8"
     },
     {
       "title": "Auto TV (720p)",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Auto TV (720p) (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/AutoTV/HLSv3-FTA/AutoTV.m3u8"
     },
     {
       "title": "Bantan",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Bantan (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Popcorn/HLSv3-FTA/Popcorn.m3u8"
     },
     {
-      "title": "Bloomberg TV Mongolia HD (720p)",
-      "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Bloomberg TV Mongolia HD (720p) (Mongolia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/BloombergMon/HLSv3-FTA/BloombergMon.m3u8"
-    },
-    {
       "title": "C1",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "C1 (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/C1/HLSv3-FTA/C1.m3u8"
     },
     {
       "title": "Central HD",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Central HD (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8"
     },
     {
       "title": "Channel 11",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Channel 11 (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Channel11/HLSv3-FTA/Channel11.m3u8"
     },
     {
       "title": "Cinema",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Cinema (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8"
     },
     {
-      "title": "CNBC MGL",
-      "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
-      "playerLabel": "CNBC MGL (Mongolia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8"
-    },
-    {
       "title": "Eagle News HD",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Eagle News HD (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Eagle/HLSv3-FTA/Eagle.m3u8"
     },
     {
       "title": "Education TV",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Education TV (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8"
     },
     {
       "title": "ETV",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "ETV (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8"
     },
     {
       "title": "Gandan TV",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Gandan TV (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/GTV/HLSv3-FTA/GTV.m3u8"
     },
     {
       "title": "Malchin TV",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Malchin TV (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Malchin/HLSv3-FTA/Malchin.m3u8"
     },
     {
       "title": "MN25",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MN25 (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/MN25/HLSv3-FTA/MN25.m3u8"
     },
     {
       "title": "MNB HD",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MNB HD (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/MNB/HLSv3-FTA/MNB.m3u8"
     },
     {
       "title": "MNB International",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MNB International (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/MNB_World/HLSv3-FTA/MNB_World.m3u8"
     },
     {
+      "title": "MNB Sport",
+      "titleHeader": "Mongolia",
+      "titleFooter": "HD Live • Sports",
+      "playerLabel": "MNB Sport (Mongolia)",
+      "action": "video:https://live.mnb.mn/hls/mnb_sport.stream.m3u8"
+    },
+    {
+      "title": "MNB Гэр бүл",
+      "titleHeader": "Mongolia",
+      "titleFooter": "HD Live",
+      "playerLabel": "MNB Гэр бүл (Mongolia)",
+      "action": "video:https://cdn4.skygo.mn/live/disk1/MNB_Family/HLSv3-FTA/MNB_Family.m3u8"
+    },
+    {
+      "title": "MNB Монголын Мэдээ",
+      "titleHeader": "Mongolia",
+      "titleFooter": "HD Live",
+      "playerLabel": "MNB Монголын Мэдээ (Mongolia)",
+      "action": "video:https://cdn4.skygo.mn/live/disk1/MNB2/HLSv3-FTA/MNB2.m3u8"
+    },
+    {
       "title": "MNC",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MNC (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/MNCTV/HLSv3-FTA/MNCTV.m3u8"
     },
     {
       "title": "Mongolia Music",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Mongolia Music (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8"
     },
     {
       "title": "Mongolian Plus1",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Mongolian Plus1 (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8"
     },
     {
       "title": "MovieBox",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "MovieBox (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8"
     },
     {
+      "title": "N Sports",
+      "titleHeader": "Mongolia",
+      "titleFooter": "HD Live • Sports",
+      "playerLabel": "N Sports (Mongolia)",
+      "action": "video:https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8"
+    },
+    {
       "title": "NTV",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "NTV (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8"
     },
     {
       "title": "Parliament TV",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Parliament TV (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Parlament/HLSv3-FTA/Parlament.m3u8"
     },
     {
       "title": "SBN",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "SBN (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/SBN/HLSv3-FTA/SBN.m3u8"
     },
     {
       "title": "Seven Channel",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Seven Channel (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/TV7/HLS-FTA/TV7.m3u8"
     },
     {
       "title": "Soyon Geegerulch",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Soyon Geegerulch (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv3-FTA/SoyonGegeeruulegch.m3u8"
     },
     {
-      "title": "Star TV",
-      "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
-      "playerLabel": "Star TV (Mongolia)",
-      "action": "video:https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8"
-    },
-    {
       "title": "Suld TV",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Suld TV (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/SuldTV/HLSv3-FTA/SuldTV.m3u8"
     },
     {
       "title": "Tanin Mehehgui TV",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "Tanin Mehehgui TV (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/TM/HLSv3-FTA/TM.m3u8"
     },
     {
       "title": "TenGer TV (720p)",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "TenGer TV (720p) (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/VTV/HLSv3-FTA/VTV.m3u8"
     },
     {
       "title": "TV5",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "TV5 (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/TV5HD/HLSv3-FTA/TV5HD.m3u8"
     },
     {
       "title": "TV8 HD",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "TV8 HD (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8"
     },
     {
       "title": "TV9",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "TV9 (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8"
     },
     {
       "title": "UBS (720p)",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "UBS (720p) (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/UBSHD/HLSv3-FTA/UBSHD.m3u8"
     },
     {
       "title": "UlZii",
       "titleHeader": "Mongolia",
-      "titleFooter": "Live TV",
+      "titleFooter": "HD Live",
       "playerLabel": "UlZii (Mongolia)",
       "action": "video:https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8"
     }

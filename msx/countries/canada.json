@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Canada (19)",
+  "headline": "Canada (3)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -18,155 +18,28 @@
   },
   "items": [
     {
-      "title": "CBC News",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "CBC News (Canada)",
-      "action": "video:https://cbcnewshd-f.akamaihd.net/i/cbcnews_1@8981/index_2500_av-p.m3u8",
-      "image": "https://i.imgur.com/1EqQGKS.png"
-    },
-    {
-      "title": "CPAC (EN)",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "CPAC (EN) (Canada)",
-      "action": "video:https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8",
-      "image": "https://i.imgur.com/AbdFD0S.png"
-    },
-    {
-      "title": "CPAC (FR)",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "CPAC (FR) (Canada)",
-      "action": "video:https://bcsecurelivehls-i.akamaihd.net/hls/live/680604/1242843915001_3/master.m3u8",
-      "image": "https://i.imgur.com/AbdFD0S.png"
-    },
-    {
-      "title": "Global News",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "Global News (Canada)",
-      "action": "video:https://jmp2.uk/plu-62cbef9ebb857100072fc187.m3u8",
-      "image": "https://i.imgur.com/IpfmG93.png"
-    },
-    {
-      "title": "Global News Saskatoon",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "Global News Saskatoon (Canada)",
-      "action": "video:https://jmp2.uk/plu-62cc00359cb58900088dc840.m3u8",
-      "image": "https://i.imgur.com/IpfmG93.png"
-    },
-    {
-      "title": "Global News Winnipeg",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "Global News Winnipeg (Canada)",
-      "action": "video:https://jmp2.uk/plu-62cc0120880c890007191016.m3u8",
-      "image": "https://i.imgur.com/IpfmG93.png"
-    },
-    {
       "title": "ICI Montreal",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Canada",
+      "titleFooter": "720p HD",
       "playerLabel": "ICI Montreal (Canada)",
       "action": "video:https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8",
       "image": "https://i.imgur.com/Z1b2TJD.png"
     },
     {
       "title": "ICI RDI",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Canada",
+      "titleFooter": "720p HD",
       "playerLabel": "ICI RDI (Canada)",
       "action": "video:https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/500px-ICI_RDI_logo.svg.png"
     },
     {
-      "title": "Noovo",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "Noovo (Canada)",
-      "action": "video:https://pe-ak-lp04a-9c9media.akamaized.net/live/NOOVO/p/dash/00000001/f481c583dbd06b6c/manifest.mpd",
-      "image": "https://i.imgur.com/BL9ziSJ.png"
-    },
-    {
-      "title": "Savoir Média",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "Savoir Média (Canada)",
-      "action": "video:https://hls.savoir.media/live/stream.m3u8",
-      "image": "https://i.imgur.com/pa4wOVY.png"
-    },
-    {
-      "title": "Télé Québec",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "Télé Québec (Canada)",
-      "action": "video:https://bcovlive-a.akamaihd.net/575d86160eb143458d51f7ab187a4e68/us-east-1/6101674910001/playlist.m3u8",
-      "image": "https://i.imgur.com/8grBWK9.png"
-    },
-    {
-      "title": "CBC Toronto",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "CBC Toronto (Canada)",
-      "action": "video:https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8",
-      "image": "https://i.imgur.com/H5yEbxf.png"
-    },
-    {
       "title": "ICI Télé HD",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
+      "titleHeader": "{txt:msx-green:LIVE} • Canada",
+      "titleFooter": "720p HD",
       "playerLabel": "ICI Télé HD (Canada)",
       "action": "video:https://rcavlive.akamaized.net/hls/live/696615/xcancbft/master.m3u8",
       "image": "https://i.imgur.com/HsSi3NV.png"
-    },
-    {
-      "title": "TVA",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "TVA (Canada)",
-      "action": "video:https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8",
-      "image": "https://i.imgur.com/1GR8Szn.png"
-    },
-    {
-      "title": "CHCH",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "CHCH (Canada)",
-      "action": "video:http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/222841",
-      "image": "https://i.imgur.com/jYSXaga.png"
-    },
-    {
-      "title": "CTV 2",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "CTV 2 (Canada)",
-      "action": "video:http://stream.cammonitorplus.net/1731/index.m3u8"
-    },
-    {
-      "title": "CTV Toronto",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "CTV Toronto (Canada)",
-      "action": "video:http://stream.cammonitorplus.net/1712/index.m3u8",
-      "image": "https://i.imgur.com/qOutOWN.png"
-    },
-    {
-      "title": "NTV",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "NTV (Canada)",
-      "action": "video:http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012",
-      "image": "https://i.imgur.com/b8W3Aah.png"
-    },
-    {
-      "title": "Toronto 360 TV",
-      "titleHeader": "Canada",
-      "titleFooter": "Live TV",
-      "playerLabel": "Toronto 360 TV (Canada)",
-      "action": "video:http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8",
-      "image": "https://i.imgur.com/PkWndsv.png"
     }
   ]
 }
