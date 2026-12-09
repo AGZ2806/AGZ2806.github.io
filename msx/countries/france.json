@@ -1,0 +1,210 @@
+{
+  "type": "list",
+  "headline": "France (24)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Air Connect TV",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "Air Connect TV (France)",
+      "action": "video:https://tv.airconnectradio.com/live.m3u8"
+    },
+    {
+      "title": "BFM TV",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "BFM TV (France)",
+      "action": "video:https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_BFM_TV_%282019%29.png/60px-Logo_BFM_TV_%282019%29.png"
+    },
+    {
+      "title": "CGTN Français",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "CGTN Français (France)",
+      "action": "video:https://news.cgtn.com/resource/live/french/cgtn-f.m3u8",
+      "image": "https://i.imgur.com/fMsJYzl.png"
+    },
+    {
+      "title": "Handicap TV",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "Handicap TV (France)",
+      "action": "video:https://srv.webtvmanager.fr:3697/stream/play.m3u8"
+    },
+    {
+      "title": "LCP",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "LCP (France)",
+      "action": "video:https://lcp.fr/le-live-lcp-tnt-5433",
+      "image": "https://upload.wikimedia.org/wikipedia/fr/thumb/6/6a/Logo_LCP-AN_-_Public_S%C3%A9nat_%282019%29.svg/60px-Logo_LCP-AN_-_Public_S%C3%A9nat_%282019%29.svg.png"
+    },
+    {
+      "title": "Public Sénat",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "Public Sénat (France)",
+      "action": "video:https://www.publicsenat.fr/direct",
+      "image": "https://i.imgur.com/bJOdFT1.png"
+    },
+    {
+      "title": "TV5 Monde Europe",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV5 Monde Europe (France)",
+      "action": "video:https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/index.m3u8",
+      "image": "https://i.imgur.com/uPmwTo9.png"
+    },
+    {
+      "title": "TV5 Monde FBS",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV5 Monde FBS (France)",
+      "action": "video:https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/index.m3u8",
+      "image": "https://i.imgur.com/uPmwTo9.png"
+    },
+    {
+      "title": "TV5 Monde Info",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV5 Monde Info (France)",
+      "action": "video:https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8",
+      "image": "https://i.imgur.com/NcysrWH.png"
+    },
+    {
+      "title": "6ter",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "6ter (France)",
+      "action": "video:http://145.239.5.177/314/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/500px-Logo_6ter_2016.svg.png"
+    },
+    {
+      "title": "CStar",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "CStar (France)",
+      "action": "video:http://145.239.5.177/361/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Logo_CStar_2016.svg/500px-Logo_CStar_2016.svg.png"
+    },
+    {
+      "title": "France 3",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "France 3 (France)",
+      "action": "video:http://89.187.185.76:8080/France3/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png"
+    },
+    {
+      "title": "France 4",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "France 4 (France)",
+      "action": "video:http://176.65.146.100:8047/play/a074/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png"
+    },
+    {
+      "title": "France 5",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "France 5 (France)",
+      "action": "video:http://145.239.5.177/305/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/960px-France_5_2018.svg.png"
+    },
+    {
+      "title": "Gulli",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "Gulli (France)",
+      "action": "video:http://99.27.51.147:8080/Gulli/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/18._Gulli.png/60px-18._Gulli.png"
+    },
+    {
+      "title": "LCI",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "LCI (France)",
+      "action": "video:http://145.239.5.177/368/index.m3u8"
+    },
+    {
+      "title": "M6",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "M6 (France)",
+      "action": "video:http://99.27.51.147:8080/M6/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_M6_%282020%2C_fond_clair%29.svg/40px-Logo_M6_%282020%2C_fond_clair%29.svg.png"
+    },
+    {
+      "title": "RMC Life (ex-Chérie 25)",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "RMC Life (ex-Chérie 25) (France)",
+      "action": "video:http://145.239.5.177/333/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Ch%C3%A9rie_25_2015_logo.svg/500px-Ch%C3%A9rie_25_2015_logo.svg.png"
+    },
+    {
+      "title": "TF1",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "TF1 (France)",
+      "action": "video:http://151.80.18.177:86/TF1_HD/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Logo_TF1_2013.svg/500px-Logo_TF1_2013.svg.png"
+    },
+    {
+      "title": "TFX",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "TFX (France)",
+      "action": "video:http://145.239.5.177/315/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/fr/thumb/8/83/TFX_logo_2018.svg/500px-TFX_logo_2018.svg.png"
+    },
+    {
+      "title": "TMC",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "TMC (France)",
+      "action": "video:http://151.80.18.177:86/TMC/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/fr/thumb/a/a8/TMC_logo_2016.svg/500px-TMC_logo_2016.svg.png"
+    },
+    {
+      "title": "TV Alsace",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV Alsace (France)",
+      "action": "video:http://194.163.157.137:8080/hls/radioalsace.m3u8",
+      "image": "https://i.imgur.com/zaJDEOv.png"
+    },
+    {
+      "title": "TV Mulhouse",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV Mulhouse (France)",
+      "action": "video:http://194.163.157.137:8080/hls/radiomulhouse.m3u8",
+      "image": "https://i.imgur.com/4esQG8H.png"
+    },
+    {
+      "title": "W9",
+      "titleHeader": "France",
+      "titleFooter": "Live TV",
+      "playerLabel": "W9 (France)",
+      "action": "video:http://145.239.5.177/331a/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/W9_2018.svg/60px-W9_2018.svg.png"
+    }
+  ]
+}

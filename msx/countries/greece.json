@@ -1,0 +1,420 @@
+{
+  "type": "list",
+  "headline": "Greece (50)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Acheloos",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Acheloos (Greece)",
+      "action": "video:https://acheloostv.streamings.gr/live/stream/index.m3u8",
+      "image": "https://i.imgur.com/5SVMxcu.png"
+    },
+    {
+      "title": "Action24",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Action24 (Greece)",
+      "action": "video:https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8",
+      "image": "https://i.imgur.com/Zi1YohT.png"
+    },
+    {
+      "title": "Alert",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alert (Greece)",
+      "action": "video:https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8",
+      "image": "https://i.imgur.com/xqa87lG.png"
+    },
+    {
+      "title": "AlphaTV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "AlphaTV (Greece)",
+      "action": "video:https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8",
+      "image": "https://i.imgur.com/bAVGX0l.png"
+    },
+    {
+      "title": "ANT1",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "ANT1 (Greece)",
+      "action": "video:https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8",
+      "image": "https://i.imgur.com/xDdVa9U.png"
+    },
+    {
+      "title": "ART TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "ART TV (Greece)",
+      "action": "video:https://rtmp.win:3696/live/arttvgrlive.m3u8",
+      "image": "https://i.imgur.com/LyCqQvx.png"
+    },
+    {
+      "title": "Astra",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Astra (Greece)",
+      "action": "video:https://server.gointernet.gr/live/livestream.m3u8",
+      "image": "https://i.imgur.com/oYRPfZm.png"
+    },
+    {
+      "title": "Best TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Best TV (Greece)",
+      "action": "video:https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8",
+      "image": "https://i.imgur.com/VA13E3w.png"
+    },
+    {
+      "title": "Center TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Center TV (Greece)",
+      "action": "video:https://eu1.streams.gr:8081/centertv/index.m3u8",
+      "image": "https://i.imgur.com/52JW71Q.png"
+    },
+    {
+      "title": "Corfu",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Corfu (Greece)",
+      "action": "video:https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8",
+      "image": "https://i.imgur.com/dCMqo8w.jpeg"
+    },
+    {
+      "title": "Egnatia",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Egnatia (Greece)",
+      "action": "video:https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u",
+      "image": "https://i.imgur.com/zuyYIca.png"
+    },
+    {
+      "title": "Epirus TV 1",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Epirus TV 1 (Greece)",
+      "action": "video:https://rtmp.win:3929/live/epiruslive.m3u8",
+      "image": "https://i.imgur.com/QB3aSl1.png"
+    },
+    {
+      "title": "Epsilon",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Epsilon (Greece)",
+      "action": "video:https://neon.streams.gr:8081/epsilontv/index.m3u8",
+      "image": "https://i.imgur.com/vUQSDvZ.png"
+    },
+    {
+      "title": "ERT Cosmos",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "ERT Cosmos (Greece)",
+      "action": "video:https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd",
+      "image": "https://i.imgur.com/KsMTWYw.png"
+    },
+    {
+      "title": "ERT News",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "ERT News (Greece)",
+      "action": "video:https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.mpd",
+      "image": "https://i.imgur.com/saIGLvr.png"
+    },
+    {
+      "title": "Euro",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Euro (Greece)",
+      "action": "video:https://live20.bozztv.com/akamaissh101/ssh101/eurotvlive/playlist.m3u8",
+      "image": "https://i.imgur.com/mHCk05E.png"
+    },
+    {
+      "title": "Gnomi",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Gnomi (Greece)",
+      "action": "video:https://live.streams.ovh:8081/gnomitv/index.m3u8",
+      "image": "https://i.imgur.com/mHCk05E.png"
+    },
+    {
+      "title": "High TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "High TV (Greece)",
+      "action": "video:https://live.streams.ovh/hightv/hightv/playlist.m3u8",
+      "image": "https://i.imgur.com/wHzCGry.png"
+    },
+    {
+      "title": "Hlektra",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Hlektra (Greece)",
+      "action": "video:https://live20.bozztv.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8",
+      "image": "https://i.imgur.com/LbogUPS.png"
+    },
+    {
+      "title": "Ionian Channel",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Ionian Channel (Greece)",
+      "action": "video:https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8",
+      "image": "https://i.imgur.com/ADVYeQd.png"
+    },
+    {
+      "title": "Kontra",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Kontra (Greece)",
+      "action": "video:https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8",
+      "image": "https://i.imgur.com/ROZ9VfV.png"
+    },
+    {
+      "title": "Kriti 1",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Kriti 1 (Greece)",
+      "action": "video:https://livetv.streams.ovh:8081/kriti/index.m3u8",
+      "image": "https://i.imgur.com/C1ucQeC.png"
+    },
+    {
+      "title": "Kriti TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Kriti TV (Greece)",
+      "action": "video:https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8",
+      "image": "https://i.imgur.com/eLhYMmc.png"
+    },
+    {
+      "title": "Lepanto",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Lepanto (Greece)",
+      "action": "video:https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8",
+      "image": "https://i.imgur.com/h6Tqe0k.png"
+    },
+    {
+      "title": "Lychnos",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Lychnos (Greece)",
+      "action": "video:https://thor.mental-media.gr:19360/imp/imp.m3u8"
+    },
+    {
+      "title": "MAK TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "MAK TV (Greece)",
+      "action": "video:https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8",
+      "image": "https://i.imgur.com/90iDHbQ.png"
+    },
+    {
+      "title": "Mega News",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Mega News (Greece)",
+      "action": "video:https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
+      "image": "https://i.imgur.com/Z3k7iA0.png"
+    },
+    {
+      "title": "Mesogeios TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Mesogeios TV (Greece)",
+      "action": "video:https://rtmp.win:3793/live/mesogeiostvlive.m3u8",
+      "image": "https://i.imgur.com/tr0Lf9K.png"
+    },
+    {
+      "title": "Naftemporiki TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Naftemporiki TV (Greece)",
+      "action": "video:https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8",
+      "image": "https://i.imgur.com/9OFdMud.png"
+    },
+    {
+      "title": "NEA",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "NEA (Greece)",
+      "action": "video:https://live.neatv.gr:8888/hls/neatv_high/index.m3u8",
+      "image": "https://i.imgur.com/nvNW8G7.png"
+    },
+    {
+      "title": "One Channel",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "One Channel (Greece)",
+      "action": "video:https://onechannel.siliconweb.com/one/stream/chunks_dvr.m3u8",
+      "image": "https://i.imgur.com/GwKaHbM.png"
+    },
+    {
+      "title": "Open TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Open TV (Greece)",
+      "action": "video:https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8",
+      "image": "https://i.imgur.com/HzBmvPT.png"
+    },
+    {
+      "title": "Pella",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Pella (Greece)",
+      "action": "video:https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8",
+      "image": "https://i.imgur.com/pwUkkGL.jpeg"
+    },
+    {
+      "title": "Star",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Star (Greece)",
+      "action": "video:https://livestar.siliconweb.com/starvod/star4/star4.m3u8",
+      "image": "https://i.imgur.com/Hp0stVQ.png"
+    },
+    {
+      "title": "Star International",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Star International (Greece)",
+      "action": "video:https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8",
+      "image": "https://i.imgur.com/Hp0stVQ.png"
+    },
+    {
+      "title": "Syros TV1",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Syros TV1 (Greece)",
+      "action": "video:https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8",
+      "image": "https://i.imgur.com/duXHyvN.png"
+    },
+    {
+      "title": "TRT",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "TRT (Greece)",
+      "action": "video:https://av.hellasnet.tv/rst/trt/index.m3u8",
+      "image": "https://i.imgur.com/g0jPOcC.png"
+    },
+    {
+      "title": "TV 100",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV 100 (Greece)",
+      "action": "video:https://panel.gwebstream.eu:19360/tv100skg/tv100skg.m3u8",
+      "image": "https://i.imgur.com/9rtf8OR.png"
+    },
+    {
+      "title": "Vergina",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Vergina (Greece)",
+      "action": "video:https://verginanews.gr:8443/hls_live/stream1.m3u8",
+      "image": "https://i.imgur.com/cpF6wvR.png"
+    },
+    {
+      "title": "Vouli TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Vouli TV (Greece)",
+      "action": "video:https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8",
+      "image": "https://i.imgur.com/1vqW7lc.png"
+    },
+    {
+      "title": "ERT 1",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "ERT 1 (Greece)",
+      "action": "video:https://ert-live.siliconweb.com/bpk-tv/ERT1/default/index.mpd",
+      "image": "https://i.imgur.com/WWMe8IY.png"
+    },
+    {
+      "title": "ERT 2",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "ERT 2 (Greece)",
+      "action": "video:https://ert-live.siliconweb.com/bpk-tv/ERT2/default/index.mpd",
+      "image": "https://i.imgur.com/pcusPFl.png"
+    },
+    {
+      "title": "ERT 3",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "ERT 3 (Greece)",
+      "action": "video:https://ert-live.siliconweb.com/bpk-tv/ERT3/default/index.mpd",
+      "image": "https://i.imgur.com/KyhzDRm.png"
+    },
+    {
+      "title": "ERT Kids",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "ERT Kids (Greece)",
+      "action": "video:https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd",
+      "image": "https://i.imgur.com/XkSR66q.png"
+    },
+    {
+      "title": "4E",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "4E (Greece)",
+      "action": "video:http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8",
+      "image": "https://i.imgur.com/Ed085oJ.png"
+    },
+    {
+      "title": "91NRG",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "91NRG (Greece)",
+      "action": "video:http://tv.nrg91.gr:1935/onweb/live/master.m3u8",
+      "image": "https://i.imgur.com/g1pCRRG.png"
+    },
+    {
+      "title": "Creta",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Creta (Greece)",
+      "action": "video:http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8",
+      "image": "https://i.imgur.com/x0qK8IE.png"
+    },
+    {
+      "title": "Delta Evros",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Delta Evros (Greece)",
+      "action": "video:http://81.171.10.42:1935/liveD/DStream.sdp/chunklist_w819085920.m3u8",
+      "image": "https://i.imgur.com/PDfSkRF.png"
+    },
+    {
+      "title": "Samiaki TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Samiaki TV (Greece)",
+      "action": "video:http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8",
+      "image": "https://i.imgur.com/aV5QoNG.png"
+    },
+    {
+      "title": "Skai TV",
+      "titleHeader": "Greece",
+      "titleFooter": "Live TV",
+      "playerLabel": "Skai TV (Greece)",
+      "action": "video:http://skai-live.siliconweb.com/media/cambria4/index.m3u8",
+      "image": "https://i.imgur.com/TSg7B8X.png"
+    }
+  ]
+}

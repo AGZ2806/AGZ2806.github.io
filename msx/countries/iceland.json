@@ -1,0 +1,45 @@
+{
+  "type": "list",
+  "headline": "Iceland (3)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Alþingi",
+      "titleHeader": "Iceland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alþingi (Iceland)",
+      "action": "video:https://althingi-live.secure.footprint.net/althingi/live/index.m3u8",
+      "image": "https://i.imgur.com/n170HMm.png"
+    },
+    {
+      "title": "RÚV",
+      "titleHeader": "Iceland",
+      "titleFooter": "Live TV",
+      "playerLabel": "RÚV (Iceland)",
+      "action": "video:https://ruv-web-live.akamaized.net/streymi/ruverl/ruverl.m3u8",
+      "image": "https://i.imgur.com/vxaSn1K.png"
+    },
+    {
+      "title": "RÚV 2",
+      "titleHeader": "Iceland",
+      "titleFooter": "Live TV",
+      "playerLabel": "RÚV 2 (Iceland)",
+      "action": "video:https://ruvlive.akamaized.net/out/v1/2ff7673de40f419fa5164498fae89089/index.m3u8",
+      "image": "https://i.imgur.com/yDKRuXQ.png"
+    }
+  ]
+}

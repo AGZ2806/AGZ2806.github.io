@@ -1,0 +1,115 @@
+{
+  "type": "list",
+  "headline": "Egypt (12)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Aghapy TV",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Aghapy TV (Egypt)",
+      "action": "video:https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg"
+    },
+    {
+      "title": "Al Ghad Plus",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Ghad Plus (Egypt)",
+      "action": "video:https://playlist.fasttvcdn.com/pl/ykvm3f2fhokwxqsurp9xcg/alghad-plus/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/AlGhad_TV.png"
+    },
+    {
+      "title": "Al Ghad TV",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Ghad TV (Egypt)",
+      "action": "video:https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/AlGhad_TV.png"
+    },
+    {
+      "title": "Al Qahera News",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Qahera News (Egypt)",
+      "action": "video:https://bcovlive-a.akamaihd.net/d30cbb3350af4cb7a6e05b9eb1bfd850/eu-west-1/6057955906001/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/ar/b/b0/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9.png"
+    },
+    {
+      "title": "Alhayat TV",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alhayat TV (Egypt)",
+      "action": "video:https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Al-Hayat_Media_Center_Logo_%28variant_2%29.svg"
+    },
+    {
+      "title": "Coptic TV",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Coptic TV (Egypt)",
+      "action": "video:https://ctv.icopts.app/CTV/index.fmp4.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/4c/Coptic_news.jpg"
+    },
+    {
+      "title": "Huda TV",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Huda TV (Egypt)",
+      "action": "video:https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Logo_huda_%D8%AD%D8%AC%D9%85_%D9%83%D8%A8%D9%8A%D8%B1.gif"
+    },
+    {
+      "title": "Koogi TV",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Koogi TV (Egypt)",
+      "action": "video:https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
+    },
+    {
+      "title": "MBC Masr 1",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "MBC Masr 1 (Egypt)",
+      "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/MBC_Masr_Logo.png"
+    },
+    {
+      "title": "MBC Masr 2",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "MBC Masr 2 (Egypt)",
+      "action": "video:https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/MBC_Masr_2_Logo.svg"
+    },
+    {
+      "title": "Rotana Cinema",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Rotana Cinema (Egypt)",
+      "action": "video:https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Rotana_Cinema_Egy.png"
+    },
+    {
+      "title": "Watan TV",
+      "titleHeader": "Egypt",
+      "titleFooter": "Live TV",
+      "playerLabel": "Watan TV (Egypt)",
+      "action": "video:https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8"
+    }
+  ]
+}

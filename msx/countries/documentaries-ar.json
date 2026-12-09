@@ -1,0 +1,29 @@
+{
+  "type": "list",
+  "headline": "Documentaries (AR) (1)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Al Jazeera Documentary",
+      "titleHeader": "Documentaries (AR)",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Jazeera Documentary (Documentaries (AR))",
+      "action": "video:https://live-hls-web-ajd.getaj.net/AJD/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/e6/Al_Jazeera_Doc.png"
+    }
+  ]
+}

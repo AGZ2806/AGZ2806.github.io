@@ -1,0 +1,133 @@
+{
+  "type": "list",
+  "headline": "Romania (14)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Antena 3 CNN",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "Antena 3 CNN (Romania)",
+      "action": "video:https://live3vox.antenaplay.ro/a3free/a3free.m3u8",
+      "image": "https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512"
+    },
+    {
+      "title": "Pro TV",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "Pro TV (Romania)",
+      "action": "video:https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0",
+      "image": "https://i.imgur.com/aKAfKtW.png"
+    },
+    {
+      "title": "Telestar1",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "Telestar1 (Romania)",
+      "action": "video:https://dvb.tennet.ro/mobile_tv/telestar.m3u8",
+      "image": "https://i.imgur.com/UZQjEsd.png"
+    },
+    {
+      "title": "România TV",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "România TV (Romania)",
+      "action": "video:https://livestream.romaniatv.net/clients/romaniatv/playlist.m3u8",
+      "image": "https://i.imgur.com/ZIfEp5I.png"
+    },
+    {
+      "title": "TVR 1",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR 1 (Romania)",
+      "action": "video:https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/CKQ7mpB.png"
+    },
+    {
+      "title": "TVR 2",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR 2 (Romania)",
+      "action": "video:https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/TVR_2_2022_logo.png"
+    },
+    {
+      "title": "TVR 3",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR 3 (Romania)",
+      "action": "video:https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/TVR3_2022.png"
+    },
+    {
+      "title": "TVR Cluj",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR Cluj (Romania)",
+      "action": "video:https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/8DqsGHO.png"
+    },
+    {
+      "title": "TVR Craiova",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR Craiova (Romania)",
+      "action": "video:https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/vxWbQiy.png"
+    },
+    {
+      "title": "TVR Info",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR Info (Romania)",
+      "action": "video:https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/7oE7ThR.png"
+    },
+    {
+      "title": "TVR International",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR International (Romania)",
+      "action": "video:https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/AlW8jyl.png"
+    },
+    {
+      "title": "TVR Timișoara",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR Timișoara (Romania)",
+      "action": "video:https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/Db3DV6H.png"
+    },
+    {
+      "title": "TVR Tîrgu-Mureș",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR Tîrgu-Mureș (Romania)",
+      "action": "video:https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/9Hptdqj.png"
+    },
+    {
+      "title": "TVR Iași",
+      "titleHeader": "Romania",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVR Iași (Romania)",
+      "action": "video:http://82.208.141.70:8778/1.m3u8",
+      "image": "https://i.imgur.com/Kxkihds.png"
+    }
+  ]
+}

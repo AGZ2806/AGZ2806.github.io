@@ -1,0 +1,133 @@
+{
+  "type": "list",
+  "headline": "Mexico (14)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "ADN Noticias",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "ADN Noticias (Mexico)",
+      "action": "video:https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8",
+      "image": "https://pbs.twimg.com/profile_images/1968512728059850752/KUWD445m_200x200.jpg"
+    },
+    {
+      "title": "Canal 6 Multimedios",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "Canal 6 Multimedios (Mexico)",
+      "action": "video:https://mdstrm.com/live-stream-playlist/5d56ed29c92dd106ff01543b.m3u8",
+      "image": "https://graph.facebook.com/multimediostv/picture?width=200&height=200"
+    },
+    {
+      "title": "Canal Once",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "Canal Once (Mexico)",
+      "action": "video:https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8",
+      "image": "https://graph.facebook.com/CANALONCETV/picture?width=200&height=200"
+    },
+    {
+      "title": "Estrella TV",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "Estrella TV (Mexico)",
+      "action": "video:https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-estrellamedia/playlist.m3u8",
+      "image": "https://graph.facebook.com/EstrellaTV/picture?width=200&height=200"
+    },
+    {
+      "title": "Las Estrellas",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "Las Estrellas (Mexico)",
+      "action": "video:https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Las_Estrellas.svg"
+    },
+    {
+      "title": "México Travel TV",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "México Travel TV (Mexico)",
+      "action": "video:https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u8",
+      "image": "https://graph.facebook.com/MexicoTravelChannelTV/picture?width=200&height=200"
+    },
+    {
+      "title": "NRT 4 Monclova",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "NRT 4 Monclova (Mexico)",
+      "action": "video:https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8",
+      "image": "https://i.imgur.com/IudKE0n.png"
+    },
+    {
+      "title": "Quiero TV",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "Quiero TV (Mexico)",
+      "action": "video:https://stream.ontvmx.com/ontv/ghxTYEQmKkB2UJyVuW/playlist.m3u8",
+      "image": "https://graph.facebook.com/quierotvGDL/picture?width=200&height=200"
+    },
+    {
+      "title": "TELE 10 Nayarit",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "TELE 10 Nayarit (Mexico)",
+      "action": "video:https://live.iplanay.gob.mx/hls/nayarittv.m3u8",
+      "image": "https://graph.facebook.com/Tele10Nayarit/picture?width=200&height=200"
+    },
+    {
+      "title": "TeleFormula",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "TeleFormula (Mexico)",
+      "action": "video:https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8",
+      "image": "https://i.imgur.com/jR6taXt.png"
+    },
+    {
+      "title": "Alcarria TV",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alcarria TV (Mexico)",
+      "action": "video:http://cls.alcarria.tv/live/alcarriatv-livestream.m3u8",
+      "image": "https://i.imgur.com/zNSuxVZ.jpg"
+    },
+    {
+      "title": "Hipodromo de las Americas",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "Hipodromo de las Americas (Mexico)",
+      "action": "video:http://wms30.tecnoxia.com/soelvi/abr_soelvi/playlist.m3u8",
+      "image": "https://i.imgur.com/wc8MlGw.png"
+    },
+    {
+      "title": "MVM Noticias",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "MVM Noticias (Mexico)",
+      "action": "video:http://dcunilive21-lh.akamaihd.net/i/dclive_1@59479/index_1_av-p.m3u8",
+      "image": "https://i.imgur.com/dhLXN9n.png"
+    },
+    {
+      "title": "RCG 3 Saltillo",
+      "titleHeader": "Mexico",
+      "titleFooter": "Live TV",
+      "playerLabel": "RCG 3 Saltillo (Mexico)",
+      "action": "video:http://wowzacontrol.com:1936/stream56/stream56/playlist.m3u8",
+      "image": "https://i.imgur.com/NefH5qZ.png"
+    }
+  ]
+}

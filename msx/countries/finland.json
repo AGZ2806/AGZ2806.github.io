@@ -1,0 +1,237 @@
+{
+  "type": "list",
+  "headline": "Finland (27)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Alfa",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alfa (Finland)",
+      "action": "video:https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940",
+      "image": "https://upload.wikimedia.org/wikipedia/fi/9/93/IRR-TV-1.png"
+    },
+    {
+      "title": "Frii",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Frii (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/frii/live.m3u8?src=freetv",
+      "image": "https://i.imgur.com/ljKoG9I.png"
+    },
+    {
+      "title": "Hero",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Hero (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Hero_color_RGB.png"
+    },
+    {
+      "title": "Himlen TV7",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Himlen TV7 (Finland)",
+      "action": "video:https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/a4iNVXA.png"
+    },
+    {
+      "title": "Jim",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Jim (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Jim_color_RGB.png"
+    },
+    {
+      "title": "Järviradio TV",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Järviradio TV (Finland)",
+      "action": "video:https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8",
+      "image": "https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg"
+    },
+    {
+      "title": "Kutonen",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Kutonen (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv",
+      "image": "https://i.imgur.com/4giVyxb.png"
+    },
+    {
+      "title": "Liv",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Liv (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/liv/live.m3u8?src=freetv",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Liv_color_RGB.png"
+    },
+    {
+      "title": "MTV Ava",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "MTV Ava (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv",
+      "image": "https://i.imgur.com/rtyJVgB.png"
+    },
+    {
+      "title": "MTV Sub",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "MTV Sub (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv",
+      "image": "https://i.imgur.com/VRCuxQt.png"
+    },
+    {
+      "title": "MTV Uutiset Live",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "MTV Uutiset Live (Finland)",
+      "action": "video:https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8",
+      "image": "https://i.imgur.com/IyB6mIb.png"
+    },
+    {
+      "title": "MTV3",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "MTV3 (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv",
+      "image": "https://i.imgur.com/kNbmc8n.png"
+    },
+    {
+      "title": "Nelonen",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Nelonen (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv",
+      "image": "https://i.imgur.com/BFbCyfY.png"
+    },
+    {
+      "title": "Nopola News",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Nopola News (Finland)",
+      "action": "video:https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/gOj8J6O.png"
+    },
+    {
+      "title": "När-TV",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "När-TV (Finland)",
+      "action": "video:https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8",
+      "image": "https://i.imgur.com/Ht5yePq.png"
+    },
+    {
+      "title": "OnniTV",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "OnniTV (Finland)",
+      "action": "video:https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8?organizationId=83459409&suiteItemId=83459780",
+      "image": "https://i.imgur.com/HzILf2H.png"
+    },
+    {
+      "title": "Star Channel Finland",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Star Channel Finland (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/500px-Star_Channel_2020.svg.png"
+    },
+    {
+      "title": "Taivas TV7",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Taivas TV7 (Finland)",
+      "action": "video:https://vod.tv7.fi/tv7-fi/_definst_/smil:tv7-fi.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/a4iNVXA.png"
+    },
+    {
+      "title": "TapahtumaTV Eveo",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "TapahtumaTV Eveo (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/tapahtumatv-eveo/live.m3u8?src=freetv",
+      "image": "https://i.imgur.com/sR8nA8w.png"
+    },
+    {
+      "title": "TLC Finland",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "TLC Finland (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv",
+      "image": "https://i.imgur.com/0d5hP3A.png"
+    },
+    {
+      "title": "TV5 Finland",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV5 Finland (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/tv5/live.m3u8?src=freetv",
+      "image": "https://i.imgur.com/MoukyGs.png"
+    },
+    {
+      "title": "Viaplay TV",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Viaplay TV (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?src=freetv",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Viaplay_TV_logo.svg/500px-Viaplay_TV_logo.svg.png"
+    },
+    {
+      "title": "YleX Studio Live",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "YleX Studio Live (Finland)",
+      "action": "video:https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/YleX.svg/500px-YleX.svg.png"
+    },
+    {
+      "title": "National Geographic Finland",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "National Geographic Finland (Finland)",
+      "action": "video:https://live-fi.tvkaista.net/national-geographic/live.m3u8?src=freetv",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/500px-Natgeologo.svg.png"
+    },
+    {
+      "title": "Yle Teema Fem",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Yle Teema Fem (Finland)",
+      "action": "video:https://yletv.akamaized.net/hls/live/622367/yletvteemafemfin/index.m3u8",
+      "image": "https://i.imgur.com/iDljufz.png"
+    },
+    {
+      "title": "Yle TV1",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Yle TV1 (Finland)",
+      "action": "video:https://yletv.akamaized.net/hls/live/622365/yletv1fin/index.m3u8",
+      "image": "https://i.imgur.com/6yXZwUL.png"
+    },
+    {
+      "title": "Yle TV2",
+      "titleHeader": "Finland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Yle TV2 (Finland)",
+      "action": "video:https://yletv.akamaized.net/hls/live/622366/yletv2fin/index.m3u8",
+      "image": "https://i.imgur.com/4xkc6PL.png"
+    }
+  ]
+}

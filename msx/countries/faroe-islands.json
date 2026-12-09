@@ -1,0 +1,37 @@
+{
+  "type": "list",
+  "headline": "Faroe Islands (2)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "KVF Sjónvarp",
+      "titleHeader": "Faroe Islands",
+      "titleFooter": "Live TV",
+      "playerLabel": "KVF Sjónvarp (Faroe Islands)",
+      "action": "video:https://w-live-edge1.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Kringvarp_F%C3%B8roya_2018.svg/500px-Kringvarp_F%C3%B8roya_2018.svg.png"
+    },
+    {
+      "title": "Tingvarp",
+      "titleHeader": "Faroe Islands",
+      "titleFooter": "Live TV",
+      "playerLabel": "Tingvarp (Faroe Islands)",
+      "action": "video:https://play.kringvarp.fo/redirect/tingvarp/_definst_/smil:tingvarp.smil?type=m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Logo_-_L%C3%B8gting.png"
+    }
+  ]
+}

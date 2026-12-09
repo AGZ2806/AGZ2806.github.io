@@ -1,0 +1,117 @@
+{
+  "type": "list",
+  "headline": "Denmark (12)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Folketinget TV",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "Folketinget TV (Denmark)",
+      "action": "video:https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8",
+      "image": "https://i.imgur.com/RqQDUzX.png"
+    },
+    {
+      "title": "TV 2/Bornholm",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV 2/Bornholm (Denmark)",
+      "action": "video:https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8",
+      "image": "https://i.imgur.com/cEOpXU6.png"
+    },
+    {
+      "title": "TV 2/Fyn",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV 2/Fyn (Denmark)",
+      "action": "video:https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd",
+      "image": "https://i.imgur.com/4L6AIMH.png"
+    },
+    {
+      "title": "TV Syd+",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV Syd+ (Denmark)",
+      "action": "video:https://cdn.jwplayer.com/live/broadcast/bcZFHqNK.m3u8",
+      "image": "https://i.imgur.com/k2jf591.png"
+    },
+    {
+      "title": "DR Ramasjang",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "DR Ramasjang (Denmark)",
+      "action": "video:https://drlive03texthls.akamaized.net/hls/live/2014191/drlive03text/master.m3u8",
+      "image": "https://i.imgur.com/YD0z2mN.png"
+    },
+    {
+      "title": "DR1",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "DR1 (Denmark)",
+      "action": "video:https://drlive01texthls.akamaized.net/hls/live/2014186/drlive01text/master.m3u8",
+      "image": "https://i.imgur.com/wEq8UnG.png"
+    },
+    {
+      "title": "DR2",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "DR2 (Denmark)",
+      "action": "video:https://drlive02texthls.akamaized.net/hls/live/2014188/drlive02text/master.m3u8",
+      "image": "https://i.imgur.com/b79UKYN.png"
+    },
+    {
+      "title": "Kanal Hovedstaden",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "Kanal Hovedstaden (Denmark)",
+      "action": "video:http://khkbh.dk:8080/hls/livestream/index.m3u8",
+      "image": "https://i.imgur.com/MCXYDwH.png"
+    },
+    {
+      "title": "TV 2/Nord",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV 2/Nord (Denmark)",
+      "action": "video:http://grevsen.dk/live/catchuptv/catchuptv/14.m3u8",
+      "image": "https://i.imgur.com/tEJ22UW.png"
+    },
+    {
+      "title": "TV 2/Øst",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV 2/Øst (Denmark)",
+      "action": "video:http://grevsen.dk/live/catchuptv/catchuptv/16.m3u8",
+      "image": "https://i.imgur.com/H9l6Ulw.png"
+    },
+    {
+      "title": "TV 2/Østjylland",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV 2/Østjylland (Denmark)",
+      "action": "video:http://grevsen.dk/live/catchuptv/catchuptv/17.m3u8",
+      "image": "https://i.imgur.com/qEUXjHp.png"
+    },
+    {
+      "title": "TV/Midt-Vest",
+      "titleHeader": "Denmark",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV/Midt-Vest (Denmark)",
+      "action": "video:http://grevsen.dk/live/catchuptv/catchuptv/13.m3u8",
+      "image": "https://i.imgur.com/OU7xIVa.png"
+    }
+  ]
+}

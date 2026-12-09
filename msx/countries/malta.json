@@ -1,0 +1,37 @@
+{
+  "type": "list",
+  "headline": "Malta (2)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "One",
+      "titleHeader": "Malta",
+      "titleFooter": "Live TV",
+      "playerLabel": "One (Malta)",
+      "action": "video:https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8",
+      "image": "https://i.imgur.com/UPlfzFx.png"
+    },
+    {
+      "title": "Smash TV",
+      "titleHeader": "Malta",
+      "titleFooter": "Live TV",
+      "playerLabel": "Smash TV (Malta)",
+      "action": "video:https://stream.smashmalta.com/live/webplayer/livestream/1.m3u8",
+      "image": "https://i.imgur.com/ZKF0fG3.png"
+    }
+  ]
+}

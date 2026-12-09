@@ -1,0 +1,77 @@
+{
+  "type": "list",
+  "headline": "Estonia (7)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Life TV Estonia",
+      "titleHeader": "Estonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Life TV Estonia (Estonia)",
+      "action": "video:https://lifetv.bitflip.ee/live/stream2.m3u8",
+      "image": "https://i.imgur.com/JhrTB82.png"
+    },
+    {
+      "title": "Life TV Europe",
+      "titleHeader": "Estonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Life TV Europe (Estonia)",
+      "action": "video:https://lifetv.bitflip.ee/live/stream1.m3u8",
+      "image": "https://i.imgur.com/JhrTB82.png"
+    },
+    {
+      "title": "Riigikogu",
+      "titleHeader": "Estonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Riigikogu (Estonia)",
+      "action": "video:https://router.euddn.net/862366dd346d6b6392d5231546f3d179/smil:rk_live_1.smil/playlist.m3u8?c=8005",
+      "image": "https://i.imgur.com/7uWaZLF.png"
+    },
+    {
+      "title": "Taevas TV7",
+      "titleHeader": "Estonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Taevas TV7 (Estonia)",
+      "action": "video:https://vod.tv7.fi/tv7-ee/_definst_/smil:tv7-ee.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/usXedIj.png"
+    },
+    {
+      "title": "TBN Baltia",
+      "titleHeader": "Estonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "TBN Baltia (Estonia)",
+      "action": "video:http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8",
+      "image": "https://i.imgur.com/rKBaK56.png"
+    },
+    {
+      "title": "ETV",
+      "titleHeader": "Estonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "ETV (Estonia)",
+      "action": "video:http://sb.err.ee/live/etv.m3u8",
+      "image": "https://i.imgur.com/5URjPgG.png"
+    },
+    {
+      "title": "ETV2",
+      "titleHeader": "Estonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "ETV2 (Estonia)",
+      "action": "video:http://sb.err.ee/live/etv2.m3u8",
+      "image": "https://i.imgur.com/fUjGHDa.png"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "type": "list",
+  "headline": "Norway (5)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Frikanalen",
+      "titleHeader": "Norway",
+      "titleFooter": "Live TV",
+      "playerLabel": "Frikanalen (Norway)",
+      "action": "video:https://frikanalen.no/stream/index.m3u8",
+      "image": "https://i.imgur.com/rY3Owxl.png"
+    },
+    {
+      "title": "NRK Super",
+      "titleHeader": "Norway",
+      "titleFooter": "Live TV",
+      "playerLabel": "NRK Super (Norway)",
+      "action": "video:https://nrk-live-no.akamaized.net/nrksuper/muxed.m3u8",
+      "image": "https://i.imgur.com/xIATe2T.png"
+    },
+    {
+      "title": "NRK1",
+      "titleHeader": "Norway",
+      "titleFooter": "Live TV",
+      "playerLabel": "NRK1 (Norway)",
+      "action": "video:https://nrk-live-no.akamaized.net/nrk1/muxed.m3u8",
+      "image": "https://i.imgur.com/9tj8ds7.png"
+    },
+    {
+      "title": "NRK2",
+      "titleHeader": "Norway",
+      "titleFooter": "Live TV",
+      "playerLabel": "NRK2 (Norway)",
+      "action": "video:https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8",
+      "image": "https://i.imgur.com/SiAdoK9.png"
+    },
+    {
+      "title": "NRK3",
+      "titleHeader": "Norway",
+      "titleFooter": "Live TV",
+      "playerLabel": "NRK3 (Norway)",
+      "action": "video:https://nrk-live-no.akamaized.net/nrk3/muxed.m3u8",
+      "image": "https://i.imgur.com/TNhV2I7.png"
+    }
+  ]
+}

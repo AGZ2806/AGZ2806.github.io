@@ -1,0 +1,236 @@
+{
+  "type": "list",
+  "headline": "United States (27)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "ABC News",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "ABC News (United States)",
+      "action": "video:https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
+      "image": "https://i.imgur.com/7sJLzKi.png"
+    },
+    {
+      "title": "America TeVe",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "America TeVe (United States)",
+      "action": "video:https://live.gideo.video/americateve2/master.m3u8",
+      "image": "https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg"
+    },
+    {
+      "title": "America's Voice",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "America's Voice (United States)",
+      "action": "video:https://d2jiqiw4g5lj5k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/AmericasVoiceChannel-prod/AVSamsung/AVSamsung.m3u8",
+      "image": "https://graph.facebook.com/RealAmericasVoice/picture?width=200&height=200"
+    },
+    {
+      "title": "BBC Food",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "BBC Food (United States)",
+      "action": "video:https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
+      "image": "https://i.imgur.com/N3xiz4m.png"
+    },
+    {
+      "title": "BBC Home",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "BBC Home (United States)",
+      "action": "video:https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5836fe745b600070fc743/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
+      "image": "https://i.imgur.com/Ii8DX1x.png"
+    },
+    {
+      "title": "Biz TV",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Biz TV (United States)",
+      "action": "video:https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8",
+      "image": "https://i.imgur.com/cbGvXyF.jpg"
+    },
+    {
+      "title": "Bloomberg",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Bloomberg (United States)",
+      "action": "video:https://bloomberg.com/media-manifest/streams/us.m3u8",
+      "image": "https://i.imgur.com/VnCcH73.png"
+    },
+    {
+      "title": "Botflix Radioo",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Botflix Radioo (United States)",
+      "action": "video:https://hls.botflix.tv/radioo/index.m3u8",
+      "image": "https://i.imgur.com/JBEM8lP.png"
+    },
+    {
+      "title": "Botflix TV",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Botflix TV (United States)",
+      "action": "video:https://hls.botflix.tv/tv/index.m3u8",
+      "image": "https://i.imgur.com/JBEM8lP.png"
+    },
+    {
+      "title": "CBS News",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "CBS News (United States)",
+      "action": "video:https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8",
+      "image": "https://i.imgur.com/nki2HDQ.png"
+    },
+    {
+      "title": "Cheddar",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Cheddar (United States)",
+      "action": "video:https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8",
+      "image": "https://graph.facebook.com/cheddar/picture?width=200&height=200"
+    },
+    {
+      "title": "Court TV",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Court TV (United States)",
+      "action": "video:https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8",
+      "image": "https://graph.facebook.com/courttv/picture?width=200&height=200"
+    },
+    {
+      "title": "Docurama",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Docurama (United States)",
+      "action": "video:https://cinedigm.vo.llnwd.net/conssui/amagi_hls_data_xumo1234A-docuramaA/CDN/master.m3u8",
+      "image": "https://i.imgur.com/bNg8mze.png"
+    },
+    {
+      "title": "Drybar Comedy",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Drybar Comedy (United States)",
+      "action": "video:https://drybar-drybarcomedy-1-us.samsung.wurl.tv/playlist.m3u8",
+      "image": "https://i.imgur.com/EldlmTp.png"
+    },
+    {
+      "title": "FOX Live Now",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "FOX Live Now (United States)",
+      "action": "video:https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
+      "image": "https://graph.facebook.com/livenowfox/picture?width=200&height=200"
+    },
+    {
+      "title": "Heartland",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Heartland (United States)",
+      "action": "video:https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8",
+      "image": "https://i.imgur.com/a67bbag.png"
+    },
+    {
+      "title": "NASA TV Media",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "NASA TV Media (United States)",
+      "action": "video:https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8",
+      "image": "https://i.imgur.com/rmyfoOI.png"
+    },
+    {
+      "title": "NBC News",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "NBC News (United States)",
+      "action": "video:https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003",
+      "image": "https://i.imgur.com/v48mMRT.png"
+    },
+    {
+      "title": "Newsmax TV",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Newsmax TV (United States)",
+      "action": "video:https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8",
+      "image": "https://graph.facebook.com/newsmax/picture?width=200&height=200"
+    },
+    {
+      "title": "Retro TV",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Retro TV (United States)",
+      "action": "video:https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/retro/index.m3u8",
+      "image": "https://i.imgur.com/PNTYOgg.png"
+    },
+    {
+      "title": "Reuters TV",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Reuters TV (United States)",
+      "action": "video:https://reuters-reutersnow-1-eu.rakuten.wurl.tv/playlist.m3u8",
+      "image": "https://i.imgur.com/AbvCnoH.png"
+    },
+    {
+      "title": "Rev'n",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Rev'n (United States)",
+      "action": "video:https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8",
+      "image": "https://i.imgur.com/VUhqVgG.png"
+    },
+    {
+      "title": "Stadium",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Stadium (United States)",
+      "action": "video:https://bcovlive-a.akamaihd.net/e64d564b9275484f85981d8c146fb915/us-east-1/5994000126001/profile_1/976f34cf5a614518b7b539cbf9812080/chunklist_ssaiV.m3u8",
+      "image": "https://i.imgur.com/6ae9E8d.png"
+    },
+    {
+      "title": "Stryk TV",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Stryk TV (United States)",
+      "action": "video:https://FFFFFFF110156200.tvustream.com/ryfy.m3u8",
+      "image": "https://stryktv.com/wp-content/uploads/2021/08/StrykTV-MTS.png"
+    },
+    {
+      "title": "WeatherNation",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "WeatherNation (United States)",
+      "action": "video:https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
+      "image": "https://graph.facebook.com/WeatherNation/picture?width=200&height=200"
+    },
+    {
+      "title": "Music Channel",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Music Channel (United States)",
+      "action": "video:http://media.boni-records.com/index.m3u8"
+    },
+    {
+      "title": "Buzzr",
+      "titleHeader": "United States",
+      "titleFooter": "USA",
+      "playerLabel": "Buzzr (United States)",
+      "action": "video:http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Buzzr_logo.svg/960px-Buzzr_logo.svg.png"
+    }
+  ]
+}

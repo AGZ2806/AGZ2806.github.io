@@ -1,0 +1,69 @@
+{
+  "type": "list",
+  "headline": "Trinidad (6)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "CNC3",
+      "titleHeader": "Trinidad",
+      "titleFooter": "Live TV",
+      "playerLabel": "CNC3 (Trinidad)",
+      "action": "video:https://sktv-forwarders.7m.pl/get.php?x=CNC3",
+      "image": "https://i.imgur.com/1E73l2j.png"
+    },
+    {
+      "title": "gayelle",
+      "titleHeader": "Trinidad",
+      "titleFooter": "Live TV",
+      "playerLabel": "gayelle (Trinidad)",
+      "action": "video:https://sktv-forwarders.7m.pl/get.php?x=gayelle",
+      "image": "https://i.imgur.com/GhWdqLq.jpg"
+    },
+    {
+      "title": "IBN",
+      "titleHeader": "Trinidad",
+      "titleFooter": "Live TV",
+      "playerLabel": "IBN (Trinidad)",
+      "action": "video:https://sktv-forwarders.7m.pl/get.php?x=IBN",
+      "image": "https://i.imgur.com/hSJGncF.jpg"
+    },
+    {
+      "title": "Synergy TV",
+      "titleHeader": "Trinidad",
+      "titleFooter": "Live TV",
+      "playerLabel": "Synergy TV (Trinidad)",
+      "action": "video:https://sktv-forwarders.7m.pl/get.php?x=Synergy_TV",
+      "image": "https://i.imgur.com/ugAy0UG.jpg"
+    },
+    {
+      "title": "Trinity TV",
+      "titleHeader": "Trinidad",
+      "titleFooter": "Live TV",
+      "playerLabel": "Trinity TV (Trinidad)",
+      "action": "video:https://sktv-forwarders.7m.pl/get.php?x=Trinity_TV",
+      "image": "https://i.imgur.com/prgVynR.jpg"
+    },
+    {
+      "title": "TTT",
+      "titleHeader": "Trinidad",
+      "titleFooter": "Live TV",
+      "playerLabel": "TTT (Trinidad)",
+      "action": "video:https://sktv-forwarders.7m.pl/get.php?x=TTT",
+      "image": "https://i.imgur.com/rxf4x8J.jpg"
+    }
+  ]
+}

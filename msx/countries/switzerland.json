@@ -1,0 +1,69 @@
+{
+  "type": "list",
+  "headline": "Switzerland (6)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Teleticino",
+      "titleHeader": "Switzerland",
+      "titleFooter": "Live TV",
+      "playerLabel": "Teleticino (Switzerland)",
+      "action": "video:https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8",
+      "image": "https://i.imgur.com/zm2ruqz.png"
+    },
+    {
+      "title": "RSI La 1",
+      "titleHeader": "Switzerland",
+      "titleFooter": "Live TV",
+      "playerLabel": "RSI La 1 (Switzerland)",
+      "action": "video:http://190.2.155.162/RSI1/index.m3u8",
+      "image": "https://i.imgur.com/j8ogbli.png"
+    },
+    {
+      "title": "RSI La 2",
+      "titleHeader": "Switzerland",
+      "titleFooter": "Live TV",
+      "playerLabel": "RSI La 2 (Switzerland)",
+      "action": "video:http://190.2.155.162/RSI2/index.m3u8",
+      "image": "https://i.imgur.com/vm62h3t.png"
+    },
+    {
+      "title": "RTS Un",
+      "titleHeader": "Switzerland",
+      "titleFooter": "Live TV",
+      "playerLabel": "RTS Un (Switzerland)",
+      "action": "video:http://hotiptv.site:8080/zkby2013/1d469e6d9e42/67585",
+      "image": "https://i.imgur.com/gWuuBZc.png"
+    },
+    {
+      "title": "SRF 1",
+      "titleHeader": "Switzerland",
+      "titleFooter": "Live TV",
+      "playerLabel": "SRF 1 (Switzerland)",
+      "action": "video:http://51.91.73.99:25461/sweden/PM66f7Y43H/25849",
+      "image": "https://i.imgur.com/KCPHba2.png"
+    },
+    {
+      "title": "TVM 3",
+      "titleHeader": "Switzerland",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVM 3 (Switzerland)",
+      "action": "video:http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8",
+      "image": "https://i.imgur.com/3v6iZE6.png"
+    }
+  ]
+}

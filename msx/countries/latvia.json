@@ -1,0 +1,61 @@
+{
+  "type": "list",
+  "headline": "Latvia (5)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "LTV1",
+      "titleHeader": "Latvia",
+      "titleFooter": "Live TV",
+      "playerLabel": "LTV1 (Latvia)",
+      "action": "video:https://ltvlive3167.bstrm.net/ltvlive/_definst_/ltvlive_ltv06_ltv1_g_x44_43186_default_1326_hls.smil/chunklist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/LTV1_%282022%29.svg/960px-LTV1_%282022%29.svg.png"
+    },
+    {
+      "title": "ReTV",
+      "titleHeader": "Latvia",
+      "titleFooter": "Live TV",
+      "playerLabel": "ReTV (Latvia)",
+      "action": "video:https://retv2132.bstrm.net/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/ReTV_Zals.svg/500px-ReTV_Zals.svg.png"
+    },
+    {
+      "title": "TV Jūrmala",
+      "titleHeader": "Latvia",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV Jūrmala (Latvia)",
+      "action": "video:https://air.star.lv/TV_Jurmala_multistream/index.m3u8",
+      "image": "https://i.imgur.com/tQHkHD0.png"
+    },
+    {
+      "title": "Vidusdaugavas Televīzija",
+      "titleHeader": "Latvia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Vidusdaugavas Televīzija (Latvia)",
+      "action": "video:https://straume.vdtv.lv/vdtv2/index.m3u8",
+      "image": "https://i.imgur.com/L5U3PQR.png"
+    },
+    {
+      "title": "LTV7",
+      "titleHeader": "Latvia",
+      "titleFooter": "Live TV",
+      "playerLabel": "LTV7 (Latvia)",
+      "action": "video:https://ltvlive3167.bstrm.net/ltvlive/_definst_/ltvlive_ltv07_ltv7_g_eb0_43187_default_1327_hls.smil/chunklist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/LTV7_Logo_2021.svg/960px-LTV7_Logo_2021.svg.png"
+    }
+  ]
+}

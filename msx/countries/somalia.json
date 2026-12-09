@@ -1,0 +1,85 @@
+{
+  "type": "list",
+  "headline": "Somalia (8)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Dacwa TV",
+      "titleHeader": "Somalia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Dacwa TV (Somalia)",
+      "action": "video:https://ap02.iqplay.tv:8082/iqb8002/d13w1/playlist.m3u8",
+      "image": "https://i.imgur.com/rMqrLzV.png"
+    },
+    {
+      "title": "Hirshabelle TV",
+      "titleHeader": "Somalia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Hirshabelle TV (Somalia)",
+      "action": "video:https://cd198.anystream.uk:9092/iqapp/h1rshbe1iptv/playlist.m3u8",
+      "image": "https://www.lyngsat.com/logo/tv/hh/hirshabelle-tvjpg-so.png"
+    },
+    {
+      "title": "Saab TV",
+      "titleHeader": "Somalia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Saab TV (Somalia)",
+      "action": "video:https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8",
+      "image": "https://i.imgur.com/JEC1J89.png"
+    },
+    {
+      "title": "SNTV Daljir",
+      "titleHeader": "Somalia",
+      "titleFooter": "Live TV",
+      "playerLabel": "SNTV Daljir (Somalia)",
+      "action": "video:https://cd198.anystream.uk:9092/iqapp/s2tve/playlist.m3u8",
+      "image": "https://i.imgur.com/Re3ur88.png"
+    },
+    {
+      "title": "Somali Cable TV",
+      "titleHeader": "Somalia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Somali Cable TV (Somalia)",
+      "action": "video:https://ap02.iqplay.tv:8082/iqb8002/somc131/playlist.m3u8",
+      "image": "https://i.imgur.com/iPkaCts.png"
+    },
+    {
+      "title": "Somali National TV",
+      "titleHeader": "Somalia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Somali National TV (Somalia)",
+      "action": "video:https://cd198.anystream.uk:9092/iqapp/s4ne/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/SNTV_REBRANDED_LOGO.png"
+    },
+    {
+      "title": "Puntland TV",
+      "titleHeader": "Somalia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Puntland TV (Somalia)",
+      "action": "video:http://cdn.mediavisionuae.com:1935/live/putlandtv2.stream/playlist.m3u8",
+      "image": "https://i.imgur.com/C8EvQUo.png"
+    },
+    {
+      "title": "SBC Somalia",
+      "titleHeader": "Somalia",
+      "titleFooter": "Live TV",
+      "playerLabel": "SBC Somalia (Somalia)",
+      "action": "video:http://cdn.mediavisionuae.com:1935/live/sbctv.stream/playlist.m3u8",
+      "image": "https://i.imgur.com/VLhgTIA.png"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "type": "list",
+  "headline": "South Korea (18)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "EBS 1",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "EBS 1 (South Korea)",
+      "action": "video:https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/500px-EBS_1TV_Logo.svg.png"
+    },
+    {
+      "title": "EBS 2",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "EBS 2 (South Korea)",
+      "action": "video:https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/500px-EBS_2TV_Logo.svg.png"
+    },
+    {
+      "title": "EBS English",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "EBS English (South Korea)",
+      "action": "video:https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8",
+      "image": "https://i.imgur.com/qceaIf7.png"
+    },
+    {
+      "title": "EBS Kids",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "EBS Kids (South Korea)",
+      "action": "video:https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8",
+      "image": "https://i.imgur.com/62oo8Bx.png"
+    },
+    {
+      "title": "EBS Plus 1",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "EBS Plus 1 (South Korea)",
+      "action": "video:https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8",
+      "image": "https://i.imgur.com/ImUHRG2.png"
+    },
+    {
+      "title": "EBS Plus 2",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "EBS Plus 2 (South Korea)",
+      "action": "video:https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8",
+      "image": "https://i.imgur.com/mgFRZFq.png"
+    },
+    {
+      "title": "JTV TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "JTV TV (South Korea)",
+      "action": "video:https://61ff3340258d2.streamlock.net/jtv_live/myStream/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Jtv_logo.svg/500px-Jtv_logo.svg.png"
+    },
+    {
+      "title": "KBC TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "KBC TV (South Korea)",
+      "action": "video:https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/KBC_Gwangju_Broadcasting_logo.svg/500px-KBC_Gwangju_Broadcasting_logo.svg.png"
+    },
+    {
+      "title": "OBS TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "OBS TV (South Korea)",
+      "action": "video:https://allanf181.github.io/adaptive-streams/streams/kr/OBSGyeonginTV.m3u8",
+      "image": "https://i.imgur.com/oWB3ApR.png"
+    },
+    {
+      "title": "SBS TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "SBS TV (South Korea)",
+      "action": "video:https://allanf181.github.io/adaptive-streams/streams/kr/SBSTV.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/SBS_Korea_Logo_%28Word_Only%29.svg/500px-SBS_Korea_Logo_%28Word_Only%29.svg.png"
+    },
+    {
+      "title": "UBC TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "UBC TV (South Korea)",
+      "action": "video:https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Ubc_logo2.svg/500px-Ubc_logo2.svg.png"
+    },
+    {
+      "title": "Arirang",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "Arirang (South Korea)",
+      "action": "video:http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/RuHZ6Dx.png"
+    },
+    {
+      "title": "CJB TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "CJB TV (South Korea)",
+      "action": "video:http://1.222.207.80:1935/live/cjbtv/playlist.m3u8",
+      "image": "https://i.imgur.com/MvxdZhX.png"
+    },
+    {
+      "title": "G1 TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "G1 TV (South Korea)",
+      "action": "video:http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8",
+      "image": "https://i.imgur.com/TYYffUe.png"
+    },
+    {
+      "title": "JIBS TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "JIBS TV (South Korea)",
+      "action": "video:http://123.140.197.22/stream/1/play.m3u8",
+      "image": "https://i.imgur.com/RVWpBoz.png"
+    },
+    {
+      "title": "KBS 1TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "KBS 1TV (South Korea)",
+      "action": "video:http://mytv.dothome.co.kr/ch/public/1.php",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/KBS_1_logo.svg/500px-KBS_1_logo.svg.png"
+    },
+    {
+      "title": "KNN TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "KNN TV (South Korea)",
+      "action": "video:http://211.220.195.200:1935/live/mp4:KnnTV.sdp/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/KNN_logo.svg/500px-KNN_logo.svg.png"
+    },
+    {
+      "title": "TJB TV",
+      "titleHeader": "South Korea",
+      "titleFooter": "Korea",
+      "playerLabel": "TJB TV (South Korea)",
+      "action": "video:http://1.245.74.5:1935/live/tv/.m3u8",
+      "image": "https://i.imgur.com/q9Nx801.png"
+    }
+  ]
+}

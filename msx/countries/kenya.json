@@ -1,0 +1,53 @@
+{
+  "type": "list",
+  "headline": "Kenya (4)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Citizen TV",
+      "titleHeader": "Kenya",
+      "titleFooter": "Live TV",
+      "playerLabel": "Citizen TV (Kenya)",
+      "action": "video:https://citizentv.co.ke/live",
+      "image": "https://i.imgur.com/DjDaD7h.png"
+    },
+    {
+      "title": "K24 TV",
+      "titleHeader": "Kenya",
+      "titleFooter": "Live TV",
+      "playerLabel": "K24 TV (Kenya)",
+      "action": "video:https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
+      "image": "https://i.imgur.com/ce2P9Y4"
+    },
+    {
+      "title": "KTN Home",
+      "titleHeader": "Kenya",
+      "titleFooter": "Live TV",
+      "playerLabel": "KTN Home (Kenya)",
+      "action": "video:https://www.standardmedia.co.ke/ktnhome/live",
+      "image": "https://i.imgur.com/7yzunBK.png"
+    },
+    {
+      "title": "KTN NEWS TV",
+      "titleHeader": "Kenya",
+      "titleFooter": "Live TV",
+      "playerLabel": "KTN NEWS TV (Kenya)",
+      "action": "video:https://www.standardmedia.co.ke/ktnnews/live",
+      "image": "https://i.imgur.com/7yzunBK.png"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Baku Global TV — Free Open-Source Sports &amp; World IPTV</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+<style>
+  :root { --bg:#0b0f17; --card:#141b29; --card2:#1c2638; --accent:#22c55e; --text:#f1f5f9; --muted:#94a3b8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:14px 20px; background:#0f1623; border-bottom:1px solid #1e293b; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  .brand { font-weight:700; font-size:1.15rem; display:flex; align-items:center; gap:10px; }
+  .pill { background:#132a1e; color:#4ade80; border:1px solid #166534; padding:4px 10px; border-radius:999px; font-size:.8rem; }
+  .msx-banner { background:#111c2d; border-bottom:1px solid #1e293b; padding:8px 20px; font-size:.88rem; color:#cbd5e1; }
+  .msx-banner code { background:#0b1220; color:#4ade80; padding:2px 7px; border-radius:5px; font-weight:600; }
+  .controls { padding:12px 20px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .tabs { display:flex; flex-wrap:wrap; gap:6px; flex:1; }
+  button.tab { background:var(--card); color:var(--text); border:1px solid #263248; padding:8px 13px; border-radius:8px; cursor:pointer; font-size:.9rem; }
+  button.tab.active, button.tab:focus { outline:none; background:var(--accent); color:#04120a; border-color:var(--accent); font-weight:700; }
+  #search { background:var(--card); color:var(--text); border:1px solid #263248; padding:9px 13px; border-radius:8px; min-width:220px; font-size:.92rem; }
+  main { display:grid; grid-template-columns:minmax(290px,410px) 1fr; gap:16px; padding:0 20px 24px; height:calc(100vh - 165px); min-height:460px; }
+  @media (max-width:900px) { main { grid-template-columns:1fr; height:auto; } }
+  .list { overflow:auto; display:flex; flex-direction:column; gap:7px; padding-right:4px; }
+  .ch { display:flex; align-items:center; gap:10px; background:var(--card); border:1px solid #1f2a3d; border-radius:10px; padding:9px 12px; cursor:pointer; text-align:left; color:var(--text); width:100%; }
+  .ch:hover, .ch:focus, .ch.playing { outline:none; background:var(--card2); border-color:var(--accent); }
+  .ch img { width:34px; height:34px; object-fit:contain; border-radius:6px; background:#090d14; flex-shrink:0; }
+  .ch .meta { flex:1; min-width:0; }
+  .ch .name { font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ch .sub { font-size:.78rem; color:var(--muted); margin-top:2px; }
+  .fav { background:none; border:none; color:#64748b; font-size:1.15rem; cursor:pointer; padding:4px; }
+  .fav.on { color:#facc15; }
+  .player-wrap { background:#05070c; border:1px solid #1e293b; border-radius:12px; display:flex; flex-direction:column; overflow:hidden; }
+  video { width:100%; flex:1; background:#000; max-height:70vh; }
+  .now { padding:12px 16px; display:flex; justify-content:space-between; align-items:center; gap:10px; border-top:1px solid #1e293b; }
+  .status { font-size:.84rem; color:var(--muted); }
+  .country-bar { display:none; padding:0 20px 10px; gap:8px; align-items:center; }
+  select { background:var(--card); color:var(--text); border:1px solid #263248; padding:7px 12px; border-radius:8px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Baku Global TV <span class="pill" id="updated">Loading...</span></div>
+  <input id="search" type="search" placeholder="Search channel or country..." aria-label="Search channels" />
+</header>
+<div class="msx-banner">
+  Samsung Smart TV (Media Station X): Settings → Start Parameter → Setup → <strong>Lock ON (HTTPS)</strong> → enter <code>agz2806.github.io</code>
+</div>
+<div class="controls">
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-tab="sports">Football &amp; Sports</button>
+    <button class="tab" data-tab="az">Azerbaijan</button>
+    <button class="tab" data-tab="tr">Turkey</button>
+    <button class="tab" data-tab="ru">Russian</button>
+    <button class="tab" data-tab="en">English</button>
+    <button class="tab" data-tab="es">Spanish</button>
+    <button class="tab" data-tab="countries">All Countries</button>
+    <button class="tab" data-tab="favorites">Favorites</button>
+  </div>
+</div>
+<div class="country-bar" id="countryBar">
+  <label for="countrySel">Country:</label>
+  <select id="countrySel"></select>
+</div>
+<main>
+  <div class="list" id="list"></div>
+  <div class="player-wrap">
+    <video id="video" controls autoplay playsinline></video>
+    <div class="now">
+      <div><strong id="nowTitle">Select a channel</strong> <span class="status" id="nowSub"></span></div>
+      <div class="status" id="playerStatus">Ready</div>
+    </div>
+  </div>
+</main>
+<script>
+const TAB_LABELS = ["sports", "az", "tr", "ru", "en", "es", "countries", "favorites"];
+let catalog = { tabs: {}, countries: {} }, currentTab = "sports", currentUrl = "";
+let hls = null, favs = JSON.parse(localStorage.getItem("bgtv_favs") || "[]");
+const elList = document.getElementById("list"), elSearch = document.getElementById("search");
+const elVideo = document.getElementById("video"), elCountryBar = document.getElementById("countryBar");
+const elCountrySel = document.getElementById("countrySel"), elStatus = document.getElementById("playerStatus");
+
+function saveFavs() { localStorage.setItem("bgtv_favs", JSON.stringify(favs)); }
+function isFav(u) { return favs.some(f => f.u === u); }
+function toggleFav(ch, ev) {
+  ev.stopPropagation();
+  favs = isFav(ch.u) ? favs.filter(f => f.u !== ch.u) : [ch, ...favs];
+  saveFavs(); render();
+}
+
+function getItems() {
+  const q = elSearch.value.trim().toLowerCase();
+  let items = [];
+  if (currentTab === "countries") {
+    items = catalog.countries[elCountrySel.value] || [];
+  } else if (currentTab === "favorites") {
+    items = favs;
+  } else {
+    items = catalog.tabs[currentTab] || [];
+  }
+  if (!q) return items;
+  const pool = currentTab === "favorites" ? favs : Object.values(catalog.tabs).flat().concat(Object.values(catalog.countries).flat());
+  const seen = new Set();
+  return pool.filter(c => {
+    if (seen.has(c.u)) return false;
+    seen.add(c.u);
+    return (c.t + " " + c.c + " " + c.g).toLowerCase().includes(q);
+  }).slice(0, 150);
+}
+
+function playChannel(ch) {
+  currentUrl = ch.u;
+  document.getElementById("nowTitle").textContent = ch.t;
+  document.getElementById("nowSub").textContent = `• ${ch.c} (${ch.g || "Live"})`;
+  elStatus.textContent = "Connecting...";
+  if (hls) { hls.destroy(); hls = null; }
+  if (Hls.isSupported()) {
+    hls = new Hls({ lowLatencyMode: true });
+    hls.loadSource(ch.u);
+    hls.attachMedia(elVideo);
+    hls.on(Hls.Events.MANIFEST_PARSED, () => { elStatus.textContent = "Playing"; elVideo.play().catch(() => {}); });
+    hls.on(Hls.Events.ERROR, (_, d) => {
+      if (d.fatal) elStatus.textContent = "Browser blocked or stream offline (use Media Station X on Samsung TV)";
+    });
+  } else if (elVideo.canPlayType("application/vnd.apple.mpegurl")) {
+    elVideo.src = ch.u;
+    elVideo.play().catch(() => {});
+    elStatus.textContent = "Playing";
+  }
+  render();
+}
+
+function render() {
+  elCountryBar.style.display = currentTab === "countries" ? "flex" : "none";
+  const items = getItems();
+  elList.innerHTML = "";
+  if (!items.length) { elList.innerHTML = '<div class="status" style="padding:12px">No channels match.</div>'; return; }
+  for (const ch of items) {
+    const row = document.createElement("div");
+    row.className = "ch" + (ch.u === currentUrl ? " playing" : "");
+    row.tabIndex = 0;
+    row.onclick = () => playChannel(ch);
+    row.onkeydown = (e) => { if (e.key === "Enter") playChannel(ch); };
+    if (ch.i) {
+      const img = document.createElement("img"); img.src = ch.i; img.alt = ""; img.loading = "lazy";
+      img.onerror = () => img.remove(); row.appendChild(img);
+    }
+    const meta = document.createElement("div"); meta.className = "meta";
+    meta.innerHTML = `<div class="name"></div><div class="sub"></div>`;
+    meta.querySelector(".name").textContent = ch.t;
+    meta.querySelector(".sub").textContent = `${ch.c}${ch.g ? " • " + ch.g : ""}${ch.v ? " • LIVE" : ""}`;
+    const star = document.createElement("button");
+    star.className = "fav" + (isFav(ch.u) ? " on" : "");
+    star.textContent = isFav(ch.u) ? "★" : "☆";
+    star.title = "Favorite";
+    star.onclick = (ev) => toggleFav(ch, ev);
+    row.append(meta, star);
+    elList.appendChild(row);
+  }
+}
+
+document.querySelectorAll("button.tab").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll("button.tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentTab = btn.dataset.tab;
+    render();
+  };
+});
+elSearch.oninput = render;
+elCountrySel.onchange = render;
+document.addEventListener("keydown", (e) => {
+  if (document.activeElement === elSearch) return;
+  const rows = [...document.querySelectorAll(".ch")];
+  const idx = rows.indexOf(document.activeElement);
+  if (e.key === "ArrowDown" && rows.length) { e.preventDefault(); rows[Math.min(idx + 1, rows.length - 1)].focus(); }
+  if (e.key === "ArrowUp" && rows.length) { e.preventDefault(); rows[Math.max(idx - 1, 0)].focus(); }
+});
+
+fetch("./data/catalog.json").then(r => r.json()).then(data => {
+  catalog = data;
+  document.getElementById("updated").textContent = `Updated ${data.updated || ""}`;
+  Object.keys(data.countries || {}).forEach(c => {
+    const opt = document.createElement("option");
+    opt.value = c; opt.textContent = `${c} (${data.countries[c].length})`;
+    elCountrySel.appendChild(opt);
+  });
+  render();
+});
+</script>
+</body>
+</html>

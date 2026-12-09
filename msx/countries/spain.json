@@ -1,0 +1,1621 @@
+{
+  "type": "list",
+  "headline": "Spain (200)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "FIFA+ Spain (720p)",
+      "titleHeader": "{txt:msx-green:LIVE} • Spain",
+      "titleFooter": "Sports",
+      "playerLabel": "FIFA+ Spain (720p) (Spain)",
+      "action": "video:https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png"
+    },
+    {
+      "title": "Red Bull TV ES (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • Spain",
+      "titleFooter": "Outdoor;Sports",
+      "playerLabel": "Red Bull TV ES (1080p) (Spain)",
+      "action": "video:https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8",
+      "image": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png"
+    },
+    {
+      "title": "Esport3 Originals (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • Spain",
+      "titleFooter": "Public;Sports",
+      "playerLabel": "Esport3 Originals (1080p) (Spain)",
+      "action": "video:https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png"
+    },
+    {
+      "title": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Real Madrid TV (1080p)",
+      "titleHeader": "{txt:msx-green:LIVE} • Spain",
+      "titleFooter": "Sports",
+      "playerLabel": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Real Madrid TV (1080p) (Spain)",
+      "action": "video:http://90.163.85.113:8093/stream/26/index.m3u8",
+      "image": "https://i.imgur.com/5pMo7dL.png"
+    },
+    {
+      "title": "Real Madrid TV English",
+      "titleHeader": "{txt:msx-green:LIVE} • Spain",
+      "titleFooter": "Sports",
+      "playerLabel": "Real Madrid TV English (Spain)",
+      "action": "video:http://88.212.15.50/live/real_madrid_tv/index.m3u8",
+      "image": "https://i.imgur.com/5pMo7dL.png"
+    },
+    {
+      "title": "24h",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "24h (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
+      "image": "https://i.imgur.com/ZKR2jKr.png"
+    },
+    {
+      "title": "3/24",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "3/24 (Spain)",
+      "action": "video:https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/3-24-es.png"
+    },
+    {
+      "title": "7 Región de Murcia",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "7 Región de Murcia (Spain)",
+      "action": "video:https://rtv-murcia-live.globalmest.com/principal/smil:principal.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/La_7_logo.svg/120px-La_7_logo.svg.png"
+    },
+    {
+      "title": "Aragón TV",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Aragón TV (Spain)",
+      "action": "video:https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8",
+      "image": "https://i.imgur.com/8H3Q07b.png"
+    },
+    {
+      "title": "Boing",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Boing (Spain)",
+      "action": "video:https://mdslivehls-i.akamaihd.net/hls/live/571647/boing/bitrate_1.m3u8",
+      "image": "https://i.imgur.com/nUYuCAP.png"
+    },
+    {
+      "title": "BOM Cine",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "BOM Cine (Spain)",
+      "action": "video:https://tsw.streamingwebtv24.it:1936/inteccdn3/inteccdn3/playlist.m3u8",
+      "image": "https://i.imgur.com/cqhofMU.png"
+    },
+    {
+      "title": "Bon Dia",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Bon Dia (Spain)",
+      "action": "video:https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Logo_Bon_Dia_TV.png"
+    },
+    {
+      "title": "Canal 4 Tenerife",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Canal 4 Tenerife (Spain)",
+      "action": "video:https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8",
+      "image": "https://i.imgur.com/Egymir4.png"
+    },
+    {
+      "title": "Canal Extremadura",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Canal Extremadura (Spain)",
+      "action": "video:https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8",
+      "image": "https://i.imgur.com/xBeywIA.png"
+    },
+    {
+      "title": "Canal Sur Andalucía",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Canal Sur Andalucía (Spain)",
+      "action": "video:https://d4oe4cnrgi9c9.cloudfront.net/master.m3u8",
+      "image": "https://i.imgur.com/WcVOXPr.png"
+    },
+    {
+      "title": "clan",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "clan (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8",
+      "image": "https://i.imgur.com/38xIfQ3.png"
+    },
+    {
+      "title": "Cuatro",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Cuatro (Spain)",
+      "action": "video:https://livehlsdai-i.akamaihd.net/hls/live/571643/cuatro/bitrate_1.m3u8",
+      "image": "https://i.imgur.com/zROxNap.png"
+    },
+    {
+      "title": "El País",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "El País (Spain)",
+      "action": "video:https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8",
+      "image": "https://graph.facebook.com/elpais/picture?width=200&height=200"
+    },
+    {
+      "title": "ETB1",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "ETB1 (Spain)",
+      "action": "video:https://multimedia.eitb.eus/live-content/etb1hd-hls/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/ETB1_2022_logo.svg/500px-ETB1_2022_logo.svg.png"
+    },
+    {
+      "title": "ETB2",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "ETB2 (Spain)",
+      "action": "video:https://multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/ETB2_2022_logo.svg/500px-ETB2_2022_logo.svg.png"
+    },
+    {
+      "title": "euronews",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "euronews (Spain)",
+      "action": "video:https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/international/euro-news-int.png"
+    },
+    {
+      "title": "FDF",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "FDF (Spain)",
+      "action": "video:https://mdslivehls-i.akamaihd.net/hls/live/571650/fdf/bitrate_1.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/fdf-es.png"
+    },
+    {
+      "title": "La 1",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "La 1 (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
+      "image": "https://i.imgur.com/NbesiPn.png"
+    },
+    {
+      "title": "La 1 (Canarias)",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "La 1 (Canarias) (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_dvr.m3u8",
+      "image": "https://i.imgur.com/NbesiPn.png"
+    },
+    {
+      "title": "La 1 (Catalunya)",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "La 1 (Catalunya) (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8",
+      "image": "https://i.imgur.com/NbesiPn.png"
+    },
+    {
+      "title": "La 2",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "La 2 (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
+      "image": "https://i.imgur.com/DmuTwDw.png"
+    },
+    {
+      "title": "La 2 (Canarias)",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "La 2 (Canarias) (Spain)",
+      "action": "video:https://ztnr.rtve.es/ztnr/5468585.m3u8",
+      "image": "https://i.imgur.com/DmuTwDw.png"
+    },
+    {
+      "title": "La 2 (Catalunya)",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "La 2 (Catalunya) (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8",
+      "image": "https://i.imgur.com/DmuTwDw.png"
+    },
+    {
+      "title": "La 8 Mediterráneo",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "La 8 Mediterráneo (Spain)",
+      "action": "video:https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8",
+      "image": "https://graph.facebook.com/la8mediterraneo/picture?width=200&height=200"
+    },
+    {
+      "title": "La Otra",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "La Otra (Spain)",
+      "action": "video:https://laotra-1-23-secure2.akamaized.net/master.m3u8",
+      "image": "https://i.imgur.com/W1UZyXH.png"
+    },
+    {
+      "title": "Negocios",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Negocios (Spain)",
+      "action": "video:https://streaming013.gestec-video.com/hls/negociostv.m3u8",
+      "image": "https://pbs.twimg.com/profile_images/1321367703731523584/bNMmbetI_200x200.jpg"
+    },
+    {
+      "title": "Paramount Network",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Paramount Network (Spain)",
+      "action": "video:https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/500px-Paramount_Network.svg.png"
+    },
+    {
+      "title": "RNE para todos",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "RNE para todos (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8",
+      "image": "https://graph.facebook.com/radionacionalrne/picture?width=200&height=200"
+    },
+    {
+      "title": "Squirrel",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Squirrel (Spain)",
+      "action": "video:https://tsw.streamingwebtv24.it:1936/inteccdn1/inteccdn1/playlist.m3u8",
+      "image": "https://i.imgur.com/urF0kYA.png"
+    },
+    {
+      "title": "tdp",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "tdp (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+      "image": "https://i.imgur.com/HliegRJ.png"
+    },
+    {
+      "title": "Telecinco",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Telecinco (Spain)",
+      "action": "video:https://livehlsdai-i.akamaihd.net/hls/live/571640/telecinco/bitrate_1.m3u8",
+      "image": "https://i.imgur.com/JECsKdk.png"
+    },
+    {
+      "title": "Telemadrid",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Telemadrid (Spain)",
+      "action": "video:https://telemadrid-23-secure2.akamaized.net/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/500px-TeleMadrid.svg.png"
+    },
+    {
+      "title": "Televisión Canaria",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Televisión Canaria (Spain)",
+      "action": "video:https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/68LNS8e.png"
+    },
+    {
+      "title": "TVE Internacional Europe-Asia",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "TVE Internacional Europe-Asia (Spain)",
+      "action": "video:https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8",
+      "image": "https://i.imgur.com/ow1HArj.png"
+    },
+    {
+      "title": "À Punt TV",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "À Punt TV (Spain)",
+      "action": "video:https://bcovlive-a.akamaihd.net/8499d938ef904e39b58a4adec2ddeada/eu-west-1/6057955885001/playlist_dvr.m3u8",
+      "image": "https://i.imgur.com/M88LoNl.png"
+    },
+    {
+      "title": "Be Mad",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Be Mad (Spain)",
+      "action": "video:https://directos.bemad.es/orilinear02/live/linear02/main/main.isml/main-audio_spa=128000-video=1500000.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Be_Mad_TV.svg/500px-Be_Mad_TV.svg.png"
+    },
+    {
+      "title": "Divinity",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Divinity (Spain)",
+      "action": "video:https://directos.divinity.es/orilinear04/live/linear04/main/main.isml/main-audio_spa=128000-video=1500000.m3u8",
+      "image": "https://i.imgur.com/o7fvEr6.png"
+    },
+    {
+      "title": "El 33",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "El 33 (Spain)",
+      "action": "video:https://directes-tv-cat.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/el-33-es.png"
+    },
+    {
+      "title": "Energy",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Energy (Spain)",
+      "action": "video:https://directos.energytv.es/orilinear03/live/linear03/main/main.isml/main-audio_spa=128000-video=1500000.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/energy-es.png"
+    },
+    {
+      "title": "Esport3",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Esport3 (Spain)",
+      "action": "video:https://directes-tv-es.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/1280px-Esport3.svg.png"
+    },
+    {
+      "title": "SX3",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "SX3 (Spain)",
+      "action": "video:https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SX3_logo.svg/1920px-SX3_logo.svg.png"
+    },
+    {
+      "title": "TV3Cat",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV3Cat (Spain)",
+      "action": "video:https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/500px-TV3CAT.svg.png"
+    },
+    {
+      "title": "Antena 3",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Antena 3 (Spain)",
+      "action": "video:http://177.10.184.193:8000/play/a06a/index.m3u8",
+      "image": "https://i.imgur.com/j3SP4BS.png"
+    },
+    {
+      "title": "Atreseries",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Atreseries (Spain)",
+      "action": "video:http://181.78.109.48:8000/play/a00l/index.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/atreseries-es.png"
+    },
+    {
+      "title": "La Sexta",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "La Sexta (Spain)",
+      "action": "video:http://a3live-lh.akamaihd.net/i/lasexta_1@35272/master.m3u8",
+      "image": "https://i.imgur.com/b59MxgM.png"
+    },
+    {
+      "title": "Mega",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Mega (Spain)",
+      "action": "video:http://a3live-lh.akamaihd.net/i/mghds/geomega_1@328914/master.m3u8",
+      "image": "https://i.imgur.com/Udrt2eK.png"
+    },
+    {
+      "title": "Neox",
+      "titleHeader": "Spain",
+      "titleFooter": "Live TV",
+      "playerLabel": "Neox (Spain)",
+      "action": "video:http://a3live-lh.akamaihd.net/i/nxhds/geoneox_1@35261/master.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/neox-es.png"
+    },
+    {
+      "title": "24 Horas Catalunya (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "News;Public",
+      "playerLabel": "24 Horas Catalunya (720p) (Spain)",
+      "action": "video:https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8",
+      "image": "https://i.ibb.co/21sXZ3GT/24h.png"
+    },
+    {
+      "title": "28 kanala",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "28 kanala (Spain)",
+      "action": "video:https://streaming.28kanala.eus/hls/z.m3u8",
+      "image": "https://i.imgur.com/DyvK28q.png"
+    },
+    {
+      "title": "3Cat Cameres del temps (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Public;Weather",
+      "playerLabel": "3Cat Cameres del temps (1080p) (Spain)",
+      "action": "video:https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8",
+      "image": "https://i.imgur.com/zXy2kbe.png"
+    },
+    {
+      "title": "3Cat Plats bruts (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Classic;Comedy;Public;Series",
+      "playerLabel": "3Cat Plats bruts (1080p) (Spain)",
+      "action": "video:https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8",
+      "image": "https://i.imgur.com/49ZENis.png"
+    },
+    {
+      "title": "7TV",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "7TV (Spain)",
+      "action": "video:https://especial7tv.gestec-video.com/hls/regional.m3u8",
+      "image": "https://i.imgur.com/rnzMR9R.png"
+    },
+    {
+      "title": "7TV Cordoba",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "7TV Cordoba (Spain)",
+      "action": "video:https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8",
+      "image": "https://i.imgur.com/rnzMR9R.png"
+    },
+    {
+      "title": "7TV Jaen",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "7TV Jaen (Spain)",
+      "action": "video:https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8",
+      "image": "https://i.imgur.com/rnzMR9R.png"
+    },
+    {
+      "title": "7TV Jerez",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "7TV Jerez (Spain)",
+      "action": "video:https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8",
+      "image": "https://i.imgur.com/rnzMR9R.png"
+    },
+    {
+      "title": "7TV Malaga",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "7TV Malaga (Spain)",
+      "action": "video:https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8",
+      "image": "https://i.imgur.com/rnzMR9R.png"
+    },
+    {
+      "title": "7TV Sevilla",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "7TV Sevilla (Spain)",
+      "action": "video:https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8",
+      "image": "https://i.imgur.com/rnzMR9R.png"
+    },
+    {
+      "title": "8 La Marina TV (576p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "8 La Marina TV (576p) (Spain)",
+      "action": "video:https://streaming005.gestec-video.com/hls/canal24.m3u8",
+      "image": "https://i.imgur.com/BTJvvBK.png"
+    },
+    {
+      "title": "A Nove TV",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "A Nove TV (Spain)",
+      "action": "video:https://cloud.streamingconnect.tv/hls/anove/anove.m3u8",
+      "image": "https://i.ibb.co/JKpTCwP/LOGO-TV-SOMBRA.png"
+    },
+    {
+      "title": "A Punt (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General;Public",
+      "playerLabel": "A Punt (720p) (Spain)",
+      "action": "video:https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Logotip_d%27%C3%80_Punt_%282017-%29.svg/960px-Logotip_d%27%C3%80_Punt_%282017-%29.svg.png"
+    },
+    {
+      "title": "Activa TV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Music",
+      "playerLabel": "Activa TV (720p) (Spain)",
+      "action": "video:https://streamtv.mediasector.es/hls/activatv/index.m3u8",
+      "image": "https://i.imgur.com/VCUZKiw.png"
+    },
+    {
+      "title": "Actualidad 360",
+      "titleHeader": "Spain",
+      "titleFooter": "News",
+      "playerLabel": "Actualidad 360 (Spain)",
+      "action": "video:https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8",
+      "image": "https://i.imgur.com/3YeTu0n.png"
+    },
+    {
+      "title": "Afortunadas TV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Afortunadas TV (720p) (Spain)",
+      "action": "video:https://cloudvideo.servers10.com:8081/8108/index.m3u8",
+      "image": "https://i.imgur.com/geVZYUA.png"
+    },
+    {
+      "title": "Ahora TV (Spain)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Ahora TV (Spain) (Spain)",
+      "action": "video:https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8",
+      "image": "https://i.imgur.com/pJjzVb2.png"
+    },
+    {
+      "title": "Almeria 24h TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "News",
+      "playerLabel": "Almeria 24h TV (1080p) (Spain)",
+      "action": "video:https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8",
+      "image": "https://i.imgur.com/GFjWtrV.png"
+    },
+    {
+      "title": "Ana y los 7",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "Ana y los 7 (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8",
+      "image": "https://i.imgur.com/X5g6gXS.png"
+    },
+    {
+      "title": "Andromeda",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "Andromeda (Spain)",
+      "action": "video:https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8",
+      "image": "https://i.imgur.com/6ot2lmd.png"
+    },
+    {
+      "title": "Angel TV Spanish (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Religious",
+      "playerLabel": "Angel TV Spanish (720p) (Spain)",
+      "action": "video:https://janya-digimix.akamaized.net/vglive-sk-351398/spanish/ngrp:angelspanish_all/playlist.m3u8",
+      "image": "https://i.imgur.com/qKLEGU7.png"
+    },
+    {
+      "title": "Anime Vision (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Animation",
+      "playerLabel": "Anime Vision (1080p) (Spain)",
+      "action": "video:https://d1ujfw1zyymzyd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a6fukwkbxmex8/live/fast-channel-animevision-64527ec0/fast-channel-animevision-64527ec0.m3u8",
+      "image": "https://i.imgur.com/pUpKznl.png"
+    },
+    {
+      "title": "Anime Vision Classics (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Animation",
+      "playerLabel": "Anime Vision Classics (1080p) (Spain)",
+      "action": "video:https://d82pyvmcw2kdc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-swfivzrzwamaq/live/fast-channel-animevisionclassics-efc8dc6d/fast-channel-animevisionclassics-efc8dc6d.m3u8",
+      "image": "https://i.imgur.com/mTaiEE1.png"
+    },
+    {
+      "title": "Arabi TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Arabi TV (1080p) (Spain)",
+      "action": "video:https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8",
+      "image": "https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png"
+    },
+    {
+      "title": "Archivos Forenses",
+      "titleHeader": "Spain",
+      "titleFooter": "Documentary",
+      "playerLabel": "Archivos Forenses (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8",
+      "image": "https://i.imgur.com/Pxrl9Ug.png"
+    },
+    {
+      "title": "Atlantico Television (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "News",
+      "playerLabel": "Atlantico Television (1080p) (Spain)",
+      "action": "video:https://live.atlanticotelevision.com/hls/hi/index.m3u8",
+      "image": "https://i.imgur.com/JB5QkAw.png"
+    },
+    {
+      "title": "AXN White (United States) (576i)",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "AXN White (United States) (576i) (Spain)",
+      "action": "video:https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8",
+      "image": "https://i.imgur.com/47IKxmt.png"
+    },
+    {
+      "title": "BBC Drama (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "BBC Drama (1080p) (Spain)",
+      "action": "video:https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8",
+      "image": "https://i.imgur.com/HctHhLL.png"
+    },
+    {
+      "title": "BCN Gospel TV HD (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "BCN Gospel TV HD (720p) (Spain)",
+      "action": "video:https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8",
+      "image": "https://bcngospelchannel.com/wp-content/uploads/2025/09/bcn-gospel-channer-favicon.png"
+    },
+    {
+      "title": "Beteve (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Beteve (1080p) (Spain)",
+      "action": "video:https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png"
+    },
+    {
+      "title": "Bob Esponja (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Kids",
+      "playerLabel": "Bob Esponja (720p) (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8",
+      "image": "https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png"
+    },
+    {
+      "title": "BTL TV (Netherlands) (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Religious",
+      "playerLabel": "BTL TV (Netherlands) (1080p) (Spain)",
+      "action": "video:https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
+      "image": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo"
+    },
+    {
+      "title": "BurrianaTeVe (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "BurrianaTeVe (1080p) (Spain)",
+      "action": "video:https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8",
+      "image": "https://i.imgur.com/G3nIGHh.png"
+    },
+    {
+      "title": "Canal 25 TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Canal 25 TV (1080p) (Spain)",
+      "action": "video:https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8",
+      "image": "https://i.imgur.com/p6YA5k0.png"
+    },
+    {
+      "title": "Canal 33 Madrid (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Canal 33 Madrid (720p) (Spain)",
+      "action": "video:https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg"
+    },
+    {
+      "title": "Canal 45 (576p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Canal 45 (576p) (Spain)",
+      "action": "video:https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8",
+      "image": "https://i.imgur.com/yEfSnGt.png"
+    },
+    {
+      "title": "Canal 7 TeleValencia (576p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Canal 7 TeleValencia (576p) (Spain)",
+      "action": "video:https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
+      "image": "https://i.imgur.com/ILfXDRs.png"
+    },
+    {
+      "title": "Canal Coin TV",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Canal Coin TV (Spain)",
+      "action": "video:https://canalcoin.garjim.es/hls/directo.m3u8",
+      "image": "https://i.imgur.com/3QPJIpa.png"
+    },
+    {
+      "title": "Canal Diocesano (576p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Canal Diocesano (576p) (Spain)",
+      "action": "video:https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8",
+      "image": "https://i.imgur.com/uWhVKL3.png"
+    },
+    {
+      "title": "Canal Luz Television (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Canal Luz Television (720p) (Spain)",
+      "action": "video:https://5f71743aa95e4.streamlock.net:1936/CanalLuz/enDirecto/playlist.m3u8",
+      "image": "https://i.imgur.com/H3JzQ1G.jpg"
+    },
+    {
+      "title": "Canal Sur 2 (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General;Public",
+      "playerLabel": "Canal Sur 2 (720p) (Spain)",
+      "action": "video:https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Canal_Sur_2_-_2017_logo.png/500px-Canal_Sur_2_-_2017_logo.png"
+    },
+    {
+      "title": "Canal Sur Andalucia (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General;Public",
+      "playerLabel": "Canal Sur Andalucia (1080p) (Spain)",
+      "action": "video:https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8",
+      "image": "https://i.imgur.com/lznnA4v.png"
+    },
+    {
+      "title": "Canal Sur Noticias",
+      "titleHeader": "Spain",
+      "titleFooter": "News;Public",
+      "playerLabel": "Canal Sur Noticias (Spain)",
+      "action": "video:https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/A3JscwS.png"
+    },
+    {
+      "title": "Canal Taronja Anoia (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Canal Taronja Anoia (1080p) (Spain)",
+      "action": "video:https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8",
+      "image": "https://i.imgur.com/RP8VcqZ.png"
+    },
+    {
+      "title": "CanalCosta (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "CanalCosta (1080p) (Spain)",
+      "action": "video:https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8",
+      "image": "https://i.imgur.com/ap4FmYb.png"
+    },
+    {
+      "title": "Cine Friki (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "Cine Friki (1080p) (Spain)",
+      "action": "video:https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
+      "image": "https://i.imgur.com/b3Ospym.png"
+    },
+    {
+      "title": "Cine Western (Spain) (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "Cine Western (Spain) (1080p) (Spain)",
+      "action": "video:https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8",
+      "image": "https://i.imgur.com/2UROzSc.png"
+    },
+    {
+      "title": "Ciudades del Ocio TV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "Ciudades del Ocio TV (720p) (Spain)",
+      "action": "video:https://cloudvideo.servers10.com:8081/8024/index.m3u8",
+      "image": "https://i.imgur.com/CTQgqsM.png"
+    },
+    {
+      "title": "CMM TV HD (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General;Public",
+      "playerLabel": "CMM TV HD (1080p) (Spain)",
+      "action": "video:https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/CMMedia.svg/960px-CMMedia.svg.png"
+    },
+    {
+      "title": "Comedia a lo bestia de Pluto TV",
+      "titleHeader": "Spain",
+      "titleFooter": "Comedy",
+      "playerLabel": "Comedia a lo bestia de Pluto TV (Spain)",
+      "action": "video:https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8",
+      "image": "https://images.pluto.tv/channels/68de3db35fc0afe85de0b843/colorLogoPNG_1759402494389.png"
+    },
+    {
+      "title": "Condavision (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Culture",
+      "playerLabel": "Condavision (1080p) (Spain)",
+      "action": "video:https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8",
+      "image": "https://i.imgur.com/dlrazec.png"
+    },
+    {
+      "title": "Crimen & Historia (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Documentary",
+      "playerLabel": "Crimen & Historia (720p) (Spain)",
+      "action": "video:https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8",
+      "image": "https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png"
+    },
+    {
+      "title": "Curro Jimenez",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "Curro Jimenez (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8",
+      "image": "https://i.imgur.com/e3biTY5.png"
+    },
+    {
+      "title": "Dejate de Historias TV",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "Dejate de Historias TV (Spain)",
+      "action": "video:https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8",
+      "image": "https://i.imgur.com/Vortgm7.png"
+    },
+    {
+      "title": "Detective Conan",
+      "titleHeader": "Spain",
+      "titleFooter": "Animation;Kids",
+      "playerLabel": "Detective Conan (Spain)",
+      "action": "video:https://jmp2.uk/plu-629a066860ef810008267b70.m3u8",
+      "image": "https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512"
+    },
+    {
+      "title": "Diez TV Las Villas (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Diez TV Las Villas (1080p) (Spain)",
+      "action": "video:https://streaming.cloud.innovasur.es/mmj2/index.m3u8",
+      "image": "https://i.imgur.com/QTA40lP.png"
+    },
+    {
+      "title": "Diez TV Ubeda (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Diez TV Ubeda (1080p) (Spain)",
+      "action": "video:https://streaming.cloud.innovasur.es/mmj/index.m3u8",
+      "image": "https://i.imgur.com/o2a7s4W.png"
+    },
+    {
+      "title": "Distrito TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Distrito TV (1080p) (Spain)",
+      "action": "video:https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8",
+      "image": "https://i.imgur.com/AqGIoIt.png"
+    },
+    {
+      "title": "Durangaldeko Telebista (576p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Durangaldeko Telebista (576p) (Spain)",
+      "action": "video:https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8",
+      "image": "https://i.imgur.com/qdlW6cg.png"
+    },
+    {
+      "title": "El Comisario",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "El Comisario (Spain)",
+      "action": "video:https://jmp2.uk/plu-60c343007bcabe0007242aa6.m3u8",
+      "image": "https://i.imgur.com/XYt8utn.png"
+    },
+    {
+      "title": "El encantador de perros",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "El encantador de perros (Spain)",
+      "action": "video:https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8",
+      "image": "https://i.imgur.com/hYqjQ1n.png"
+    },
+    {
+      "title": "El Mueble (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Lifestyle",
+      "playerLabel": "El Mueble (720p) (Spain)",
+      "action": "video:https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8",
+      "image": "https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599-98a28f7b94ba/Logo_ElMueble_1500x1000_AllWhite_-_Belen_Bruno.png"
+    },
+    {
+      "title": "El Toro TV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "El Toro TV (720p) (Spain)",
+      "action": "video:https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png"
+    },
+    {
+      "title": "Elche 7 TV (576p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Elche 7 TV (576p) (Spain)",
+      "action": "video:https://elche7tv.gestec-video.com/hls/canal2.m3u8",
+      "image": "https://i.imgur.com/tjI0dLx.png"
+    },
+    {
+      "title": "Empenos a lo bestia",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "Empenos a lo bestia (Spain)",
+      "action": "video:https://jmp2.uk/plu-60218baa464ef900073168c1.m3u8",
+      "image": "https://i.imgur.com/EOttSdW.png"
+    },
+    {
+      "title": "Emporda TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Emporda TV (1080p) (Spain)",
+      "action": "video:https://video3.lhdserver.es/empordatv2/live.m3u8",
+      "image": "https://i.imgur.com/jc0lUbX.png"
+    },
+    {
+      "title": "En el punto de mira",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "En el punto de mira (Spain)",
+      "action": "video:https://jmp2.uk/plu-61922be835f3910007fc58f6.m3u8",
+      "image": "https://i.imgur.com/E9grXd9.png"
+    },
+    {
+      "title": "Estepona Television (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Estepona Television (720p) (Spain)",
+      "action": "video:https://cloudvideo.servers10.com:8081/8022/index.m3u8",
+      "image": "https://i.imgur.com/rMAB720.png"
+    },
+    {
+      "title": "ETB Events 1 (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General;Public",
+      "playerLabel": "ETB Events 1 (1080p) (Spain)",
+      "action": "video:https://cdn1.etbon.eus/oc1/index.m3u8",
+      "image": "https://i.imgur.com/bVUEmx9.png"
+    },
+    {
+      "title": "ETB1 On (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Public",
+      "playerLabel": "ETB1 On (1080p) (Spain)",
+      "action": "video:https://cdn1.etbon.eus/etb1on/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Logo_ETB1_On_2026.svg"
+    },
+    {
+      "title": "ETB2 On (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "ETB2 On (1080p) (Spain)",
+      "action": "video:https://cdn1.etbon.eus/etb2on/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_ETB2_On_2026.svg"
+    },
+    {
+      "title": "EWTN Espana (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Religious",
+      "playerLabel": "EWTN Espana (1080p) (Spain)",
+      "action": "video:https://1211313014.rsc.cdn77.org/1211313014/index.m3u8",
+      "image": "https://i.imgur.com/KvpMbkd.png"
+    },
+    {
+      "title": "Fuengirola TV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Fuengirola TV (720p) (Spain)",
+      "action": "video:https://streaming004.gestec-video.com/hls/FTV.m3u8",
+      "image": "https://i.ibb.co/D9LGcNf/Patalla-streaming.png"
+    },
+    {
+      "title": "Fuerteventura TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Fuerteventura TV (1080p) (Spain)",
+      "action": "video:https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8",
+      "image": "https://i.ibb.co/MpvjCzC/Fuerteventura-tv-service-webtv-488969d1-1.png"
+    },
+    {
+      "title": "Galicia TV Europa (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General;Public",
+      "playerLabel": "Galicia TV Europa (720p) (Spain)",
+      "action": "video:https://crtvg-europa.flumotion.cloud/playlist.m3u8",
+      "image": "https://i.imgur.com/dvkzH8n.png"
+    },
+    {
+      "title": "Goiena Eus (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Goiena Eus (720p) (Spain)",
+      "action": "video:https://zuzenean.goienamedia.eus/goiena-telebista.m3u8",
+      "image": "https://i.imgur.com/eaLIJzK.png"
+    },
+    {
+      "title": "Goierri Irrati Telebista",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Goierri Irrati Telebista (Spain)",
+      "action": "video:https://streaming.gitb.eus/hls/z.m3u8",
+      "image": "https://i.imgur.com/AHOYcAq.png"
+    },
+    {
+      "title": "Hamaika Telebista (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Culture",
+      "playerLabel": "Hamaika Telebista (1080p) (Spain)",
+      "action": "video:https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8",
+      "image": "https://i.imgur.com/HR3G3Ie.png"
+    },
+    {
+      "title": "Historia (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "Historia (1080p) (Spain)",
+      "action": "video:https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8",
+      "image": "https://i.imgur.com/VUy8xIG.png"
+    },
+    {
+      "title": "Historia Y Vida (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Documentary",
+      "playerLabel": "Historia Y Vida (720p) (Spain)",
+      "action": "video:https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8",
+      "image": "https://i.imgur.com/56ZtCA1.png"
+    },
+    {
+      "title": "Huelva Conecta TV",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Huelva Conecta TV (Spain)",
+      "action": "video:https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8",
+      "image": "https://huelvaconecta.com/wp-content/uploads/2026/09/cropped-logoweb200x200.png"
+    },
+    {
+      "title": "Interalmeria TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Interalmeria TV (1080p) (Spain)",
+      "action": "video:https://interalmeria.tv/directo/live.m3u8",
+      "image": "https://i.imgur.com/ulSkAjZ.png"
+    },
+    {
+      "title": "La Rosa de Guadalupe (360p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "La Rosa de Guadalupe (360p) (Spain)",
+      "action": "video:https://app.viloud.tv/hls/channel/9c88161fe675b59d4b008c776f033960.m3u8",
+      "image": "https://i.imgur.com/tK9zOgo.png"
+    },
+    {
+      "title": "La Septima (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "La Septima (1080p) (Spain)",
+      "action": "video:https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd",
+      "image": "https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649"
+    },
+    {
+      "title": "Lancelot TV (404p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Lancelot TV (404p) (Spain)",
+      "action": "video:https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8",
+      "image": "https://i.imgur.com/RlzVIJP.png"
+    },
+    {
+      "title": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Undefined\",Vision 6 TV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Undefined\",Vision 6 TV (720p) (Spain)",
+      "action": "video:https://streaming.proceso.info:8888/vision6-web/stream.m3u8",
+      "image": "https://i.imgur.com/TB1wMQ7.jpg"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",etv (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",etv (1080p) (Spain)",
+      "action": "video:https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/Waf1SOq.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Lleida Televisio (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Lleida Televisio (1080p) (Spain)",
+      "action": "video:https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR=",
+      "image": "https://i.imgur.com/xWY2568.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Mataro Televisio (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Mataro Televisio (1080p) (Spain)",
+      "action": "video:https://liveingesta318.cdnmedia.tv/m1tvlive/smil:live.smil/playlist.m3u8?DVR=",
+      "image": "https://i.imgur.com/FTGbu8A.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Penedes Televisio (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Penedes Televisio (1080p) (Spain)",
+      "action": "video:https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u8?DVR=",
+      "image": "https://i.imgur.com/mNuv3OL.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Tele 7 (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Tele 7 (720p) (Spain)",
+      "action": "video:https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8",
+      "image": "https://i.imgur.com/JcuV9ZE.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",TeleBilbao (384p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",TeleBilbao (384p) (Spain)",
+      "action": "video:https://tbilbo.dyndns.org/hls/stream.m3u8",
+      "image": "https://i.imgur.com/x2HmBq1.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",TV Sabadell-Valles (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",TV Sabadell-Valles (1080p) (Spain)",
+      "action": "video:https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8",
+      "image": "https://i.imgur.com/fSTsGbG.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"News\",BDN (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "News",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"News\",BDN (1080p) (Spain)",
+      "action": "video:https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/ktasO33.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",Canal Terrassa (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",Canal Terrassa (1080p) (Spain)",
+      "action": "video:https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8",
+      "image": "https://i.imgur.com/5fc5ZyI.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",RTVC Cardedeu (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",RTVC Cardedeu (1080p) (Spain)",
+      "action": "video:https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/rrCJyza.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",TV Costa Brava (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",TV Costa Brava (1080p) (Spain)",
+      "action": "video:https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/i6EnVZa.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",TV L'Hospitalet (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",TV L'Hospitalet (1080p) (Spain)",
+      "action": "video:https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR=",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Logotip_TV_L%27H.svg/960px-Logotip_TV_L%27H.svg.png"
+    },
+    {
+      "title": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",VOTV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Undefined\",VOTV (1080p) (Spain)",
+      "action": "video:https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8",
+      "image": "https://i.imgur.com/1g2Z64L.png"
+    },
+    {
+      "title": "LiraTV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Music",
+      "playerLabel": "LiraTV (720p) (Spain)",
+      "action": "video:https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8",
+      "image": "https://i.imgur.com/hBswXYZ.png"
+    },
+    {
+      "title": "Los archivos del FBI",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "Los archivos del FBI (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8",
+      "image": "https://i.imgur.com/eDCdJO2.png"
+    },
+    {
+      "title": "Los Asesinatos de Midsomer",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "Los Asesinatos de Midsomer (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8",
+      "image": "https://i.imgur.com/JIbupT1.png"
+    },
+    {
+      "title": "Maestrat TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Maestrat TV (1080p) (Spain)",
+      "action": "video:https://stream.maestrat.tv/hls/stream.m3u8",
+      "image": "https://i.imgur.com/9gOS1ts.png"
+    },
+    {
+      "title": "Medium (Germany)",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies;Series",
+      "playerLabel": "Medium (Germany) (Spain)",
+      "action": "video:https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8",
+      "image": "https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png"
+    },
+    {
+      "title": "Mega (Spain) (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "Mega (Spain) (1080p) (Spain)",
+      "action": "video:https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd",
+      "image": "https://i.imgur.com/Udrt2eK.png"
+    },
+    {
+      "title": "Mijas 3.40TV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Mijas 3.40TV (720p) (Spain)",
+      "action": "video:https://streaming004.gestec-video.com/hls/MIJAS.m3u8",
+      "image": "https://i.imgur.com/RH1zLLs.png"
+    },
+    {
+      "title": "Mirame TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "News",
+      "playerLabel": "Mirame TV (1080p) (Spain)",
+      "action": "video:https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1",
+      "image": "https://i.imgur.com/LK4pLgT.png"
+    },
+    {
+      "title": "Mr Bean Animated ES (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Animation;Kids",
+      "playerLabel": "Mr Bean Animated ES (1080p) (Spain)",
+      "action": "video:https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8",
+      "image": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png"
+    },
+    {
+      "title": "MTV Embarazada a los 16",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "MTV Embarazada a los 16 (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8",
+      "image": "https://images.pluto.tv/channels/5f98537a5a4341000733aefe/colorLogoPNG.png"
+    },
+    {
+      "title": "MTV Jerseys",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "MTV Jerseys (Spain)",
+      "action": "video:https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8",
+      "image": "https://images.pluto.tv/channels/62ac3d7dc23b400008ae5b5a/colorLogoPNG.png"
+    },
+    {
+      "title": "MTV Originals",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "MTV Originals (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8",
+      "image": "https://images.pluto.tv/channels/5f1aadf373bed3000794d1d7/colorLogoPNG.png"
+    },
+    {
+      "title": "MTV Verguenza ajena (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "MTV Verguenza ajena (720p) (Spain)",
+      "action": "video:https://jmp2.uk/plu-63eb9495a8b227000841bf64.m3u8",
+      "image": "https://images.pluto.tv/channels/63eb9495a8b227000841bf64/colorLogoPNG.png"
+    },
+    {
+      "title": "MyTime Movie Network (Spain) (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "MyTime Movie Network (Spain) (1080p) (Spain)",
+      "action": "video:https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8",
+      "image": "https://i.imgur.com/pw4NZK1.png"
+    },
+    {
+      "title": "NatureTime (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Documentary",
+      "playerLabel": "NatureTime (1080p) (Spain)",
+      "action": "video:https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8",
+      "image": "https://i.imgur.com/72JmyjM.png"
+    },
+    {
+      "title": "NatureTime ES (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Documentary",
+      "playerLabel": "NatureTime ES (1080p) (Spain)",
+      "action": "video:https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8",
+      "image": "https://i.imgur.com/72JmyjM.png"
+    },
+    {
+      "title": "Nova (Spain) (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Lifestyle",
+      "playerLabel": "Nova (Spain) (1080p) (Spain)",
+      "action": "video:https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/nova.mpd",
+      "image": "https://i.imgur.com/Vx1F4o5.png"
+    },
+    {
+      "title": "Onda 15 TV (224p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Music;News",
+      "playerLabel": "Onda 15 TV (224p) (Spain)",
+      "action": "video:https://cloudvideo.servers10.com:8081/8034/index.m3u8",
+      "image": "https://i.imgur.com/mUrZz9O.png"
+    },
+    {
+      "title": "Onda Algeciras (576p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Onda Algeciras (576p) (Spain)",
+      "action": "video:https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8",
+      "image": "https://i.imgur.com/kUhFkVF.png"
+    },
+    {
+      "title": "Onda Cadiz (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "General",
+      "playerLabel": "Onda Cadiz (720p) (Spain)",
+      "action": "video:https://ondacadiztv.es:30443/octv/24h/playlist.m3u8",
+      "image": "https://i.imgur.com/sOBMnby.png"
+    },
+    {
+      "title": "Onda Valencia TV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Music;News",
+      "playerLabel": "Onda Valencia TV (720p) (Spain)",
+      "action": "video:https://cloudvideo.servers10.com:8081/8116/index.m3u8",
+      "image": "https://i.imgur.com/6HxLUQd.png"
+    },
+    {
+      "title": "One Piece Spain",
+      "titleHeader": "Spain",
+      "titleFooter": "Animation",
+      "playerLabel": "One Piece Spain (Spain)",
+      "action": "video:https://jmp2.uk/plu-680ba8992472a7200a183eb5.m3u8",
+      "image": "https://i.imgur.com/XsvbAWR.png"
+    },
+    {
+      "title": "Platzi TV (1080p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Education",
+      "playerLabel": "Platzi TV (1080p) (Spain)",
+      "action": "video:https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8",
+      "image": "https://i.imgur.com/vEzeqHP.png"
+    },
+    {
+      "title": "Pluto TV Animales",
+      "titleHeader": "Spain",
+      "titleFooter": "Documentary",
+      "playerLabel": "Pluto TV Animales (Spain)",
+      "action": "video:https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8",
+      "image": "https://images.pluto.tv/channels/600ae6a78d801e0007117d21/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Catastrofes",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "Pluto TV Catastrofes (Spain)",
+      "action": "video:https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8",
+      "image": "https://images.pluto.tv/channels/645a309c5a0cd5000873f609/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Cine Comedia (Germany)",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "Pluto TV Cine Comedia (Germany) (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8",
+      "image": "https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/colorLogoPNG_1769092378955.png"
+    },
+    {
+      "title": "Pluto TV Cine de autor",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "Pluto TV Cine de autor (Spain)",
+      "action": "video:https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8",
+      "image": "https://images.pluto.tv/channels/60cc807324d60a0007708dc8/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Cine Romantico",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "Pluto TV Cine Romantico (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8",
+      "image": "https://images.pluto.tv/channels/5f1ac9a2d3611d0007a844bb/colorLogoPNG_1747044085204.png"
+    },
+    {
+      "title": "Pluto TV Cocina",
+      "titleHeader": "Spain",
+      "titleFooter": "Cooking;Lifestyle",
+      "playerLabel": "Pluto TV Cocina (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8",
+      "image": "https://images.pluto.tv/channels/5f1acdaa8ba90f0007d5e760/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Comedia made in Spain",
+      "titleHeader": "Spain",
+      "titleFooter": "Comedy",
+      "playerLabel": "Pluto TV Comedia made in Spain (Spain)",
+      "action": "video:https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8",
+      "image": "https://images.pluto.tv/channels/5f1abce155a03d0007718834/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Comedias Romanticas",
+      "titleHeader": "Spain",
+      "titleFooter": "Comedy;Movies",
+      "playerLabel": "Pluto TV Comedias Romanticas (Spain)",
+      "action": "video:https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8",
+      "image": "https://images.pluto.tv/channels/655b5d865812e80008843bd1/colorLogoPNG_1747044085522.png"
+    },
+    {
+      "title": "Pluto TV Diseno",
+      "titleHeader": "Spain",
+      "titleFooter": "Lifestyle",
+      "playerLabel": "Pluto TV Diseno (Spain)",
+      "action": "video:https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8",
+      "image": "https://images.pluto.tv/channels/64db2e0835425100080f2f5a/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Gasolina",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "Pluto TV Gasolina (Spain)",
+      "action": "video:https://jmp2.uk/plu-65bd0f53dc10a40008e68b96.m3u8",
+      "image": "https://images.pluto.tv/channels/65bd0f53dc10a40008e68b96/colorLogoPNG_1747382175081.png"
+    },
+    {
+      "title": "Pluto TV Gore & Slasher",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "Pluto TV Gore & Slasher (Spain)",
+      "action": "video:https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8",
+      "image": "https://images.pluto.tv/channels/66b0dfa1d512590008bfa7fd/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Historia (Germany) (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Documentary",
+      "playerLabel": "Pluto TV Historia (Germany) (720p) (Spain)",
+      "action": "video:https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8",
+      "image": "https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Impacto",
+      "titleHeader": "Spain",
+      "titleFooter": "Entertainment",
+      "playerLabel": "Pluto TV Impacto (Spain)",
+      "action": "video:https://jmp2.uk/plu-68adc697116b783a33f99e6c.m3u8",
+      "image": "https://images.pluto.tv/channels/68adc697116b783a33f99e6c/colorLogoPNG_1760448745473.png"
+    },
+    {
+      "title": "Pluto TV Invasion Alien",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "Pluto TV Invasion Alien (Spain)",
+      "action": "video:https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8",
+      "image": "https://images.pluto.tv/channels/654a35ce346f420008d5c36e/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV K-Drama",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "Pluto TV K-Drama (Spain)",
+      "action": "video:https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8",
+      "image": "https://images.pluto.tv/channels/6475bfec536e0c0008858e9f/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Kids Classics (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Kids",
+      "playerLabel": "Pluto TV Kids Classics (720p) (Spain)",
+      "action": "video:https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8",
+      "image": "https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png"
+    },
+    {
+      "title": "Pluto TV Melrose Place",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Pluto TV Melrose Place (Spain)",
+      "action": "video:https://jmp2.uk/plu-64be745340962900080b55e7.m3u8",
+      "image": "https://i.imgur.com/hXDj0fV.png"
+    },
+    {
+      "title": "Pluto TV Motor (Germany)",
+      "titleHeader": "Spain",
+      "titleFooter": "Auto",
+      "playerLabel": "Pluto TV Motor (Germany) (Spain)",
+      "action": "video:https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8",
+      "image": "https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Psycho",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "Pluto TV Psycho (Spain)",
+      "action": "video:https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8",
+      "image": "https://images.pluto.tv/channels/65ce480a78df2200131c597b/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Series criminales",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "Pluto TV Series criminales (Spain)",
+      "action": "video:https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8",
+      "image": "https://images.pluto.tv/channels/65cf6ab58145cb0008129ca8/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Teen (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Kids",
+      "playerLabel": "Pluto TV Teen (720p) (Spain)",
+      "action": "video:https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8",
+      "image": "https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png"
+    },
+    {
+      "title": "Pluto TV Telenovelas Clasicas",
+      "titleHeader": "Spain",
+      "titleFooter": "Series",
+      "playerLabel": "Pluto TV Telenovelas Clasicas (Spain)",
+      "action": "video:https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8",
+      "image": "https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoPNG.png"
+    },
+    {
+      "title": "Pluto TV Western ES",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies",
+      "playerLabel": "Pluto TV Western ES (Spain)",
+      "action": "video:https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8",
+      "image": "https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png"
+    },
+    {
+      "title": "Pluto TV Zombies",
+      "titleHeader": "Spain",
+      "titleFooter": "Movies;Series",
+      "playerLabel": "Pluto TV Zombies (Spain)",
+      "action": "video:https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8",
+      "image": "https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png"
+    },
+    {
+      "title": "POP World TV (720p)",
+      "titleHeader": "Spain",
+      "titleFooter": "Music",
+      "playerLabel": "POP World TV (720p) (Spain)",
+      "action": "video:https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8",
+      "image": "https://i.imgur.com/LQB6G3s.jpg"
+    },
+    {
+      "title": "Popular TV Cantabria",
+      "titleHeader": "Spain",
+      "titleFooter": "Undefined",
+      "playerLabel": "Popular TV Cantabria (Spain)",
+      "action": "video:https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8",
+      "image": "https://i.imgur.com/amgBFmH.png"
+    }
+  ]
+}

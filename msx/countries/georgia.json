@@ -1,0 +1,109 @@
+{
+  "type": "list",
+  "headline": "Georgia (11)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "First Channel (1TV)",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "First Channel (1TV) (Georgia)",
+      "action": "video:https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Pirveli_Arkhi_Logo_2022.svg/500px-Pirveli_Arkhi_Logo_2022.svg.png"
+    },
+    {
+      "title": "First Channel /Education/ (2TV)",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "First Channel /Education/ (2TV) (Georgia)",
+      "action": "video:https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/ka/c/c9/2_Tv_Logo.jpg"
+    },
+    {
+      "title": "Formula",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Formula (Georgia)",
+      "action": "video:https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8",
+      "image": "https://i.imgur.com/fsqBn8G.png"
+    },
+    {
+      "title": "Imedi TV",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Imedi TV (Georgia)",
+      "action": "video:https://tv.cdn.xsg.ge/imedihd/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Imlogo_2020.png"
+    },
+    {
+      "title": "Mtavari Arkhi",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Mtavari Arkhi (Georgia)",
+      "action": "video:https://bozztv.com/36bay2/mtavariarxi/playlist.m3u8",
+      "image": "https://i.imgur.com/tLtGnJW.png"
+    },
+    {
+      "title": "Obieqtivi",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Obieqtivi (Georgia)",
+      "action": "video:https://live20.bozztv.com/dvrfl05/gin-obieqtivitv/index.m3u8",
+      "image": "https://i.imgur.com/Kqc8H8X.png"
+    },
+    {
+      "title": "Pos TV",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Pos TV (Georgia)",
+      "action": "video:https://live.postv.media/stream/index.m3u8",
+      "image": "https://i.imgur.com/UOiXFEW.png"
+    },
+    {
+      "title": "GDS",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "GDS (Georgia)",
+      "action": "video:http://31.146.5.178:8087/play/a00a/index.m3u8",
+      "image": "https://i.imgur.com/gv61tFf.png"
+    },
+    {
+      "title": "Rustavi 2",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Rustavi 2 (Georgia)",
+      "action": "video:http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Rustavi_2_logo.png"
+    },
+    {
+      "title": "TV Pirveli",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV Pirveli (Georgia)",
+      "action": "video:http://nue01-edge01.itdc.ge/pirvelitv/mpegts",
+      "image": "https://i.imgur.com/cGHsM1x.png"
+    },
+    {
+      "title": "Euronews Georgia",
+      "titleHeader": "Georgia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Euronews Georgia (Georgia)",
+      "action": "video:http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts",
+      "image": "https://i.imgur.com/VNJ4soR.png"
+    }
+  ]
+}

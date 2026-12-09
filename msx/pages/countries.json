@@ -1,0 +1,472 @@
+{
+  "type": "list",
+  "headline": "All Countries (92)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,2",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:public"
+  },
+  "items": [
+    {
+      "title": "Albania",
+      "titleFooter": "14 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/albania.json"
+    },
+    {
+      "title": "Andorra",
+      "titleFooter": "1 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/andorra.json"
+    },
+    {
+      "title": "Argentina",
+      "titleFooter": "13 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/argentina.json"
+    },
+    {
+      "title": "Armenia",
+      "titleFooter": "3 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/armenia.json"
+    },
+    {
+      "title": "Australia",
+      "titleFooter": "25 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/australia.json"
+    },
+    {
+      "title": "Austria",
+      "titleFooter": "9 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/austria.json"
+    },
+    {
+      "title": "Azerbaijan",
+      "titleFooter": "6 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/azerbaijan.json"
+    },
+    {
+      "title": "Belarus",
+      "titleFooter": "18 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/belarus.json"
+    },
+    {
+      "title": "Belgium",
+      "titleFooter": "10 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/belgium.json"
+    },
+    {
+      "title": "Bosnia and Herzegovina",
+      "titleFooter": "10 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/bosnia-and-herzegovina.json"
+    },
+    {
+      "title": "Brazil",
+      "titleFooter": "9 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/brazil.json"
+    },
+    {
+      "title": "Bulgaria",
+      "titleFooter": "6 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/bulgaria.json"
+    },
+    {
+      "title": "Canada",
+      "titleFooter": "19 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/canada.json"
+    },
+    {
+      "title": "Chad",
+      "titleFooter": "2 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/chad.json"
+    },
+    {
+      "title": "Chile",
+      "titleFooter": "26 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/chile.json"
+    },
+    {
+      "title": "China",
+      "titleFooter": "19 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/china.json"
+    },
+    {
+      "title": "Costa Rica",
+      "titleFooter": "4 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/costa-rica.json"
+    },
+    {
+      "title": "Croatia",
+      "titleFooter": "18 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/croatia.json"
+    },
+    {
+      "title": "Cyprus",
+      "titleFooter": "3 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/cyprus.json"
+    },
+    {
+      "title": "Czechia",
+      "titleFooter": "26 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/czechia.json"
+    },
+    {
+      "title": "Denmark",
+      "titleFooter": "12 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/denmark.json"
+    },
+    {
+      "title": "Documentaries (AR)",
+      "titleFooter": "1 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/documentaries-ar.json"
+    },
+    {
+      "title": "Documentaries (EN)",
+      "titleFooter": "3 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/documentaries-en.json"
+    },
+    {
+      "title": "Dominican Republic",
+      "titleFooter": "1 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/dominican-republic.json"
+    },
+    {
+      "title": "Egypt",
+      "titleFooter": "12 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/egypt.json"
+    },
+    {
+      "title": "Estonia",
+      "titleFooter": "7 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/estonia.json"
+    },
+    {
+      "title": "Faroe Islands",
+      "titleFooter": "2 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/faroe-islands.json"
+    },
+    {
+      "title": "Finland",
+      "titleFooter": "27 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/finland.json"
+    },
+    {
+      "title": "France",
+      "titleFooter": "24 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/france.json"
+    },
+    {
+      "title": "Georgia",
+      "titleFooter": "11 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/georgia.json"
+    },
+    {
+      "title": "Germany",
+      "titleFooter": "34 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/germany.json"
+    },
+    {
+      "title": "Greece",
+      "titleFooter": "50 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/greece.json"
+    },
+    {
+      "title": "Hong Kong",
+      "titleFooter": "4 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/hong-kong.json"
+    },
+    {
+      "title": "Hungary",
+      "titleFooter": "82 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/hungary.json"
+    },
+    {
+      "title": "Iceland",
+      "titleFooter": "3 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/iceland.json"
+    },
+    {
+      "title": "India",
+      "titleFooter": "13 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/india.json"
+    },
+    {
+      "title": "Indonesia",
+      "titleFooter": "3 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/indonesia.json"
+    },
+    {
+      "title": "Iran",
+      "titleFooter": "26 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/iran.json"
+    },
+    {
+      "title": "Iraq",
+      "titleFooter": "14 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/iraq.json"
+    },
+    {
+      "title": "Ireland",
+      "titleFooter": "18 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/ireland.json"
+    },
+    {
+      "title": "Israel",
+      "titleFooter": "7 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/israel.json"
+    },
+    {
+      "title": "Italy",
+      "titleFooter": "200 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/italy.json"
+    },
+    {
+      "title": "Japan",
+      "titleFooter": "10 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/japan.json"
+    },
+    {
+      "title": "Kazakhstan",
+      "titleFooter": "3 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/kazakhstan.json"
+    },
+    {
+      "title": "Kenya",
+      "titleFooter": "4 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/kenya.json"
+    },
+    {
+      "title": "Kosovo",
+      "titleFooter": "1 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/kosovo.json"
+    },
+    {
+      "title": "Latvia",
+      "titleFooter": "5 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/latvia.json"
+    },
+    {
+      "title": "Lebanon",
+      "titleFooter": "15 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/lebanon.json"
+    },
+    {
+      "title": "Lithuania",
+      "titleFooter": "10 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/lithuania.json"
+    },
+    {
+      "title": "Luxembourg",
+      "titleFooter": "3 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/luxembourg.json"
+    },
+    {
+      "title": "Macau",
+      "titleFooter": "4 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/macau.json"
+    },
+    {
+      "title": "Malta",
+      "titleFooter": "2 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/malta.json"
+    },
+    {
+      "title": "Mexico",
+      "titleFooter": "14 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/mexico.json"
+    },
+    {
+      "title": "Moldova",
+      "titleFooter": "6 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/moldova.json"
+    },
+    {
+      "title": "Monaco",
+      "titleFooter": "2 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/monaco.json"
+    },
+    {
+      "title": "Mongolia",
+      "titleFooter": "39 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/mongolia.json"
+    },
+    {
+      "title": "Montenegro",
+      "titleFooter": "4 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/montenegro.json"
+    },
+    {
+      "title": "Music (EN)",
+      "titleFooter": "1 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/music-en.json"
+    },
+    {
+      "title": "Netherlands",
+      "titleFooter": "13 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/netherlands.json"
+    },
+    {
+      "title": "News (AR)",
+      "titleFooter": "7 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/news-ar.json"
+    },
+    {
+      "title": "News (ES)",
+      "titleFooter": "5 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/news-es.json"
+    },
+    {
+      "title": "Nigeria",
+      "titleFooter": "9 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/nigeria.json"
+    },
+    {
+      "title": "North Korea",
+      "titleFooter": "3 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/north-korea.json"
+    },
+    {
+      "title": "North Macedonia",
+      "titleFooter": "30 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/north-macedonia.json"
+    },
+    {
+      "title": "Norway",
+      "titleFooter": "5 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/norway.json"
+    },
+    {
+      "title": "Peru",
+      "titleFooter": "5 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/peru.json"
+    },
+    {
+      "title": "Poland",
+      "titleFooter": "136 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/poland.json"
+    },
+    {
+      "title": "Portugal",
+      "titleFooter": "14 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/portugal.json"
+    },
+    {
+      "title": "Qatar",
+      "titleFooter": "12 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/qatar.json"
+    },
+    {
+      "title": "Romania",
+      "titleFooter": "14 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/romania.json"
+    },
+    {
+      "title": "Russia",
+      "titleFooter": "200 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/russia.json"
+    },
+    {
+      "title": "San Marino",
+      "titleFooter": "2 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/san-marino.json"
+    },
+    {
+      "title": "Saudi Arabia",
+      "titleFooter": "14 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/saudi-arabia.json"
+    },
+    {
+      "title": "Serbia",
+      "titleFooter": "7 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/serbia.json"
+    },
+    {
+      "title": "Slovakia",
+      "titleFooter": "8 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/slovakia.json"
+    },
+    {
+      "title": "Slovenia",
+      "titleFooter": "1 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/slovenia.json"
+    },
+    {
+      "title": "Somalia",
+      "titleFooter": "8 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/somalia.json"
+    },
+    {
+      "title": "South Korea",
+      "titleFooter": "18 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/south-korea.json"
+    },
+    {
+      "title": "Spain",
+      "titleFooter": "200 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/spain.json"
+    },
+    {
+      "title": "Sweden",
+      "titleFooter": "13 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/sweden.json"
+    },
+    {
+      "title": "Switzerland",
+      "titleFooter": "6 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/switzerland.json"
+    },
+    {
+      "title": "Taiwan",
+      "titleFooter": "3 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/taiwan.json"
+    },
+    {
+      "title": "Trinidad",
+      "titleFooter": "6 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/trinidad.json"
+    },
+    {
+      "title": "Turkey",
+      "titleFooter": "127 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/turkey.json"
+    },
+    {
+      "title": "Turkmenistan",
+      "titleFooter": "8 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/turkmenistan.json"
+    },
+    {
+      "title": "Ukraine",
+      "titleFooter": "47 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/ukraine.json"
+    },
+    {
+      "title": "United Arab Emirates",
+      "titleFooter": "26 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/united-arab-emirates.json"
+    },
+    {
+      "title": "United Kingdom",
+      "titleFooter": "55 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/united-kingdom.json"
+    },
+    {
+      "title": "United States",
+      "titleFooter": "27 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/united-states.json"
+    },
+    {
+      "title": "Venezuela",
+      "titleFooter": "8 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/venezuela.json"
+    },
+    {
+      "title": "VOD Italy",
+      "titleFooter": "154 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/vod-italy.json"
+    },
+    {
+      "title": "VOD Movies (EN)",
+      "titleFooter": "26 Channels",
+      "action": "content:https://agz2806.github.io/msx/countries/vod-movies-en.json"
+    }
+  ]
+}

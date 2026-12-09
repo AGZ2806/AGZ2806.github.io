@@ -1,0 +1,261 @@
+{
+  "type": "list",
+  "headline": "North Macedonia (30)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Вистел",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Вистел (North Macedonia)",
+      "action": "video:https://live.vtv.mk/live/vtv/chunks.m3u8",
+      "image": "https://i.imgur.com/MbM0E6L.png"
+    },
+    {
+      "title": "ЗОНА М1 ТВ",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "ЗОНА М1 ТВ (North Macedonia)",
+      "action": "video:https://zonam1.ddns.net/hls/stream1.m3u8",
+      "image": "https://i.imgur.com/yTR7A0d.png"
+    },
+    {
+      "title": "Наша ТВ",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Наша ТВ (North Macedonia)",
+      "action": "video:https://stream.nasatv.com.mk/hls/nasatv_live.m3u8",
+      "image": "https://i.imgur.com/EOLrXvB.png"
+    },
+    {
+      "title": "MTM 1 Скопска",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "MTM 1 Скопска (North Macedonia)",
+      "action": "video:https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MTM)/index.m3u8",
+      "image": "https://i.imgur.com/w6Uy2Zd.png"
+    },
+    {
+      "title": "Орбис",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Орбис (North Macedonia)",
+      "action": "video:http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Orbis-logo.png"
+    },
+    {
+      "title": "ТВ НОВА 12",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "ТВ НОВА 12 (North Macedonia)",
+      "action": "video:http://151.236.247.171:8080/nova/index.m3u8",
+      "image": "https://i.imgur.com/Qo3Hj3t.png"
+    },
+    {
+      "title": "Телевизија Здравкин",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Телевизија Здравкин (North Macedonia)",
+      "action": "video:http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8",
+      "image": "https://i.imgur.com/kSmcAER.png"
+    },
+    {
+      "title": "Хуго 2",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Хуго 2 (North Macedonia)",
+      "action": "video:http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8",
+      "image": "https://i.imgur.com/yb3xjOZ.png"
+    },
+    {
+      "title": "Cool TV",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Cool TV (North Macedonia)",
+      "action": "video:https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8",
+      "image": "https://i.imgur.com/2tFrjUz.png"
+    },
+    {
+      "title": "Folk TV",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Folk TV (North Macedonia)",
+      "action": "video:https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8",
+      "image": "https://i.imgur.com/4b9aZ9P.png"
+    },
+    {
+      "title": "Jazz TV",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Jazz TV (North Macedonia)",
+      "action": "video:https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8",
+      "image": "https://i.imgur.com/4U6Ju5G.png"
+    },
+    {
+      "title": "Love TV",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Love TV (North Macedonia)",
+      "action": "video:https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8",
+      "image": "https://i.imgur.com/B8iaejQ.png"
+    },
+    {
+      "title": "MRT 2 Sat",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "MRT 2 Sat (North Macedonia)",
+      "action": "video:https://vod-c57.interspace.com:443/channel_abr/46/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8yNy8yMDI2IDI6NTE6MDkgUE0maGFzaF92YWx1ZT05S1hVR3ExVVVPUnU5Zk9sTGpDY2dRPT0mdmFsaWRtaW51dGVzPTMwJmlkPTY5ZWY3N2RkZGIxYTU=",
+      "image": "https://i.imgur.com/WF1Eeuz.png"
+    },
+    {
+      "title": "MRT Sat",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "MRT Sat (North Macedonia)",
+      "action": "video:https://vod-c57.interspace.com:443/channel_abr/45/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8yNy8yMDI2IDI6NDU6NDMgUE0maGFzaF92YWx1ZT1XVzZCQVZaRysvOEU0M2Z5VHNYNUl3PT0mdmFsaWRtaW51dGVzPTMwJmlkPTY5ZWY3Njk3ODdkNmU=",
+      "image": "https://i.imgur.com/2bc5PvQ.png"
+    },
+    {
+      "title": "Rock TV",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Rock TV (North Macedonia)",
+      "action": "video:https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8",
+      "image": "https://i.imgur.com/Y9miDQo.png"
+    },
+    {
+      "title": "Sky Folk",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Sky Folk (North Macedonia)",
+      "action": "video:https://skyfolk.mk/live.m3u8",
+      "image": "https://i.imgur.com/xRw4Hmu.png"
+    },
+    {
+      "title": "Alsat M",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alsat M (North Macedonia)",
+      "action": "video:https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Alsat_M)/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Logo_of_Alsat_TV_%282020-%29.svg/500px-Logo_of_Alsat_TV_%282020-%29.svg.png"
+    },
+    {
+      "title": "Kanal 5",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Kanal 5 (North Macedonia)",
+      "action": "video:https://teve.mk/tvstanici/2/playlist.m3u8",
+      "image": "https://i.imgur.com/Qw7N3S2.png"
+    },
+    {
+      "title": "MRT Sobraniski kanal",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "MRT Sobraniski kanal (North Macedonia)",
+      "action": "video:https://vod-c57.interspace.com:443/channel_abr/44/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8yNy8yMDI2IDI6MzA6MTQgUE0maGFzaF92YWx1ZT0yS29FektrRDdpNXpza1hhV01kcENRPT0mdmFsaWRtaW51dGVzPTMwJmlkPTY5ZWY3MmY2MzcwMzg=",
+      "image": "https://i.imgur.com/fyNQ8Nf.png"
+    },
+    {
+      "title": "MRT1",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "MRT1 (North Macedonia)",
+      "action": "video:https://vod-c57.interspace.com:443/channel_abr/42/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8yNy8yMDI2IDI6MDc6MTcgUE0maGFzaF92YWx1ZT1JNmgrQytUN2xXb1J3aDdRSDBjcW9RPT0mdmFsaWRtaW51dGVzPTMwJmlkPTY5ZWY2ZDk1MDMxMjM=",
+      "image": "https://i.imgur.com/EkkyAE0.png"
+    },
+    {
+      "title": "MRT2",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "MRT2 (North Macedonia)",
+      "action": "video:https://vod-c57.interspace.com:443/channel_abr/43/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8yNy8yMDI2IDI6MjM6NTQgUE0maGFzaF92YWx1ZT1ZT2dHa29qd09TbDcvVFpqQU1udVh3PT0mdmFsaWRtaW51dGVzPTMwJmlkPTY5ZWY3MTdhN2ZmY2Q=",
+      "image": "https://i.imgur.com/YvOrUnN.png"
+    },
+    {
+      "title": "MRT3",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "MRT3 (North Macedonia)",
+      "action": "video:https://vod-c57.interspace.com:443/channel_abr/658323455489957/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8yNy8yMDI2IDI6MzU6NTkgUE0maGFzaF92YWx1ZT1Xb0JsUWRMN1JKLytjbnMyQjVuMUFRPT0mdmFsaWRtaW51dGVzPTMwJmlkPTY5ZWY3NDRmM2M5MDI=",
+      "image": "https://i.imgur.com/3VZrG4T.png"
+    },
+    {
+      "title": "MRT4",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "MRT4 (North Macedonia)",
+      "action": "video:https://vod-c57.interspace.com:443/channel_abr/712108910819540/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8yNy8yMDI2IDI6NDA6MzEgUE0maGFzaF92YWx1ZT13WmtQTWM2U0ZUUTF0VGc5TzlIRVZRPT0mdmFsaWRtaW51dGVzPTMwJmlkPTY5ZWY3NTVmYzlkZDc=",
+      "image": "https://i.imgur.com/wSmxUqY.png"
+    },
+    {
+      "title": "MRT5",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "MRT5 (North Macedonia)",
+      "action": "video:https://vod-c57.interspace.com:443/channel_abr/553171400681132/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8yNy8yMDI2IDM6NDI6NDMgUE0maGFzaF92YWx1ZT0wZXRxNHh1UnMyVStVZnU3K0RNZUh3PT0mdmFsaWRtaW51dGVzPTMwJmlkPTY5ZWY4M2YzYzIyYmI=",
+      "image": "https://i.imgur.com/zcvKu1h.png"
+    },
+    {
+      "title": "Sitel",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Sitel (North Macedonia)",
+      "action": "video:https://teve.mk/tvstanici/s1/playlist.m3u8",
+      "image": "https://i.imgur.com/pdobwKt.png"
+    },
+    {
+      "title": "TV 21",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "TV 21 (North Macedonia)",
+      "action": "video:https://t2.tvmak.com/tv/TV21MK.m3u8?QScgsh2FfM",
+      "image": "https://i.imgur.com/IC1f4h3.png"
+    },
+    {
+      "title": "Folk Club TV",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "Folk Club TV (North Macedonia)",
+      "action": "video:http://tv1.intv.mk:1935/live2/folkklub/index.m3u8",
+      "image": "https://i.imgur.com/vkGFSl8.png"
+    },
+    {
+      "title": "INTV",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "INTV (North Macedonia)",
+      "action": "video:http://tv1.intv.mk:1935/live/intv/index.m3u8",
+      "image": "https://i.imgur.com/K7BSjqY.png"
+    },
+    {
+      "title": "M»Net",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "M»Net (North Macedonia)",
+      "action": "video:http://ares.mnet.mk/hls/mnet.m3u8",
+      "image": "https://i.imgur.com/JWHcGMX.png"
+    },
+    {
+      "title": "M»Net Info",
+      "titleHeader": "North Macedonia",
+      "titleFooter": "Live TV",
+      "playerLabel": "M»Net Info (North Macedonia)",
+      "action": "video:http://ares.mnet.mk/hls/mnet-info.m3u8",
+      "image": "https://i.imgur.com/O26HEyC.png"
+    }
+  ]
+}

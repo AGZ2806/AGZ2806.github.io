@@ -1,0 +1,40 @@
+{
+  "headline": "Baku Global TV",
+  "menu": [
+    {
+      "icon": "sports-soccer",
+      "label": "Football & Sports",
+      "data": "https://agz2806.github.io/msx/pages/football_sports.json"
+    },
+    {
+      "icon": "live-tv",
+      "label": "Azerbaijan",
+      "data": "https://agz2806.github.io/msx/pages/az.json"
+    },
+    {
+      "icon": "live-tv",
+      "label": "Turkey",
+      "data": "https://agz2806.github.io/msx/pages/tr.json"
+    },
+    {
+      "icon": "live-tv",
+      "label": "Russian",
+      "data": "https://agz2806.github.io/msx/pages/ru.json"
+    },
+    {
+      "icon": "live-tv",
+      "label": "English (UK & US)",
+      "data": "https://agz2806.github.io/msx/pages/en.json"
+    },
+    {
+      "icon": "live-tv",
+      "label": "Spanish",
+      "data": "https://agz2806.github.io/msx/pages/es.json"
+    },
+    {
+      "icon": "public",
+      "label": "All Countries (A-Z)",
+      "data": "https://agz2806.github.io/msx/pages/countries.json"
+    }
+  ]
+}

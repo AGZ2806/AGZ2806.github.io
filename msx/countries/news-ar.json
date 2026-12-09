@@ -1,0 +1,77 @@
+{
+  "type": "list",
+  "headline": "News (AR) (7)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Al Arabiya العربية",
+      "titleHeader": "News (AR)",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Arabiya العربية (News (AR))",
+      "action": "video:https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Al-Arabiya_new_logo.svg/500px-Al-Arabiya_new_logo.svg.png"
+    },
+    {
+      "title": "Al Hadath العربية",
+      "titleHeader": "News (AR)",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Hadath العربية (News (AR))",
+      "action": "video:https://live.alarabiya.net/alarabiapublish/alhadath.smil/alarabiapublish/alhadath_1080p/chunks.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Al_Hadath_TV_logo_2023.svg"
+    },
+    {
+      "title": "Al Jazeera العربية",
+      "titleHeader": "News (AR)",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Jazeera العربية (News (AR))",
+      "action": "video:https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+      "image": "https://i.imgur.com/BB93NQP.png"
+    },
+    {
+      "title": "CGTN العربية",
+      "titleHeader": "News (AR)",
+      "titleFooter": "Live TV",
+      "playerLabel": "CGTN العربية (News (AR))",
+      "action": "video:https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+      "image": "https://i.imgur.com/fMsJYzl.png"
+    },
+    {
+      "title": "DW العربية",
+      "titleHeader": "News (AR)",
+      "titleFooter": "Live TV",
+      "playerLabel": "DW العربية (News (AR))",
+      "action": "video:https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8",
+      "image": "https://i.imgur.com/A1xzjOI.png"
+    },
+    {
+      "title": "RT العربية",
+      "titleHeader": "News (AR)",
+      "titleFooter": "Live TV",
+      "playerLabel": "RT العربية (News (AR))",
+      "action": "video:https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png"
+    },
+    {
+      "title": "Sahara 24 صحراء",
+      "titleHeader": "News (AR)",
+      "titleFooter": "Live TV",
+      "playerLabel": "Sahara 24 صحراء (News (AR))",
+      "action": "video:https://live.saharamedias.net:3317/live/shara24live.m3u8",
+      "image": "https://i.imgur.com/nOkf1fU.png"
+    }
+  ]
+}

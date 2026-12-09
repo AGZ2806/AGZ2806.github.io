@@ -1,0 +1,229 @@
+{
+  "type": "list",
+  "headline": "Czechia (26)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "CNN Prima News",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "CNN Prima News (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cnn-prima-news-cz.png"
+    },
+    {
+      "title": "CS Film",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "CS Film (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Film",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/cs-film-sk.png"
+    },
+    {
+      "title": "CS History",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "CS History (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cs-history-cz.png"
+    },
+    {
+      "title": "CS Mystery",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "CS Mystery (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Mystery",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cs-mystery-cz.png"
+    },
+    {
+      "title": "JOJ Cinema",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "JOJ Cinema (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Cinema",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/joj-cinema-cz.png"
+    },
+    {
+      "title": "JOJ Family",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "JOJ Family (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Family",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/joj-family-cz.png"
+    },
+    {
+      "title": "Nova Action",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Nova Action (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=NovaAction",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-action-cz.png"
+    },
+    {
+      "title": "Nova Cinema",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Nova Cinema (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png"
+    },
+    {
+      "title": "Nova Fun",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Nova Fun (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=NovaFun",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-fun-cz.png"
+    },
+    {
+      "title": "Nova Gold",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Nova Gold (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-gold-cz.png"
+    },
+    {
+      "title": "Nova Lady",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Nova Lady (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=NovaLady",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-lady-cz.png"
+    },
+    {
+      "title": "Praha TV",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Praha TV (Czechia)",
+      "action": "video:https://1977134029.rsc.cdn77.org/1977134029/index.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/praha-tv-cz.png"
+    },
+    {
+      "title": "Prima Krimi",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Prima Krimi (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=PrimaKrimi",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-krimi-cz.png"
+    },
+    {
+      "title": "Prima MAX",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Prima MAX (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=PrimaMax",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-max-cz.png"
+    },
+    {
+      "title": "Retro Music TV",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Retro Music TV (Czechia)",
+      "action": "video:https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/retro-cz.png"
+    },
+    {
+      "title": "TN Live",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "TN Live (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=Nova%20TN%20Live",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png"
+    },
+    {
+      "title": "TV Nova",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "TV Nova (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=Nova",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png"
+    },
+    {
+      "title": "UTV",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "UTV (Czechia)",
+      "action": "video:https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8",
+      "image": "https://imgur.com/ulfeIwM.png"
+    },
+    {
+      "title": "Východoceská TV",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Východoceská TV (Czechia)",
+      "action": "video:https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/tv-v1-cz.png"
+    },
+    {
+      "title": "Óčko",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Óčko (Czechia)",
+      "action": "video:https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-cz.png"
+    },
+    {
+      "title": "Óčko Expres",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Óčko Expres (Czechia)",
+      "action": "video:https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-expres-cz.png"
+    },
+    {
+      "title": "Óčko Star",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Óčko Star (Czechia)",
+      "action": "video:https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-star-cz.png"
+    },
+    {
+      "title": "ČT :D",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "ČT :D (Czechia)",
+      "action": "video:https://sktv.mxnticek.eu/new/stream.php?ch=CT_D",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-d-cz.png"
+    },
+    {
+      "title": "Šlágr Muzika",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Šlágr Muzika (Czechia)",
+      "action": "video:https://stream-23.mazana.tv/slagrmuzika.m3u8s",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/slagr-muzika-cz.png"
+    },
+    {
+      "title": "Šlágr Originál",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Šlágr Originál (Czechia)",
+      "action": "video:https://stream-13.mazana.tv/slagroriginal.m3u8s",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/slagr-original-cz.png"
+    },
+    {
+      "title": "Šlágr Premium",
+      "titleHeader": "Czechia",
+      "titleFooter": "Czech Republic",
+      "playerLabel": "Šlágr Premium (Czechia)",
+      "action": "video:https://stream-15.mazana.tv/slagrpremium.m3u",
+      "image": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/slagr-premium-cz.png"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "list",
+  "headline": "Dominican Republic (1)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Canal RTVD 4",
+      "titleHeader": "Dominican Republic",
+      "titleFooter": "Live TV",
+      "playerLabel": "Canal RTVD 4 (Dominican Republic)",
+      "action": "video:https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8",
+      "image": "https://static.wikia.nocookie.net/logopedia/images/4/4e/CERTV_4_2015.png"
+    }
+  ]
+}

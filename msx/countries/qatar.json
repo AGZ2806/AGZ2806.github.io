@@ -1,0 +1,117 @@
+{
+  "type": "list",
+  "headline": "Qatar (12)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "Al Araby TV",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Araby TV (Qatar)",
+      "action": "video:https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
+      "image": "https://i.imgur.com/YMqWEe4.png"
+    },
+    {
+      "title": "Al Jazeera 2",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Jazeera 2 (Qatar)",
+      "action": "video:https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+      "image": "https://i.imgur.com/BB93NQP.png"
+    },
+    {
+      "title": "Al Jazeera Mubasher",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Jazeera Mubasher (Qatar)",
+      "action": "video:https://live-hls-web-ajm.getaj.net/AJM/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/en/9/90/Al_Jazeera_Mubasher_logo.png"
+    },
+    {
+      "title": "Al Rayyan",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Rayyan (Qatar)",
+      "action": "video:https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8",
+      "image": "https://i.imgur.com/Ts3RjTV.png"
+    },
+    {
+      "title": "Al Rayyan Old TV",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Al Rayyan Old TV (Qatar)",
+      "action": "video:https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8",
+      "image": "https://i.imgur.com/4qB5iN0.png"
+    },
+    {
+      "title": "Alkass Four",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alkass Four (Qatar)",
+      "action": "video:https://liveeu-gcp.alkassdigital.net/alkass4-p/main.m3u8",
+      "image": "https://i.imgur.com/iDL65Wu.png"
+    },
+    {
+      "title": "Alkass One",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alkass One (Qatar)",
+      "action": "video:https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8",
+      "image": "https://i.imgur.com/10mmlha.png"
+    },
+    {
+      "title": "Alkass Three",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alkass Three (Qatar)",
+      "action": "video:https://liveeu-gcp.alkassdigital.net/alkass3-p/main.m3u8",
+      "image": "https://i.imgur.com/d57BdFh.png"
+    },
+    {
+      "title": "Alkass Two",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Alkass Two (Qatar)",
+      "action": "video:https://liveeu-gcp.alkassdigital.net/alkass2-p/main.m3u8",
+      "image": "https://i.imgur.com/8w61kFX.png"
+    },
+    {
+      "title": "Qatar Television",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Qatar Television (Qatar)",
+      "action": "video:https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
+      "image": "https://i.imgur.com/N5RB4sp.png"
+    },
+    {
+      "title": "Qatar Television 2",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Qatar Television 2 (Qatar)",
+      "action": "video:https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8",
+      "image": "https://i.imgur.com/iWJxDUm.png"
+    },
+    {
+      "title": "Qatar Television The Holy Quran",
+      "titleHeader": "Qatar",
+      "titleFooter": "Live TV",
+      "playerLabel": "Qatar Television The Holy Quran (Qatar)",
+      "action": "video:https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8",
+      "image": "https://i.imgur.com/N5RB4sp.png"
+    }
+  ]
+}

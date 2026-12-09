@@ -1,0 +1,293 @@
+{
+  "type": "list",
+  "headline": "Germany (34)",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,3",
+    "color": "msx-glass",
+    "icon": "msx-white-soft:live-tv",
+    "imageFiller": "default",
+    "live": {
+      "type": "playback",
+      "action": "player:show"
+    },
+    "properties": {
+      "label:duration": "LIVE",
+      "label:extension": "{ico:msx-red:fiber-manual-record}"
+    }
+  },
+  "items": [
+    {
+      "title": "DELUXE MUSIC",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "DELUXE MUSIC (Germany)",
+      "action": "video:https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8",
+      "image": "https://i.imgur.com/E65GQN9.png"
+    },
+    {
+      "title": "DELUXE MUSIC DANCE BY KONTOR",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "DELUXE MUSIC DANCE BY KONTOR (Germany)",
+      "action": "video:https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deluxe_Dance_by_Kontor_Logo_2023.svg/500px-Deluxe_Dance_by_Kontor_Logo_2023.svg.png"
+    },
+    {
+      "title": "DELUXE MUSIC RAP",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "DELUXE MUSIC RAP (Germany)",
+      "action": "video:https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Deluxe_Rap_Logo_2023.svg/500px-Deluxe_Rap_Logo_2023.svg.png"
+    },
+    {
+      "title": "NDR International",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "NDR International (Germany)",
+      "action": "video:https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png"
+    },
+    {
+      "title": "SCHLAGER DELUXE",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "SCHLAGER DELUXE (Germany)",
+      "action": "video:https://sdn-global-live-streaming-packager-cache.3qsdn.com/26658/26658_264_live.m3u8",
+      "image": "https://i.imgur.com/YPpgUOg.png"
+    },
+    {
+      "title": "Tagesschau24",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "Tagesschau24 (Germany)",
+      "action": "video:https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tagesschau24-2012.svg/500px-Tagesschau24-2012.svg.png"
+    },
+    {
+      "title": "Welt",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "Welt (Germany)",
+      "action": "video:https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Welt_TV_Logo_2016.svg/500px-Welt_TV_Logo_2016.svg.png"
+    },
+    {
+      "title": "3sat",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "3sat (Germany)",
+      "action": "video:https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/500px-3sat_2019.svg.png"
+    },
+    {
+      "title": "ARD Alpha",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "ARD Alpha (Germany)",
+      "action": "video:https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/500px-ARD_alpha.svg.png"
+    },
+    {
+      "title": "ARTE",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "ARTE (Germany)",
+      "action": "video:https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Arte_Logo_2017.svg/250px-Arte_Logo_2017.svg.png"
+    },
+    {
+      "title": "BR Nord",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "BR Nord (Germany)",
+      "action": "video:https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Logo_BR_Fernsehen_2021.svg/500px-Logo_BR_Fernsehen_2021.svg.png"
+    },
+    {
+      "title": "BR Süd",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "BR Süd (Germany)",
+      "action": "video:https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Logo_BR_Fernsehen_2021.svg/500px-Logo_BR_Fernsehen_2021.svg.png"
+    },
+    {
+      "title": "Das Erste",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "Das Erste (Germany)",
+      "action": "video:https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Das_Erste_2014.svg/500px-Das_Erste_2014.svg.png"
+    },
+    {
+      "title": "HR",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "HR (Germany)",
+      "action": "video:https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/500px-HR-Fernsehen_Logo_2023.svg.png"
+    },
+    {
+      "title": "KiKa",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "KiKa (Germany)",
+      "action": "video:https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Kika_2012.svg/500px-Kika_2012.svg.png"
+    },
+    {
+      "title": "MDR Sachsen",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "MDR Sachsen (Germany)",
+      "action": "video:https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png"
+    },
+    {
+      "title": "MDR Sachsen-Anhalt",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "MDR Sachsen-Anhalt (Germany)",
+      "action": "video:https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png"
+    },
+    {
+      "title": "MDR Thüringen",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "MDR Thüringen (Germany)",
+      "action": "video:https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/500px-MDR_Logo_2017.svg.png"
+    },
+    {
+      "title": "NDR Hamburg",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "NDR Hamburg (Germany)",
+      "action": "video:https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png"
+    },
+    {
+      "title": "NDR Mecklenburg-Vorpommern",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "NDR Mecklenburg-Vorpommern (Germany)",
+      "action": "video:https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png"
+    },
+    {
+      "title": "NDR Niedersachsen",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "NDR Niedersachsen (Germany)",
+      "action": "video:https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png"
+    },
+    {
+      "title": "NDR Schleswig-Holstein",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "NDR Schleswig-Holstein (Germany)",
+      "action": "video:https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png"
+    },
+    {
+      "title": "ONE",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "ONE (Germany)",
+      "action": "video:https://mcdn-one.ard.de/ardone/hls/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/500px-One_2022.svg.png"
+    },
+    {
+      "title": "Phoenix",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "Phoenix (Germany)",
+      "action": "video:https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Phoenix-logo-2018.svg/500px-Phoenix-logo-2018.svg.png"
+    },
+    {
+      "title": "Radio Bremen",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "Radio Bremen (Germany)",
+      "action": "video:https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Logo_Radio_Bremen.svg/500px-Logo_Radio_Bremen.svg.png"
+    },
+    {
+      "title": "RBB Berlin",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "RBB Berlin (Germany)",
+      "action": "video:https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/500px-Rbb_Fernsehen_Logo_2017.08.svg.png"
+    },
+    {
+      "title": "RBB Brandenburg",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "RBB Brandenburg (Germany)",
+      "action": "video:https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/500px-Rbb_Fernsehen_Logo_2017.08.svg.png"
+    },
+    {
+      "title": "SR",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "SR (Germany)",
+      "action": "video:https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/500px-SR_Fernsehen_Logo_2023.svg.png"
+    },
+    {
+      "title": "SWR Baden-Württemberg",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "SWR Baden-Württemberg (Germany)",
+      "action": "video:https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/500px-SWR_Logo_2023.svg.png"
+    },
+    {
+      "title": "SWR Rheinland-Pfalz",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "SWR Rheinland-Pfalz (Germany)",
+      "action": "video:https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/500px-SWR_Logo_2023.svg.png"
+    },
+    {
+      "title": "WDR",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "WDR (Germany)",
+      "action": "video:https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Wdr_fernsehen_logo_2016.svg/500px-Wdr_fernsehen_logo_2016.svg.png"
+    },
+    {
+      "title": "ZDFinfo",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "ZDFinfo (Germany)",
+      "action": "video:https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/ZDFinfo_2011.svg/500px-ZDFinfo_2011.svg.png"
+    },
+    {
+      "title": "ZDFneo",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "ZDFneo (Germany)",
+      "action": "video:https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ZDFneo2017_Logo.svg/500px-ZDFneo2017_Logo.svg.png"
+    },
+    {
+      "title": "ZDF",
+      "titleHeader": "Germany",
+      "titleFooter": "Live TV",
+      "playerLabel": "ZDF (Germany)",
+      "action": "video:http://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/ZDF_logo.svg/500px-ZDF_logo.svg.png"
+    }
+  ]
+}
