@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Russia (15)",
+  "headline": "Russia (14)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -55,14 +55,6 @@
       "playerLabel": "НТВ (Russia)",
       "action": "video:https://cdn.ntv.ru/ntv-msk_hd/index.m3u8",
       "image": "https://ngrch.github.io/iptv/logos/ntv.png"
-    },
-    {
-      "title": "ТНТ",
-      "titleHeader": "{txt:msx-green:LIVE} • Russia",
-      "titleFooter": "1080p Full HD • Основные",
-      "playerLabel": "ТНТ (Russia)",
-      "action": "video:https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024&scheme=https",
-      "image": "https://ngrch.github.io/iptv/logos/tnt.png"
     },
     {
       "title": "CGTN Русский",
