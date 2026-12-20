@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 09:10 UTC",
+  "updated": "2026-12-20 09:20 UTC",
   "tabs": {
     "sports": [
       {
@@ -4008,6 +4008,33 @@
         "i": "https://i.imgur.com/NcysrWH.png",
         "u": "https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8",
         "v": true
+      },
+      {
+        "t": "TV Alsace",
+        "c": "France",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://i.imgur.com/zaJDEOv.png",
+        "u": "https://tvs.kasumay.international/hls/radioalsace.m3u8",
+        "v": false
+      },
+      {
+        "t": "TV Alsace International",
+        "c": "France",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://i.imgur.com/Xk7g2bW.png",
+        "u": "https://tvs.kasumay.international/hls/radioalsaceintl.m3u8",
+        "v": false
+      },
+      {
+        "t": "TV Mulhouse",
+        "c": "France",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://i.imgur.com/4esQG8H.png",
+        "u": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
+        "v": false
       }
     ],
     "Georgia": [
@@ -4436,6 +4463,69 @@
         "i": "https://i.imgur.com/oHAdC30.png",
         "u": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8",
         "v": true
+      },
+      {
+        "t": "News18 Bangla",
+        "c": "India",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://dtil.tmsimg.com/assets/s143607_ld_h15_aa.png",
+        "u": "https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8",
+        "v": false
+      },
+      {
+        "t": "News18 Bihar Jharkhand",
+        "c": "India",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://dtil.tmsimg.com/assets/s143608_ld_h9_aa.png",
+        "u": "https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8",
+        "v": false
+      },
+      {
+        "t": "News18 Gujarati",
+        "c": "India",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://dtil.tmsimg.com/assets/s143609_ld_h15_aa.png",
+        "u": "https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8",
+        "v": false
+      },
+      {
+        "t": "News18 Kerala",
+        "c": "India",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://dtil.tmsimg.com/assets/s143613_ld_h15_aa.png",
+        "u": "https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8",
+        "v": false
+      },
+      {
+        "t": "News18 Odia",
+        "c": "India",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://dtil.tmsimg.com/assets/s143616_ld_h15_aa.png",
+        "u": "https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8",
+        "v": false
+      },
+      {
+        "t": "News18 Rajasthan",
+        "c": "India",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://dtil.tmsimg.com/assets/s143618_ld_h9_aa.png",
+        "u": "https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8",
+        "v": false
+      },
+      {
+        "t": "News18 UP Uttarakhand",
+        "c": "India",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://i.imgur.com/nKwoe8n.png",
+        "u": "https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8",
+        "v": false
       }
     ],
     "Iraq": [
@@ -4447,6 +4537,15 @@
         "i": "https://i.imgur.com/FJEeYiz.png",
         "u": "https://ghaasiflu.online/Dijlah/index.m3u8",
         "v": true
+      },
+      {
+        "t": "Alawla TV",
+        "c": "Iraq",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://alawla.tv/logo.png",
+        "u": "https://live.alawla.tv/hls/stream.m3u8",
+        "v": false
       }
     ],
     "Ireland": [
@@ -12340,6 +12439,15 @@
         "i": "https://graph.facebook.com/WeatherNation/picture?width=200&height=200",
         "u": "https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
         "v": true
+      },
+      {
+        "t": "Riah TV",
+        "c": "United States",
+        "l": "EN",
+        "g": "USA",
+        "i": "https://riahstudio.github.io/riah-tv/logo-512.png",
+        "u": "https://tv.riahstudio.com/live.m3u8",
+        "v": false
       }
     ],
     "Venezuela": [

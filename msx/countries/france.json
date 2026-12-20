@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "France (1)",
+  "headline": "France (4)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -24,6 +24,30 @@
       "playerLabel": "TV5 Monde Info (France)",
       "action": "video:https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8",
       "image": "https://i.imgur.com/NcysrWH.png"
+    },
+    {
+      "title": "TV Alsace",
+      "titleHeader": "France",
+      "titleFooter": "HD Live",
+      "playerLabel": "TV Alsace (France)",
+      "action": "video:https://tvs.kasumay.international/hls/radioalsace.m3u8",
+      "image": "https://i.imgur.com/zaJDEOv.png"
+    },
+    {
+      "title": "TV Alsace International",
+      "titleHeader": "France",
+      "titleFooter": "HD Live",
+      "playerLabel": "TV Alsace International (France)",
+      "action": "video:https://tvs.kasumay.international/hls/radioalsaceintl.m3u8",
+      "image": "https://i.imgur.com/Xk7g2bW.png"
+    },
+    {
+      "title": "TV Mulhouse",
+      "titleHeader": "France",
+      "titleFooter": "HD Live",
+      "playerLabel": "TV Mulhouse (France)",
+      "action": "video:https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
+      "image": "https://i.imgur.com/4esQG8H.png"
     }
   ]
 }

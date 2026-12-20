@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "United States (49)",
+  "headline": "United States (50)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -400,6 +400,14 @@
       "playerLabel": "WeatherNation (United States)",
       "action": "video:https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
       "image": "https://graph.facebook.com/WeatherNation/picture?width=200&height=200"
+    },
+    {
+      "title": "Riah TV",
+      "titleHeader": "United States",
+      "titleFooter": "HD Live • USA",
+      "playerLabel": "Riah TV (United States)",
+      "action": "video:https://tv.riahstudio.com/live.m3u8",
+      "image": "https://riahstudio.github.io/riah-tv/logo-512.png"
     }
   ]
 }

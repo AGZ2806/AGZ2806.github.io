@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Iraq (1)",
+  "headline": "Iraq (2)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -24,6 +24,14 @@
       "playerLabel": "Dijlah TV (Iraq)",
       "action": "video:https://ghaasiflu.online/Dijlah/index.m3u8",
       "image": "https://i.imgur.com/FJEeYiz.png"
+    },
+    {
+      "title": "Alawla TV",
+      "titleHeader": "Iraq",
+      "titleFooter": "HD Live",
+      "playerLabel": "Alawla TV (Iraq)",
+      "action": "video:https://live.alawla.tv/hls/stream.m3u8",
+      "image": "https://alawla.tv/logo.png"
     }
   ]
 }

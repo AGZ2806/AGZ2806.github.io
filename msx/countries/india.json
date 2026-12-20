@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "India (9)",
+  "headline": "India (16)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -88,6 +88,62 @@
       "playerLabel": "TV9 Telugu (India)",
       "action": "video:https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8",
       "image": "https://i.imgur.com/oHAdC30.png"
+    },
+    {
+      "title": "News18 Bangla",
+      "titleHeader": "India",
+      "titleFooter": "HD Live",
+      "playerLabel": "News18 Bangla (India)",
+      "action": "video:https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8",
+      "image": "https://dtil.tmsimg.com/assets/s143607_ld_h15_aa.png"
+    },
+    {
+      "title": "News18 Bihar Jharkhand",
+      "titleHeader": "India",
+      "titleFooter": "HD Live",
+      "playerLabel": "News18 Bihar Jharkhand (India)",
+      "action": "video:https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8",
+      "image": "https://dtil.tmsimg.com/assets/s143608_ld_h9_aa.png"
+    },
+    {
+      "title": "News18 Gujarati",
+      "titleHeader": "India",
+      "titleFooter": "HD Live",
+      "playerLabel": "News18 Gujarati (India)",
+      "action": "video:https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8",
+      "image": "https://dtil.tmsimg.com/assets/s143609_ld_h15_aa.png"
+    },
+    {
+      "title": "News18 Kerala",
+      "titleHeader": "India",
+      "titleFooter": "HD Live",
+      "playerLabel": "News18 Kerala (India)",
+      "action": "video:https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8",
+      "image": "https://dtil.tmsimg.com/assets/s143613_ld_h15_aa.png"
+    },
+    {
+      "title": "News18 Odia",
+      "titleHeader": "India",
+      "titleFooter": "HD Live",
+      "playerLabel": "News18 Odia (India)",
+      "action": "video:https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8",
+      "image": "https://dtil.tmsimg.com/assets/s143616_ld_h15_aa.png"
+    },
+    {
+      "title": "News18 Rajasthan",
+      "titleHeader": "India",
+      "titleFooter": "HD Live",
+      "playerLabel": "News18 Rajasthan (India)",
+      "action": "video:https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8",
+      "image": "https://dtil.tmsimg.com/assets/s143618_ld_h9_aa.png"
+    },
+    {
+      "title": "News18 UP Uttarakhand",
+      "titleHeader": "India",
+      "titleFooter": "HD Live",
+      "playerLabel": "News18 UP Uttarakhand (India)",
+      "action": "video:https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8",
+      "image": "https://i.imgur.com/nKwoe8n.png"
     }
   ]
 }

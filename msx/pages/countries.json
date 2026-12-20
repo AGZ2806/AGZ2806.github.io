@@ -115,7 +115,7 @@
     },
     {
       "title": "France",
-      "titleFooter": "1 Channels",
+      "titleFooter": "4 Channels",
       "action": "content:https://agz2806.github.io/msx/countries/france.json"
     },
     {
@@ -150,12 +150,12 @@
     },
     {
       "title": "India",
-      "titleFooter": "9 Channels",
+      "titleFooter": "16 Channels",
       "action": "content:https://agz2806.github.io/msx/countries/india.json"
     },
     {
       "title": "Iraq",
-      "titleFooter": "1 Channels",
+      "titleFooter": "2 Channels",
       "action": "content:https://agz2806.github.io/msx/countries/iraq.json"
     },
     {
@@ -380,7 +380,7 @@
     },
     {
       "title": "United States",
-      "titleFooter": "49 Channels",
+      "titleFooter": "50 Channels",
       "action": "content:https://agz2806.github.io/msx/countries/united-states.json"
     },
     {
