@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 09:56 UTC",
+  "updated": "2026-12-24 10:18 UTC",
   "tabs": {
     "sports": [
       {
@@ -553,7 +553,7 @@
         "c": "Russia",
         "l": "RU",
         "g": "1080p Full HD",
-        "i": "",
+        "i": "https://ngrch.github.io/iptv/logos/dw.png",
         "u": "https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8",
         "v": true
       },
@@ -580,7 +580,7 @@
         "c": "Russia",
         "l": "RU",
         "g": "720p HD",
-        "i": "",
+        "i": "https://ngrch.github.io/iptv/logos/cgtn-russkiy.png",
         "u": "https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8",
         "v": true
       },
@@ -589,7 +589,7 @@
         "c": "Russia",
         "l": "RU",
         "g": "720p HD",
-        "i": "",
+        "i": "https://ngrch.github.io/iptv/logos/euronews.png",
         "u": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
         "v": true
       },
@@ -8570,7 +8570,7 @@
         "c": "Russia",
         "l": "RU",
         "g": "1080p Full HD",
-        "i": "",
+        "i": "https://ngrch.github.io/iptv/logos/dw.png",
         "u": "https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8",
         "v": true
       },
@@ -8597,7 +8597,7 @@
         "c": "Russia",
         "l": "RU",
         "g": "720p HD",
-        "i": "",
+        "i": "https://ngrch.github.io/iptv/logos/cgtn-russkiy.png",
         "u": "https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8",
         "v": true
       },
@@ -8606,7 +8606,7 @@
         "c": "Russia",
         "l": "RU",
         "g": "720p HD",
-        "i": "",
+        "i": "https://ngrch.github.io/iptv/logos/euronews.png",
         "u": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
         "v": true
       },

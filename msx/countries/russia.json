@@ -38,7 +38,8 @@
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
       "titleFooter": "1080p Full HD • Информационные",
       "playerLabel": "DW (Russia)",
-      "action": "video:https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8"
+      "action": "video:https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8",
+      "image": "https://ngrch.github.io/iptv/logos/dw.png"
     },
     {
       "title": "Мир",
@@ -61,14 +62,16 @@
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
       "titleFooter": "720p HD • Информационные",
       "playerLabel": "CGTN Русский (Russia)",
-      "action": "video:https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8"
+      "action": "video:https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8",
+      "image": "https://ngrch.github.io/iptv/logos/cgtn-russkiy.png"
     },
     {
       "title": "Euronews",
       "titleHeader": "{txt:msx-green:LIVE} • Russia",
       "titleFooter": "720p HD • Информационные",
       "playerLabel": "Euronews (Russia)",
-      "action": "video:https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8"
+      "action": "video:https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
+      "image": "https://ngrch.github.io/iptv/logos/euronews.png"
     },
     {
       "title": "360 Новости",
