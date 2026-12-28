@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "United Kingdom (22)",
+  "headline": "United Kingdom (21)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -79,14 +79,6 @@
       "playerLabel": "BBC One (720p) (United Kingdom)",
       "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png"
-    },
-    {
-      "title": "BBC Two HD (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • United Kingdom",
-      "titleFooter": "720p HD • General",
-      "playerLabel": "BBC Two HD (720p) (United Kingdom)",
-      "action": "video:https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png"
     },
     {
       "title": "FIFA+ Women (720p)",

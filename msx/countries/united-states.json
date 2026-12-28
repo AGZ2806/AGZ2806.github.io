@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "United States (50)",
+  "headline": "United States (49)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -224,14 +224,6 @@
       "playerLabel": "NBC LX Home (1080p) (United States)",
       "action": "video:https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/NBC_LX_Home_2023.svg"
-    },
-    {
-      "title": "NBCLX (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • United States",
-      "titleFooter": "1080p Full HD • Entertainment",
-      "playerLabel": "NBCLX (1080p) (United States)",
-      "action": "video:https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8",
-      "image": "https://i.imgur.com/5iT7hEa.png"
     },
     {
       "title": "PBS Antiques Roadshow (1080p)",

@@ -375,12 +375,12 @@
     },
     {
       "title": "United Kingdom",
-      "titleFooter": "22 Channels",
+      "titleFooter": "21 Channels",
       "action": "content:https://agz2806.github.io/msx/countries/united-kingdom.json"
     },
     {
       "title": "United States",
-      "titleFooter": "50 Channels",
+      "titleFooter": "49 Channels",
       "action": "content:https://agz2806.github.io/msx/countries/united-states.json"
     },
     {

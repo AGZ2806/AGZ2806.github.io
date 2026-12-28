@@ -249,14 +249,6 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/NBC_LX_Home_2023.svg"
     },
     {
-      "title": "NBCLX (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • United States",
-      "titleFooter": "1080p Full HD • Entertainment",
-      "playerLabel": "NBCLX (1080p) (United States)",
-      "action": "video:https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8",
-      "image": "https://i.imgur.com/5iT7hEa.png"
-    },
-    {
       "title": "PBS Antiques Roadshow (1080p)",
       "titleHeader": "{txt:msx-green:LIVE} • United States",
       "titleFooter": "1080p Full HD • Series",
@@ -311,14 +303,6 @@
       "playerLabel": "BBC One (720p) (United Kingdom)",
       "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png"
-    },
-    {
-      "title": "BBC Two HD (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • United Kingdom",
-      "titleFooter": "720p HD • General",
-      "playerLabel": "BBC Two HD (720p) (United Kingdom)",
-      "action": "video:https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png"
     },
     {
       "title": "Bloomberg TV Live Event (720p)",

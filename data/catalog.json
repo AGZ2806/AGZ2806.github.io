@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 10:14 UTC",
+  "updated": "2026-12-28 11:25 UTC",
   "tabs": {
     "sports": [
       {
@@ -983,15 +983,6 @@
         "v": true
       },
       {
-        "t": "NBCLX (1080p)",
-        "c": "United States",
-        "l": "EN",
-        "g": "1080p Full HD",
-        "i": "https://i.imgur.com/5iT7hEa.png",
-        "u": "https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8",
-        "v": true
-      },
-      {
         "t": "PBS Antiques Roadshow (1080p)",
         "c": "United States",
         "l": "EN",
@@ -1052,15 +1043,6 @@
         "g": "720p HD",
         "i": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png",
         "u": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8",
-        "v": true
-      },
-      {
-        "t": "BBC Two HD (720p)",
-        "c": "United Kingdom",
-        "l": "EN",
-        "g": "720p HD",
-        "i": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png",
-        "u": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8",
         "v": true
       },
       {
@@ -11872,15 +11854,6 @@
         "v": true
       },
       {
-        "t": "BBC Two HD (720p)",
-        "c": "United Kingdom",
-        "l": "EN",
-        "g": "720p HD",
-        "i": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png",
-        "u": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8",
-        "v": true
-      },
-      {
         "t": "FIFA+ Women (720p)",
         "c": "United Kingdom",
         "l": "EN",
@@ -12240,15 +12213,6 @@
         "g": "1080p Full HD",
         "i": "https://upload.wikimedia.org/wikipedia/commons/7/70/NBC_LX_Home_2023.svg",
         "u": "https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8",
-        "v": true
-      },
-      {
-        "t": "NBCLX (1080p)",
-        "c": "United States",
-        "l": "EN",
-        "g": "1080p Full HD",
-        "i": "https://i.imgur.com/5iT7hEa.png",
-        "u": "https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8",
         "v": true
       },
       {
