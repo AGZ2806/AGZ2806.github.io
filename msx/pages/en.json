@@ -201,14 +201,6 @@
       "image": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png"
     },
     {
-      "title": "CNBC UK (1080p)",
-      "titleHeader": "{txt:msx-green:LIVE} • United Kingdom",
-      "titleFooter": "1080p Full HD • Business;News",
-      "playerLabel": "CNBC UK (1080p) (United Kingdom)",
-      "action": "video:https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png"
-    },
-    {
       "title": "CNN en Espanol (1080p)",
       "titleHeader": "{txt:msx-green:LIVE} • United States",
       "titleFooter": "1080p Full HD • News",
@@ -295,14 +287,6 @@
       "playerLabel": "TRT World (United Kingdom)",
       "action": "video:https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/500px-TRT_World.svg.png"
-    },
-    {
-      "title": "BBC One (720p)",
-      "titleHeader": "{txt:msx-green:LIVE} • United Kingdom",
-      "titleFooter": "720p HD • General",
-      "playerLabel": "BBC One (720p) (United Kingdom)",
-      "action": "video:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png"
     },
     {
       "title": "Bloomberg TV Live Event (720p)",
