@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 10:50 UTC",
+  "updated": "2027-01-01 11:00 UTC",
   "tabs": {
     "sports": [
       {
@@ -944,24 +944,6 @@
         "g": "1080p Full HD",
         "i": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
         "u": "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8",
-        "v": true
-      },
-      {
-        "t": "Fox Weather KTVU (1080p)",
-        "c": "United States",
-        "l": "EN",
-        "g": "1080p Full HD",
-        "i": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png",
-        "u": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
-        "v": true
-      },
-      {
-        "t": "Fox Weather WOFL (1080p)",
-        "c": "United States",
-        "l": "EN",
-        "g": "1080p Full HD",
-        "i": "https://i.imgur.com/9zu00TZ.png",
-        "u": "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8",
         "v": true
       },
       {
@@ -12150,24 +12132,6 @@
         "g": "1080p Full HD",
         "i": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
         "u": "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8",
-        "v": true
-      },
-      {
-        "t": "Fox Weather KTVU (1080p)",
-        "c": "United States",
-        "l": "EN",
-        "g": "1080p Full HD",
-        "i": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png",
-        "u": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
-        "v": true
-      },
-      {
-        "t": "Fox Weather WOFL (1080p)",
-        "c": "United States",
-        "l": "EN",
-        "g": "1080p Full HD",
-        "i": "https://i.imgur.com/9zu00TZ.png",
-        "u": "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8",
         "v": true
       },
       {
