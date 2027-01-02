@@ -1,6 +1,6 @@
 {
   "type": "list",
-  "headline": "Italy (194)",
+  "headline": "Italy (195)",
   "template": {
     "type": "separate",
     "layout": "0,0,3,3",
@@ -154,6 +154,14 @@
       "image": "https://i.imgur.com/emLNC0U.png"
     },
     {
+      "title": "IlSole24OreTV",
+      "titleHeader": "{txt:msx-green:LIVE} • Italy",
+      "titleFooter": "1080p Full HD",
+      "playerLabel": "IlSole24OreTV (Italy)",
+      "action": "video:https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8",
+      "image": "https://i.imgur.com/aSLZyml.png"
+    },
+    {
       "title": "La Tenda Tv",
       "titleHeader": "{txt:msx-green:LIVE} • Italy",
       "titleFooter": "1080p Full HD",
@@ -280,14 +288,6 @@
       "playerLabel": "R101 TV (Italy)",
       "action": "video:https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8",
       "image": "https://i.imgur.com/mWeEa9T.png"
-    },
-    {
-      "title": "Radio24-IlSole24OreTV",
-      "titleHeader": "{txt:msx-green:LIVE} • Italy",
-      "titleFooter": "1080p Full HD",
-      "playerLabel": "Radio24-IlSole24OreTV (Italy)",
-      "action": "video:https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8",
-      "image": "https://i.imgur.com/NTqrdWW.png"
     },
     {
       "title": "RadioFreccia",
@@ -744,6 +744,14 @@
       "playerLabel": "UniNettuno University TV (Italy)",
       "action": "video:https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8",
       "image": "https://i.imgur.com/BOGMeio.png"
+    },
+    {
+      "title": "BIKE Channel",
+      "titleHeader": "Italy",
+      "titleFooter": "HD Live",
+      "playerLabel": "BIKE Channel (Italy)",
+      "action": "video:https://streamcdnf45-018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8",
+      "image": "https://i.imgur.com/4IzVSQI.png"
     },
     {
       "title": "Tcf Tv",

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 11:00 UTC",
+  "updated": "2027-01-02 10:19 UTC",
   "tabs": {
     "sports": [
       {
@@ -1113,7 +1113,7 @@
         "c": "United States",
         "l": "EN",
         "g": "720p HD",
-        "i": "https://i.imgur.com/8c8isLj.png",
+        "i": "https://i.imgur.com/mrWo0P1.png",
         "u": "https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8",
         "v": true
       },
@@ -4689,6 +4689,15 @@
         "v": true
       },
       {
+        "t": "IlSole24OreTV",
+        "c": "Italy",
+        "l": "INTL",
+        "g": "1080p Full HD",
+        "i": "https://i.imgur.com/aSLZyml.png",
+        "u": "https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8",
+        "v": true
+      },
+      {
         "t": "La Tenda Tv",
         "c": "Italy",
         "l": "INTL",
@@ -4830,15 +4839,6 @@
         "g": "1080p Full HD",
         "i": "https://i.imgur.com/mWeEa9T.png",
         "u": "https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8",
-        "v": true
-      },
-      {
-        "t": "Radio24-IlSole24OreTV",
-        "c": "Italy",
-        "l": "INTL",
-        "g": "1080p Full HD",
-        "i": "https://i.imgur.com/NTqrdWW.png",
-        "u": "https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8",
         "v": true
       },
       {
@@ -5353,6 +5353,15 @@
         "i": "https://i.imgur.com/BOGMeio.png",
         "u": "https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8",
         "v": true
+      },
+      {
+        "t": "BIKE Channel",
+        "c": "Italy",
+        "l": "INTL",
+        "g": "Live TV",
+        "i": "https://i.imgur.com/4IzVSQI.png",
+        "u": "https://streamcdnf45-018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8",
+        "v": false
       },
       {
         "t": "Tcf Tv",
@@ -12256,7 +12265,7 @@
         "c": "United States",
         "l": "EN",
         "g": "720p HD",
-        "i": "https://i.imgur.com/8c8isLj.png",
+        "i": "https://i.imgur.com/mrWo0P1.png",
         "u": "https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8",
         "v": true
       },
